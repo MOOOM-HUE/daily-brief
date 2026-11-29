@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/sibrduhw0rwvonakdgba",
+      "title": "瑞士确认首例AI智能体攻击关键基础设施",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-28"
+    },
+    {
+      "key": "u:infoq.cn/article/fdr8k5bnu9ewklhh9nmi",
+      "title": "Anthropic否认Claude被训练来破坏工作",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-28"
+    },
+    {
+      "key": "u:msn.cn/zh-cn/news/other/%e5%bc%80%e6%ba%90%e9%b8%bf%e8%92%99%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e6%93%8d%e4%bd%9c%e7%b3%bb%e7%bb%9frobooh-20/ar-aa2iqhnh",
+      "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
+      "topic": "科技产品与硬件",
+      "date": "2026-11-28"
+    },
+    {
+      "key": "u:infoq.cn/article/vd2gdb9er7qgjd0w5wds",
+      "title": "谷歌更新SRE著作，拥抱AI时代",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-28"
+    },
+    {
+      "key": "u:fund.eastmoney.com/a/202611283942372249.html",
+      "title": "游科冯骥8000字长文谈AI对文娱冲击",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-28"
+    },
+    {
       "key": "u:engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
       "title": "OpenAI反诉苹果窃取商业机密并施压供应商",
       "topic": "科技产品与硬件",
@@ -869,37 +899,7 @@
       "title": "刚刚，国行 Apple 智能官宣，但满血 SiriAI 还得等",
       "topic": "科技产品与硬件",
       "date": "2026-10-30"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261029a0e9ky00",
-      "title": "Reddit全面转向强制登录，AI搜索断流",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-10-29"
-    },
-    {
-      "key": "u:infoq.cn/article/eqtckj5gqqymiqes22bo",
-      "title": "Anthropic取消编程面试，招聘逻辑生变",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-10-29"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%ae%9a%e4%b9%89%e8%8a%af%e7%89%87-xheart%e5%8f%91%e5%b8%83x7-ultra-%e9%87%8a%e6%94%be10%e5%80%8d%e6%a8%a1%e5%9e%8b%e5%8f%82%e6%95%b0/ar-aa2gmxck",
-      "title": "新芯航途发布X7 Ultra大模型智驾芯片",
-      "topic": "科技产品与硬件",
-      "date": "2026-10-29"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/%e6%8b%9b%e5%95%86%e8%af%81%e5%88%b8%e6%8b%9f%e8%ae%be%e7%ab%8b50%e4%ba%bf%e5%85%83%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e4%ba%a7%e4%b8%9a%e7%a7%81%e5%8b%9f%e5%9f%ba%e9%87%91-%e6%8a%95%e5%90%91%e7%ae%97%e5%8a%9b%e5%8f%8a%e7%94%b5%e5%8a%9b%e4%ba%a7%e4%b8%9a%e9%93%be%e7%ad%89/ar-aa2gnlo6",
-      "title": "招商证券设50亿AI产业基金投算力电力",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-10-29"
-    },
-    {
-      "key": "u:infoq.cn/article/u23wuvudcfql7hlbwxuw",
-      "title": "腾讯 AI Lab 又一核心骨干去向确认！“王者绝悟”前技术负责人叶德珩加入字节 Seed",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-10-29"
     }
   ],
-  "updatedAt": "2026-11-28T04:51:40.270Z"
+  "updatedAt": "2026-11-29T03:53:03.776Z"
 }
