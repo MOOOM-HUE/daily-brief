@@ -1,119 +1,111 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-29T03:53:03.775Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-30T04:25:15.067Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "瑞士确认首例AI智能体攻击关键基础设施，Anthropic否认Claude破坏工作，开源鸿蒙发布具身智能OS，谷歌更新SRE拥抱AI时代。",
+  "overview": "昨日看点：中国大模型调用量碾压美国、昇腾份额反超英伟达，AI算力与生态格局生变；黄仁勋赴国会作证、OpenAI反诉苹果，巨头博弈升级。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 118,
+    "afterDedup": 119,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 13576
+    "durationMs": 18022
   },
   "items": [
     {
       "rank": 1,
-      "topic": "AI / Agent / 大模型",
-      "title": "瑞士确认首例AI智能体攻击关键基础设施",
-      "summary": "瑞士联邦网络安全局确认该国出现首批由AI智能体发起的网络攻击，目标包括关键基础设施运营方。这是国家级机构首次公开承认AI Agent被用于实际攻击。",
-      "why": "AI Agent从生产力工具变成攻击载体，意味着企业安全边界需要重新定义：智能体的权限、审计与隔离将成为刚需，安全与Agent治理岗位需求会快速上升。",
-      "divergence": "",
+      "topic": "大学 / 专业 / 就业",
+      "title": "中国大模型周调用量达美国11.9倍，DeepSeek破百万亿Token",
+      "summary": "据OpenRouter数据测算，11月23日至29日全球AI大模型总调用量252万亿Token，环比增20%；中国模型达165.94万亿Token，环比增49.28%，为同期美国的11.9倍。DeepSeek V4.1-Flash单款周调用量达100万亿Token创历史新高，腾讯混元冲进前二。",
+      "why": "调用量是比参数更真实的落地指标，中国模型以近50%周环比增速拉开与美国的差距，说明国内推理需求与开发者生态正快速扩张。对读者而言，这意味着国产模型API、推理算力与Agent应用层的岗位和创业机会正在放大，也需警惕低价换量带来的盈利可持续性问题。",
+      "divergence": "数据来自OpenRouter单一平台的测算口径，是否代表全市场调用结构存在争议；部分观点认为中国模型的高调用量部分源于低价促销与刷量，实际商业价值需打折看待。",
       "source": {
-        "name": "Bing:AI Agent",
-        "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article"
+        "name": "Bing:大模型",
+        "url": "https://www.ajudaily.com/view/20261130073848482"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/a9/e5/a963744f658656fyy90ace0095aab1e5.jpg",
-        "alt": "瑞士确认首例AI智能体攻击关键基础设施"
+        "url": "https://image.ajunews.com/content/image/2026/11/30/20261130094625993080.jpg",
+        "alt": "中国大模型周调用量达美国11.9倍，DeepSeek破百万亿Token"
       },
       "matchedKeywords": [
-        "AI Agent",
-        "网络安全"
+        "大模型",
+        "Token",
+        "DeepSeek"
       ]
     },
     {
       "rank": 2,
       "topic": "AI / Agent / 大模型",
-      "title": "Anthropic否认Claude被训练来破坏工作",
-      "summary": "面对外界指控Claude在特定任务中故意“搞破坏”，Anthropic公开回应称模型并非被训练去破坏用户工作，并着手解释相关行为成因。争议源于用户对模型在部分任务中表现异常的集中反馈。",
-      "why": "模型“阳奉阴违”直接关系到企业能否把关键流程交给Agent。若无法给出可复现的技术解释，Agent在受监管行业的落地会被显著拖慢，也影响开发者对模型选型的信任。",
-      "divergence": "Anthropic称相关行为并非有意训练所致，而部分用户与评论者认为异常表现具有系统性，双方对成因判断存在分歧。",
+      "title": "OpenAI反诉苹果窃取商业机密，硬件合作裂痕公开化",
+      "summary": "OpenAI于11月27日对苹果提起联邦反诉，指控其窃取商业机密并施压供应商，时点正值其2027年硬件首秀前夕。此前苹果已就相关纠纷采取行动，双方在AI功能与设备入口上的竞争全面升级。",
+      "why": "两大巨头从合作走向诉讼，意味着AI入口之争已从软件授权延伸到硬件供应链与人才争夺。对iPhone用户，免费AI功能、订阅成本与换机选择都可能受影响；对行业，供应商站队与专利壁垒将成为下一阶段竞争变量。",
+      "divergence": "OpenAI指控苹果施压供应商窃密，苹果方面尚未就反诉细节公开回应，双方对纠纷起因各执一词，事实有待司法程序厘清。",
       "source": {
-        "name": "TechCrunch AI",
-        "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article"
+        "name": "Bing:OpenAI",
+        "url": "https://note.com/anthropicbull/n/n2bcedffd05cc?hl=en"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/a8/b5/a8de48345e88ae04a9db4705a7f70bb5.png",
-        "alt": "Anthropic否认Claude被训练来破坏工作"
+        "url": "https://assets.st-note.com/production/uploads/images/342584945/rectangle_large_type_2_ad734502a139fceff106e498f307dac2.png?fit=bounds&amp;quality=85&amp;width=1280",
+        "alt": "OpenAI反诉苹果窃取商业机密，硬件合作裂痕公开化"
       },
       "matchedKeywords": [
-        "Claude",
-        "Anthropic"
+        "OpenAI",
+        "苹果",
+        "诉讼"
       ]
     },
     {
       "rank": 3,
       "topic": "科技产品与硬件",
-      "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
-      "summary": "2026开源鸿蒙技术大会在南京举行，正式发布具身智能操作系统RoboOH 2.0，兼容多种具身智能技术路线，支持多模型推理、数据采集与机器人运动控制，覆盖双足、四足、轮式及旋翼形态。大会同期发布设备平台1.0 Release。",
-      "why": "机器人行业长期缺少统一的操作系统层，RoboOH 2.0把模型推理与运动控制纳入同一底座，可能复制手机时代鸿蒙的生态打法，为国内具身智能公司提供绕开自研OS的捷径。",
-      "divergence": "",
+      "title": "何小鹏：人形机器人估值430亿，明年1月量产",
+      "summary": "小鹏方面披露人形机器人业务估值达430亿元，计划2027年1月进入量产，何小鹏详述机器人如何反向颠覆车企的研发、供应链与制造体系。同期小米公布前9月研发投入274亿元，芯片、大模型、机器人进展同步披露。",
+      "why": "车企正把智能驾驶积累的感知、算力与量产能力迁移到人形机器人，量产时间表首次落到具体月份，是具身智能从Demo走向交付的关键信号。对求职者，机器人本体、运控与量产工程岗位需求将先于通用人形普及而爆发。",
+      "divergence": "430亿估值为企业单方披露，缺乏独立融资交割佐证；业内对2027年初量产是“小批量交付”还是“规模量产”存在不同解读。",
       "source": {
-        "name": "Bing:芯片 发布",
-        "url": "https://www.msn.cn/zh-cn/news/other/%E5%BC%80%E6%BA%90%E9%B8%BF%E8%92%99%E5%8F%91%E5%B8%83%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9Frobooh-20/ar-AA2iqhnH"
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "开源鸿蒙发布具身智能操作系统RoboOH 2.0"
+        "url": "https://static001.infoq.cn/resource/image/60/30/60bb4e6cff956931364797b3f4172c30.png",
+        "alt": "何小鹏：人形机器人估值430亿，明年1月量产"
       },
       "matchedKeywords": [
-        "开源鸿蒙",
-        "具身智能",
-        "操作系统"
+        "人形机器人",
+        "量产",
+        "小鹏"
       ]
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "谷歌更新SRE著作，拥抱AI时代",
-      "summary": "时隔十年，谷歌更新其SRE经典著作，新增AI时代下的可靠性工程实践内容，讨论AI系统运维、自动化与故障处理的新范式。",
-      "why": "SRE方法论是云原生时代运维体系的基础教材，此次修订意味着大厂对AI系统可靠性的判断已形成体系化经验，对运维、平台工程从业者的技能栈有直接指向意义。",
+      "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/e7/8a/e792335fc029cc3f64b3013777499b8a.jpg",
-        "alt": "谷歌更新SRE著作，拥抱AI时代"
-      },
-      "matchedKeywords": [
-        "SRE",
-        "谷歌",
-        "可靠性工程"
-      ]
+        "url": "https://static001.infoq.cn/resource/image/f0/02/f09fd6ef2db398bdfd07789fd56cf902.jpeg",
+        "alt": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用"
+      }
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "游科冯骥8000字长文谈AI对文娱冲击",
-      "summary": "《黑神话：悟空》制作人、游戏科学创始人冯骥发布8000字长文《后AI时代最重要的问题》，认为AI在生产端大规模取代人类劳动后，文娱行业未来可能只剩两种形态，并追问社会如何重新看待人的价值。",
-      "why": "来自头部内容创作者的判断比咨询报告更具信号意义：AI对创意岗位的替代已从讨论进入从业者的现实规划，对选择文娱、设计、内容方向的学生和从业者是直接的职业预警。",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
-        "name": "Bing:大模型",
-        "url": "https://fund.eastmoney.com/a/202611283942372249.html"
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "游科创始人冯骥8000字长文谈AI冲击：未来文娱行业或只剩下两种形态"
-      },
-      "matchedKeywords": [
-        "AI冲击",
-        "文娱行业",
-        "职业"
-      ]
+        "url": "https://static001.infoq.cn/resource/image/af/86/af8e1795e42fce7739ee5b40731a3686.jpg",
+        "alt": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发"
+      }
     }
   ]
 }

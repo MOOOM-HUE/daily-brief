@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:ajudaily.com/view/20261130073848482",
+      "title": "中国大模型周调用量达美国11.9倍，DeepSeek破百万亿Token",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "u:note.com/anthropicbull/n/n2bcedffd05cc?hl=en",
+      "title": "OpenAI反诉苹果窃取商业机密，硬件合作裂痕公开化",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "u:infoq.cn/article/ybw8dmsxtdqozpmqjccz",
+      "title": "何小鹏：人形机器人估值430亿，明年1月量产",
+      "topic": "科技产品与硬件",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "u:infoq.cn/article/b0lgqxtxjwt0pq2etacu",
+      "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "u:infoq.cn/article/p1t4gmo9eic6lz1akswu",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-11-29"
+    },
+    {
       "key": "u:infoq.cn/article/sibrduhw0rwvonakdgba",
       "title": "瑞士确认首例AI智能体攻击关键基础设施",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "Amazon made the AUX input on older Alexa devices less useful",
       "topic": "科技产品与硬件",
       "date": "2026-10-31"
-    },
-    {
-      "key": "u:ifanr.com/1686953",
-      "title": "OpenAI融资目标缩水百亿，估值1.25万亿",
-      "topic": "科技产品与硬件",
-      "date": "2026-10-30"
-    },
-    {
-      "key": "u:ifanr.com/1686979",
-      "title": "苹果国行AI官宣，千问接入Siri",
-      "topic": "科技产品与硬件",
-      "date": "2026-10-30"
-    },
-    {
-      "key": "u:infoq.cn/article/tnlfh02j0koqswly5oqe",
-      "title": "GitHub Actions Runner Controller 0.15.0 致力于实现大规模场景下的可靠性",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-10-30"
-    },
-    {
-      "key": "u:infoq.cn/article/fcdaad69u452t9b39rlu",
-      "title": "终于不是 AI 了：Lambda 直接运行 Express，API Gateway 还需要吗？",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-10-30"
-    },
-    {
-      "key": "u:ifanr.com/1687012",
-      "title": "刚刚，国行 Apple 智能官宣，但满血 SiriAI 还得等",
-      "topic": "科技产品与硬件",
-      "date": "2026-10-30"
     }
   ],
-  "updatedAt": "2026-11-29T03:53:03.776Z"
+  "updatedAt": "2026-11-30T04:25:15.068Z"
 }
