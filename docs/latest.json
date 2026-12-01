@@ -1,110 +1,106 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-30T04:25:15.067Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T11:59:56.502Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "昨日看点：中国大模型调用量碾压美国、昇腾份额反超英伟达，AI算力与生态格局生变；黄仁勋赴国会作证、OpenAI反诉苹果，巨头博弈升级。",
+  "overview": "AI巨头主动\"踩刹车\"与算力国产化提速同日上演，OpenAI融资遇冷、苹果诉其窃密，AI对就业与消费电子的冲击同步显现。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 119,
+    "afterDedup": 120,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 18022
+    "durationMs": 15504
   },
   "items": [
     {
       "rank": 1,
-      "topic": "大学 / 专业 / 就业",
-      "title": "中国大模型周调用量达美国11.9倍，DeepSeek破百万亿Token",
-      "summary": "据OpenRouter数据测算，11月23日至29日全球AI大模型总调用量252万亿Token，环比增20%；中国模型达165.94万亿Token，环比增49.28%，为同期美国的11.9倍。DeepSeek V4.1-Flash单款周调用量达100万亿Token创历史新高，腾讯混元冲进前二。",
-      "why": "调用量是比参数更真实的落地指标，中国模型以近50%周环比增速拉开与美国的差距，说明国内推理需求与开发者生态正快速扩张。对读者而言，这意味着国产模型API、推理算力与Agent应用层的岗位和创业机会正在放大，也需警惕低价换量带来的盈利可持续性问题。",
-      "divergence": "数据来自OpenRouter单一平台的测算口径，是否代表全市场调用结构存在争议；部分观点认为中国模型的高调用量部分源于低价促销与刷量，实际商业价值需打折看待。",
+      "topic": "AI / Agent / 大模型",
+      "title": "Anthropic推迟新模型训练，OpenAI跟进呼吁限速",
+      "summary": "Anthropic宣布推迟新模型训练，Dario Amodei提出以立法为AI发展\"定速\"；数小时后Sam Altman与Greg Brockman亦公开呼吁对超级智能设限，但未给出具体方案。同期Anthropic发布格密码学研究论文，称现有加密体系尚未被AI攻破。",
+      "why": "头部实验室罕见同步释放\"放缓\"信号，意味着前沿模型竞赛的节奏变量从算力转向安全与监管博弈。对开发者而言，下一代模型能力跃升的时间表可能被拉长，产品规划需预留缓冲。",
+      "divergence": "Anthropic给出立法路径但细节有限，OpenAI的表态被媒体评价为\"呼应但缺细节\"，两家是真心减速还是争夺监管话语权，外界解读不一。",
       "source": {
-        "name": "Bing:大模型",
-        "url": "https://www.ajudaily.com/view/20261130073848482"
+        "name": "TechCrunch AI",
+        "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://image.ajunews.com/content/image/2026/11/30/20261130094625993080.jpg",
-        "alt": "中国大模型周调用量达美国11.9倍，DeepSeek破百万亿Token"
+        "url": "https://static001.infoq.cn/resource/image/5a/1a/5a3c2c66daaf63d1229ef907bc65f11a.jpg",
+        "alt": "Anthropic推迟新模型训练，OpenAI跟进呼吁限速"
       },
       "matchedKeywords": [
-        "大模型",
-        "Token",
-        "DeepSeek"
+        "Anthropic",
+        "OpenAI",
+        "超级智能",
+        "监管"
       ]
     },
     {
       "rank": 2,
-      "topic": "AI / Agent / 大模型",
-      "title": "OpenAI反诉苹果窃取商业机密，硬件合作裂痕公开化",
-      "summary": "OpenAI于11月27日对苹果提起联邦反诉，指控其窃取商业机密并施压供应商，时点正值其2027年硬件首秀前夕。此前苹果已就相关纠纷采取行动，双方在AI功能与设备入口上的竞争全面升级。",
-      "why": "两大巨头从合作走向诉讼，意味着AI入口之争已从软件授权延伸到硬件供应链与人才争夺。对iPhone用户，免费AI功能、订阅成本与换机选择都可能受影响；对行业，供应商站队与专利壁垒将成为下一阶段竞争变量。",
-      "divergence": "OpenAI指控苹果施压供应商窃密，苹果方面尚未就反诉细节公开回应，双方对纠纷起因各执一词，事实有待司法程序厘清。",
+      "topic": "大学 / 专业 / 就业",
+      "title": "2027届秋招：1299万毕业生对747.5万岗位缺口",
+      "summary": "2027届全国高校毕业生规模达1299万，秋招岗位缺口约747.5万。分析指出缺口并非均匀分布，部分专业与赛道的\"可投岗位\"正快速收缩。同期上海长三角秋季招聘会1500多家单位提供6.2万个岗位，AI相关职位成为现场高频词。",
+      "why": "岗位总量缺口之外，结构性错配才是关键：AI相关岗位扩张与传统岗位收缩同时发生，直接影响专业选择与技能投入方向。对在校生而言，早一年看清赛道比多投百份简历更重要。",
+      "divergence": "",
       "source": {
-        "name": "Bing:OpenAI",
-        "url": "https://note.com/anthropicbull/n/n2bcedffd05cc?hl=en"
+        "name": "Bing:校招 秋招",
+        "url": "https://www.dzwww.com/xinwen/shehuixinwen/202612/t20261201_18351532.htm"
       },
       "image": {
-        "url": "https://assets.st-note.com/production/uploads/images/342584945/rectangle_large_type_2_ad734502a139fceff106e498f307dac2.png?fit=bounds&amp;quality=85&amp;width=1280",
-        "alt": "OpenAI反诉苹果窃取商业机密，硬件合作裂痕公开化"
+        "url": "",
+        "alt": "12名师范生入职三月被口头解聘，人才招录岂能儿戏"
       },
       "matchedKeywords": [
-        "OpenAI",
-        "苹果",
-        "诉讼"
+        "秋招",
+        "毕业生",
+        "就业缺口"
       ]
     },
     {
       "rank": 3,
-      "topic": "科技产品与硬件",
-      "title": "何小鹏：人形机器人估值430亿，明年1月量产",
-      "summary": "小鹏方面披露人形机器人业务估值达430亿元，计划2027年1月进入量产，何小鹏详述机器人如何反向颠覆车企的研发、供应链与制造体系。同期小米公布前9月研发投入274亿元，芯片、大模型、机器人进展同步披露。",
-      "why": "车企正把智能驾驶积累的感知、算力与量产能力迁移到人形机器人，量产时间表首次落到具体月份，是具身智能从Demo走向交付的关键信号。对求职者，机器人本体、运控与量产工程岗位需求将先于通用人形普及而爆发。",
-      "divergence": "430亿估值为企业单方披露，缺乏独立融资交割佐证；业内对2027年初量产是“小批量交付”还是“规模量产”存在不同解读。",
-      "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article"
-      },
-      "image": {
-        "url": "https://static001.infoq.cn/resource/image/60/30/60bb4e6cff956931364797b3f4172c30.png",
-        "alt": "何小鹏：人形机器人估值430亿，明年1月量产"
-      },
-      "matchedKeywords": [
-        "人形机器人",
-        "量产",
-        "小鹏"
-      ]
-    },
-    {
-      "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+      "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/f0/02/f09fd6ef2db398bdfd07789fd56cf902.jpeg",
-        "alt": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用"
+        "url": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
+        "alt": "万人奔赴大会的台前幕后 ｜极客邦开放日"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/54/f0/542ce741e7cc444fbcb65a99e8a3e4f0.jpg",
+        "alt": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？"
       }
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/af/86/af8e1795e42fce7739ee5b40731a3686.jpg",
-        "alt": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发"
+        "url": "https://static001.infoq.cn/resource/image/c4/23/c4b9424860eaa4f93e45351ff365b423.png",
+        "alt": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”"
       }
     }
   ]
