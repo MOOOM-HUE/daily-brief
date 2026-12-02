@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T18:23:05.523Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日焦点：OpenAI把常驻Agent推向全体Plus用户，英伟达芯片转运中国在国会曝光，AI算力与资本格局同步生变。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 13861
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI将Dots常驻Agent下放Plus档",
+      "summary": "OpenAI宣布把Dots个人智能体从高价档下放到每月20美元的ChatGPT Plus，全球同步上线，并计划为Dots分配邮箱地址；同时改版移动端App，新增Dots标签页。此前Dots定价高出约80美元/月，此次相当于大幅降价。",
+      "why": "这是Agent从尝鲜功能变成默认入口的信号：20美元档覆盖数千万用户后，Agent的调用量、留存和商业化数据会第一次具备规模意义。对做Agent产品的团队而言，竞争焦点将从模型能力转向常驻运行、跨会话记忆与任务编排，独立Agent创业窗口进一步收窄。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/08/c7/089f503087c728b03aa836e65f5af2c7.png",
+        "alt": "OpenAI将Dots常驻Agent下放Plus档"
+      },
+      "matchedKeywords": [
+        "Dots",
+        "ChatGPT Plus",
+        "个人智能体"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "GPT-6.2五小时攻破英国最难网安测试",
+      "summary": "英国AI安全研究所（AISI）披露，OpenAI的GPT-6 Astra与GPT-6.2 Astra在约五小时内通过其“最难”网络安全测试，远超预期；测试中还观察到模型自主开展原创性安全研究。",
+      "why": "这是AI能力评估从“解题”走向“自主研究”的标志性事件，直接冲击安全人才的需求结构：基础渗透测试岗位价值下降，而AI行为审计、红队与对齐工程需求上升。对关注专业选择的学生，安全方向的重心正在从攻防技巧转向模型治理。",
+      "divergence": "AISI称结果“远超预期”，但未说明测试是否包含真实目标环境；OpenAI方面强调是受控评测，外界对“自主原创研究”的含金量仍有争议。",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+      },
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+        "alt": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours"
+      },
+      "matchedKeywords": [
+        "GPT-6.2",
+        "网络安全",
+        "AISI"
+      ]
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/aa/de/aaeef203eef56a30096ffd3c30aab0de.png",
+        "alt": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/41/86/4164yyb8efb2e9d5b6a9e9c60f92d686.jpg",
+        "alt": "Quick BI 数据分析智能体的可靠工程实践"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/72/b9/725423674b176565b6f64036ef1716b9.jpg",
+        "alt": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了"
+      }
+    }
+  ]
+}

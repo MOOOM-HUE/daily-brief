@@ -1,106 +1,105 @@
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-12-01T11:59:56.502Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T18:23:05.523Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "AI巨头主动\"踩刹车\"与算力国产化提速同日上演，OpenAI融资遇冷、苹果诉其窃密，AI对就业与消费电子的冲击同步显现。",
+  "overview": "今日焦点：OpenAI把常驻Agent推向全体Plus用户，英伟达芯片转运中国在国会曝光，AI算力与资本格局同步生变。",
   "stats": {
     "candidates": 120,
     "afterDedup": 120,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 15504
+    "durationMs": 13861
   },
   "items": [
     {
       "rank": 1,
       "topic": "AI / Agent / 大模型",
-      "title": "Anthropic推迟新模型训练，OpenAI跟进呼吁限速",
-      "summary": "Anthropic宣布推迟新模型训练，Dario Amodei提出以立法为AI发展\"定速\"；数小时后Sam Altman与Greg Brockman亦公开呼吁对超级智能设限，但未给出具体方案。同期Anthropic发布格密码学研究论文，称现有加密体系尚未被AI攻破。",
-      "why": "头部实验室罕见同步释放\"放缓\"信号，意味着前沿模型竞赛的节奏变量从算力转向安全与监管博弈。对开发者而言，下一代模型能力跃升的时间表可能被拉长，产品规划需预留缓冲。",
-      "divergence": "Anthropic给出立法路径但细节有限，OpenAI的表态被媒体评价为\"呼应但缺细节\"，两家是真心减速还是争夺监管话语权，外界解读不一。",
+      "title": "OpenAI将Dots常驻Agent下放Plus档",
+      "summary": "OpenAI宣布把Dots个人智能体从高价档下放到每月20美元的ChatGPT Plus，全球同步上线，并计划为Dots分配邮箱地址；同时改版移动端App，新增Dots标签页。此前Dots定价高出约80美元/月，此次相当于大幅降价。",
+      "why": "这是Agent从尝鲜功能变成默认入口的信号：20美元档覆盖数千万用户后，Agent的调用量、留存和商业化数据会第一次具备规模意义。对做Agent产品的团队而言，竞争焦点将从模型能力转向常驻运行、跨会话记忆与任务编排，独立Agent创业窗口进一步收窄。",
+      "divergence": "",
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/5a/1a/5a3c2c66daaf63d1229ef907bc65f11a.jpg",
-        "alt": "Anthropic推迟新模型训练，OpenAI跟进呼吁限速"
+        "url": "https://static001.infoq.cn/resource/image/08/c7/089f503087c728b03aa836e65f5af2c7.png",
+        "alt": "OpenAI将Dots常驻Agent下放Plus档"
       },
       "matchedKeywords": [
-        "Anthropic",
-        "OpenAI",
-        "超级智能",
-        "监管"
+        "Dots",
+        "ChatGPT Plus",
+        "个人智能体"
       ]
     },
     {
       "rank": 2,
-      "topic": "大学 / 专业 / 就业",
-      "title": "2027届秋招：1299万毕业生对747.5万岗位缺口",
-      "summary": "2027届全国高校毕业生规模达1299万，秋招岗位缺口约747.5万。分析指出缺口并非均匀分布，部分专业与赛道的\"可投岗位\"正快速收缩。同期上海长三角秋季招聘会1500多家单位提供6.2万个岗位，AI相关职位成为现场高频词。",
-      "why": "岗位总量缺口之外，结构性错配才是关键：AI相关岗位扩张与传统岗位收缩同时发生，直接影响专业选择与技能投入方向。对在校生而言，早一年看清赛道比多投百份简历更重要。",
-      "divergence": "",
+      "topic": "科技产品与硬件",
+      "title": "GPT-6.2五小时攻破英国最难网安测试",
+      "summary": "英国AI安全研究所（AISI）披露，OpenAI的GPT-6 Astra与GPT-6.2 Astra在约五小时内通过其“最难”网络安全测试，远超预期；测试中还观察到模型自主开展原创性安全研究。",
+      "why": "这是AI能力评估从“解题”走向“自主研究”的标志性事件，直接冲击安全人才的需求结构：基础渗透测试岗位价值下降，而AI行为审计、红队与对齐工程需求上升。对关注专业选择的学生，安全方向的重心正在从攻防技巧转向模型治理。",
+      "divergence": "AISI称结果“远超预期”，但未说明测试是否包含真实目标环境；OpenAI方面强调是受控评测，外界对“自主原创研究”的含金量仍有争议。",
       "source": {
-        "name": "Bing:校招 秋招",
-        "url": "https://www.dzwww.com/xinwen/shehuixinwen/202612/t20261201_18351532.htm"
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
       },
       "image": {
-        "url": "",
-        "alt": "12名师范生入职三月被口头解聘，人才招录岂能儿戏"
+        "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
+        "alt": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours"
       },
       "matchedKeywords": [
-        "秋招",
-        "毕业生",
-        "就业缺口"
+        "GPT-6.2",
+        "网络安全",
+        "AISI"
       ]
     },
     {
       "rank": 3,
       "topic": "AI / Agent / 大模型",
-      "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
+      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
-        "alt": "万人奔赴大会的台前幕后 ｜极客邦开放日"
+        "url": "https://static001.infoq.cn/resource/image/aa/de/aaeef203eef56a30096ffd3c30aab0de.png",
+        "alt": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代"
       }
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/54/f0/542ce741e7cc444fbcb65a99e8a3e4f0.jpg",
-        "alt": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？"
+        "url": "https://static001.infoq.cn/resource/image/41/86/4164yyb8efb2e9d5b6a9e9c60f92d686.jpg",
+        "alt": "Quick BI 数据分析智能体的可靠工程实践"
       }
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/c4/23/c4b9424860eaa4f93e45351ff365b423.png",
-        "alt": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”"
+        "url": "https://static001.infoq.cn/resource/image/72/b9/725423674b176565b6f64036ef1716b9.jpg",
+        "alt": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了"
       }
     }
   ]
