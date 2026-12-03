@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T22:13:15.633Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "黄仁勋国会作证承认芯片走私、MiniMax发3T级M4、八巨头联手推后量子加密，AI算力与安全格局同夜生变。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 15360
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "MiniMax发布2.74万亿参数M4，主打低HBM依赖",
+      "summary": "MiniMax于12月3日发布M4大模型，总参数2.74万亿、激活参数660亿、上下文100万token，官方称新架构显著降低对HBM的依赖，可在算力受限条件下扩展前沿能力。权重承诺开放但尚未放出。受此及大模型出海政策消息带动，MiniMax港股当日一度大涨约21%，与另一家大模型公司集体走强。",
+      "why": "在高端HBM受出口管制约束的背景下，“大参数+低HBM”路线若成立，将改变国产大模型的算力成本曲线和训练可行性判断。对开发者而言，这意味着国产开源/开放权重模型可能再次缩小与闭源旗舰的差距，值得关注其权重实际开放时间与实测表现。",
+      "divergence": "官方强调架构创新可绕开HBM瓶颈，但权重未发布、缺乏第三方复现，外界对“低HBM依赖”的实际幅度仍存疑。",
+      "source": {
+        "name": "Bing:NVIDIA chip launch",
+        "url": "https://www.news.cn/enterprise/20261203/f0af150c11c24253b7271f1a886a568a/c.html"
+      },
+      "image": {
+        "url": "",
+        "alt": "陈振宇：人工智能x科学计算，是化工产业研发升级的星使答案"
+      },
+      "matchedKeywords": [
+        "MiniMax",
+        "M4",
+        "HBM"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "OpenAI、Anthropic等八巨头联手呼吁升级后量子加密",
+      "summary": "12月3日，OpenAI、Anthropic、苹果、谷歌、亚马逊、微软、Cloudflare、甲骨文等联合发表声明，支持美国政府关于尽快迁移到后量子密码标准的呼吁，警告AI加速破解能力使现有加密体系面临“不再是演习”的现实威胁。消息引发市场对AI密码学风险的担忧，比特币价格跌至两年低点。",
+      "why": "这是竞争最激烈的几家AI公司罕见联合行动，意味着后量子迁移从学术议题变成有明确时间压力的合规工程。对企业和开发者而言，加密迁移将带来一轮基础设施改造需求与安全岗位机会；对加密资产市场则是直接的情绪冲击。",
+      "divergence": "厂商声明强调威胁紧迫性，但美国相关机构尚未给出强制迁移时间表，业界对“AI何时真正能破现有加密”的判断分歧明显。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1222084.jpg",
+        "alt": "OpenAI、Anthropic等八巨头联手呼吁升级后量子加密"
+      },
+      "matchedKeywords": [
+        "后量子加密",
+        "OpenAI",
+        "Anthropic"
+      ]
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "谷歌向CNCF捐赠Agent Substrate与gVisor",
+      "summary": "谷歌宣布将面向大规模AI智能体的Agent Substrate及沙箱运行时gVisor捐赠给云原生计算基金会CNCF，为智能体提供隔离与安全保障的基础设施标准。此举与近期openJiuwen等团队推进的多副本高可用Agent架构形成呼应，指向Agent从Demo走向生产所需的运行时底座。",
+      "why": "Agent落地生产最大的障碍之一是隔离、权限与安全边界，谷歌把关键组件交给中立基金会，可能加速形成事实标准，降低企业自建Agent运行时的成本。对做Agent平台和基础设施的团队，这是需要跟进的技术路线与生态站位信号。",
+      "divergence": "无",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/82/c5/82b78f33e7293321c7217ee695718ac5.png",
+        "alt": "谷歌向CNCF捐赠Agent Substrate与gVisor"
+      },
+      "matchedKeywords": [
+        "Agent Substrate",
+        "gVisor",
+        "CNCF"
+      ]
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "央行：完善AI企业融资支持体系，推动大模型出海",
+      "summary": "12月3日，央行行长潘功胜在央行与国际货币基金组织“人工智能、货币政策和金融稳定”高级别会议上表示，将进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度与多元化水平，并称AI等技术正深刻改变中国资本市场结构。同期商务部等八部门发文提出稳妥有序推动云计算、大模型等AI服务出海。",
+      "why": "这是货币与产业政策同时向AI倾斜的明确信号，融资支持叠加出海导向，将影响AI创业公司的资本路径与商业化选择。对关注就业与行业机会的读者，政策扶持方向往往对应未来一两年的岗位与资源流向。",
+      "divergence": "无",
+      "source": {
+        "name": "Bing:人工智能 行业",
+        "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/df/8c/df209292aab4c552cd21e4a6yyd3a58c.png",
+        "alt": "央行：完善AI企业融资支持体系，推动大模型出海"
+      },
+      "matchedKeywords": [
+        "央行",
+        "融资",
+        "大模型出海"
+      ]
+    },
+    {
+      "rank": 5,
+      "topic": "科技产品与硬件",
+      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+      "summary": "If only the real ones were this easy to make.",
+      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/"
+      },
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/l-intro-1796334430.jpg",
+        "alt": "Dune 3 is getting an IMAX projector-shaped popcorn bucket"
+      },
+      "translation": {
+        "title": "《沙丘3》将推出IMAX放映机造型的爆米花桶",
+        "summary": "要是真的放映机也这么容易做就好了。",
+        "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
+      }
+    }
+  ]
+}

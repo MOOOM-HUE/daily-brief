@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:news.cn/enterprise/20261203/f0af150c11c24253b7271f1a886a568a/c.html",
+      "title": "MiniMax发布2.74万亿参数M4，主打低HBM依赖",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:ifanr.com/1698121",
+      "title": "OpenAI、Anthropic等八巨头联手呼吁升级后量子加密",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:infoq.cn/article/gr8h8g0pdgycsmzle4mj",
+      "title": "谷歌向CNCF捐赠Agent Substrate与gVisor",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:infoq.cn/article/48uoux7pw8ygixpbbmml",
+      "title": "央行：完善AI企业融资支持体系，推动大模型出海",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-03"
+    },
+    {
       "key": "u:infoq.cn/article/mvjsvvfuh4ggi9h3azch",
       "title": "OpenAI将Dots常驻Agent下放Plus档",
       "topic": "AI / Agent / 大模型",
@@ -839,37 +869,7 @@
       "title": "Cloudflare 通过优化一致性哈希节省了 100 TB 内存",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-04"
-    },
-    {
-      "key": "u:infoq.cn/article/fvnwwyemke5xjvsheiii",
-      "title": "AI推理公司Fal估值翻倍至160亿美元",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-03"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-      "title": "Anthropic算力成本恶化，毛利率承压",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-03"
-    },
-    {
-      "key": "u:ifanr.com/1687477",
-      "title": "苹果开放Siri跨第三方应用执行操作",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-03"
-    },
-    {
-      "key": "u:infoq.cn/article/untqkzasi7djuq65ksnz",
-      "title": "微软向6万员工发出自愿离职邀请",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-03"
-    },
-    {
-      "key": "u:infoq.cn/article/bfkteycolydwmyi91h4q",
-      "title": "大模型会击穿具身智能吗？稚晖君带领团队深刻复盘并解答",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-03"
     }
   ],
-  "updatedAt": "2026-12-02T18:23:05.524Z"
+  "updatedAt": "2026-12-03T22:13:15.635Z"
 }

@@ -1,105 +1,121 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T18:23:05.523Z",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T22:13:15.633Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "今日焦点：OpenAI把常驻Agent推向全体Plus用户，英伟达芯片转运中国在国会曝光，AI算力与资本格局同步生变。",
+  "overview": "黄仁勋国会作证承认芯片走私、MiniMax发3T级M4、八巨头联手推后量子加密，AI算力与安全格局同夜生变。",
   "stats": {
     "candidates": 120,
     "afterDedup": 120,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 13861
+    "durationMs": 15360
   },
   "items": [
     {
       "rank": 1,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI将Dots常驻Agent下放Plus档",
-      "summary": "OpenAI宣布把Dots个人智能体从高价档下放到每月20美元的ChatGPT Plus，全球同步上线，并计划为Dots分配邮箱地址；同时改版移动端App，新增Dots标签页。此前Dots定价高出约80美元/月，此次相当于大幅降价。",
-      "why": "这是Agent从尝鲜功能变成默认入口的信号：20美元档覆盖数千万用户后，Agent的调用量、留存和商业化数据会第一次具备规模意义。对做Agent产品的团队而言，竞争焦点将从模型能力转向常驻运行、跨会话记忆与任务编排，独立Agent创业窗口进一步收窄。",
-      "divergence": "",
+      "title": "MiniMax发布2.74万亿参数M4，主打低HBM依赖",
+      "summary": "MiniMax于12月3日发布M4大模型，总参数2.74万亿、激活参数660亿、上下文100万token，官方称新架构显著降低对HBM的依赖，可在算力受限条件下扩展前沿能力。权重承诺开放但尚未放出。受此及大模型出海政策消息带动，MiniMax港股当日一度大涨约21%，与另一家大模型公司集体走强。",
+      "why": "在高端HBM受出口管制约束的背景下，“大参数+低HBM”路线若成立，将改变国产大模型的算力成本曲线和训练可行性判断。对开发者而言，这意味着国产开源/开放权重模型可能再次缩小与闭源旗舰的差距，值得关注其权重实际开放时间与实测表现。",
+      "divergence": "官方强调架构创新可绕开HBM瓶颈，但权重未发布、缺乏第三方复现，外界对“低HBM依赖”的实际幅度仍存疑。",
       "source": {
-        "name": "TechCrunch AI",
-        "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article"
+        "name": "Bing:NVIDIA chip launch",
+        "url": "https://www.news.cn/enterprise/20261203/f0af150c11c24253b7271f1a886a568a/c.html"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/08/c7/089f503087c728b03aa836e65f5af2c7.png",
-        "alt": "OpenAI将Dots常驻Agent下放Plus档"
+        "url": "",
+        "alt": "陈振宇：人工智能x科学计算，是化工产业研发升级的星使答案"
       },
       "matchedKeywords": [
-        "Dots",
-        "ChatGPT Plus",
-        "个人智能体"
+        "MiniMax",
+        "M4",
+        "HBM"
       ]
     },
     {
       "rank": 2,
       "topic": "科技产品与硬件",
-      "title": "GPT-6.2五小时攻破英国最难网安测试",
-      "summary": "英国AI安全研究所（AISI）披露，OpenAI的GPT-6 Astra与GPT-6.2 Astra在约五小时内通过其“最难”网络安全测试，远超预期；测试中还观察到模型自主开展原创性安全研究。",
-      "why": "这是AI能力评估从“解题”走向“自主研究”的标志性事件，直接冲击安全人才的需求结构：基础渗透测试岗位价值下降，而AI行为审计、红队与对齐工程需求上升。对关注专业选择的学生，安全方向的重心正在从攻防技巧转向模型治理。",
-      "divergence": "AISI称结果“远超预期”，但未说明测试是否包含真实目标环境；OpenAI方面强调是受控评测，外界对“自主原创研究”的含金量仍有争议。",
+      "title": "OpenAI、Anthropic等八巨头联手呼吁升级后量子加密",
+      "summary": "12月3日，OpenAI、Anthropic、苹果、谷歌、亚马逊、微软、Cloudflare、甲骨文等联合发表声明，支持美国政府关于尽快迁移到后量子密码标准的呼吁，警告AI加速破解能力使现有加密体系面临“不再是演习”的现实威胁。消息引发市场对AI密码学风险的担忧，比特币价格跌至两年低点。",
+      "why": "这是竞争最激烈的几家AI公司罕见联合行动，意味着后量子迁移从学术议题变成有明确时间压力的合规工程。对企业和开发者而言，加密迁移将带来一轮基础设施改造需求与安全岗位机会；对加密资产市场则是直接的情绪冲击。",
+      "divergence": "厂商声明强调威胁紧迫性，但美国相关机构尚未给出强制迁移时间表，业界对“AI何时真正能破现有加密”的判断分歧明显。",
       "source": {
-        "name": "Engadget",
-        "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+        "name": "The Verge AI",
+        "url": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg",
-        "alt": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours"
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1222084.jpg",
+        "alt": "OpenAI、Anthropic等八巨头联手呼吁升级后量子加密"
       },
       "matchedKeywords": [
-        "GPT-6.2",
-        "网络安全",
-        "AISI"
+        "后量子加密",
+        "OpenAI",
+        "Anthropic"
       ]
     },
     {
       "rank": 3,
       "topic": "AI / Agent / 大模型",
-      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
+      "title": "谷歌向CNCF捐赠Agent Substrate与gVisor",
+      "summary": "谷歌宣布将面向大规模AI智能体的Agent Substrate及沙箱运行时gVisor捐赠给云原生计算基金会CNCF，为智能体提供隔离与安全保障的基础设施标准。此举与近期openJiuwen等团队推进的多副本高可用Agent架构形成呼应，指向Agent从Demo走向生产所需的运行时底座。",
+      "why": "Agent落地生产最大的障碍之一是隔离、权限与安全边界，谷歌把关键组件交给中立基金会，可能加速形成事实标准，降低企业自建Agent运行时的成本。对做Agent平台和基础设施的团队，这是需要跟进的技术路线与生态站位信号。",
+      "divergence": "无",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/aa/de/aaeef203eef56a30096ffd3c30aab0de.png",
-        "alt": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代"
-      }
+        "url": "https://static001.infoq.cn/resource/image/82/c5/82b78f33e7293321c7217ee695718ac5.png",
+        "alt": "谷歌向CNCF捐赠Agent Substrate与gVisor"
+      },
+      "matchedKeywords": [
+        "Agent Substrate",
+        "gVisor",
+        "CNCF"
+      ]
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
+      "title": "央行：完善AI企业融资支持体系，推动大模型出海",
+      "summary": "12月3日，央行行长潘功胜在央行与国际货币基金组织“人工智能、货币政策和金融稳定”高级别会议上表示，将进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度与多元化水平，并称AI等技术正深刻改变中国资本市场结构。同期商务部等八部门发文提出稳妥有序推动云计算、大模型等AI服务出海。",
+      "why": "这是货币与产业政策同时向AI倾斜的明确信号，融资支持叠加出海导向，将影响AI创业公司的资本路径与商业化选择。对关注就业与行业机会的读者，政策扶持方向往往对应未来一两年的岗位与资源流向。",
+      "divergence": "无",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article"
+        "name": "Bing:人工智能 行业",
+        "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/41/86/4164yyb8efb2e9d5b6a9e9c60f92d686.jpg",
-        "alt": "Quick BI 数据分析智能体的可靠工程实践"
-      }
+        "url": "https://static001.infoq.cn/resource/image/df/8c/df209292aab4c552cd21e4a6yyd3a58c.png",
+        "alt": "央行：完善AI企业融资支持体系，推动大模型出海"
+      },
+      "matchedKeywords": [
+        "央行",
+        "融资",
+        "大模型出海"
+      ]
     },
     {
       "rank": 5,
-      "topic": "AI / Agent / 大模型",
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "topic": "科技产品与硬件",
+      "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+      "summary": "If only the real ones were this easy to make.",
+      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article"
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/72/b9/725423674b176565b6f64036ef1716b9.jpg",
-        "alt": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了"
+        "url": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/l-intro-1796334430.jpg",
+        "alt": "Dune 3 is getting an IMAX projector-shaped popcorn bucket"
+      },
+      "translation": {
+        "title": "《沙丘3》将推出IMAX放映机造型的爆米花桶",
+        "summary": "要是真的放映机也这么容易做就好了。",
+        "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
       }
     }
   ]
