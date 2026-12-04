@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:msn.com/zh-cn/%e6%8a%80%e6%9c%af/%e7%a1%ac%e4%bb%b6%e5%92%8c%e8%ae%be%e5%a4%87/minimax%e5%8f%91%e5%b8%833t%e7%ba%a7%e5%bc%80%e6%ba%90%e6%97%97%e8%88%b0m4-%e5%b7%b2%e5%9c%a8%e5%9b%bd%e4%ba%a7%e8%8a%af%e7%89%87%e8%b6%85%e8%8a%82%e7%82%b9%e4%b8%8a%e6%8e%a8%e7%90%86%e9%83%a8%e7%bd%b2/ar-aa2ipcax",
+      "title": "MiniMax开源3T级M4，跑通国产芯片推理",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:ifanr.com/1698594",
+      "title": "AI密码破解风险发酵，比特币跌至两年低点",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:infoq.cn/article/rgfvjeevzc3swmwozyf3",
+      "title": "谷歌发布Agent Compute Engine，安全运行智能体",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:ifanr.com/1698489",
+      "title": "2026届1270万毕业生，考研三连降岗位分化",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-03"
+    },
+    {
+      "key": "u:infoq.cn/article/lohzsy8mwjkddf4nxeur",
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-03"
+    },
+    {
       "key": "u:news.cn/enterprise/20261203/f0af150c11c24253b7271f1a886a568a/c.html",
       "title": "MiniMax发布2.74万亿参数M4，主打低HBM依赖",
       "topic": "AI / Agent / 大模型",
@@ -871,5 +901,5 @@
       "date": "2026-11-04"
     }
   ],
-  "updatedAt": "2026-12-03T22:13:15.635Z"
+  "updatedAt": "2026-12-04T11:37:23.427Z"
 }
