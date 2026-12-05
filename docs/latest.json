@@ -1,119 +1,98 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-04T11:37:23.426Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T04:36:42.403Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "今日焦点：MiniMax开源3T级M4跑通国产算力，黄仁勋国会听证承认芯片走私，AI密码风险冲击比特币。",
+  "overview": "OpenAI增长失速叠加英伟达风波，AI泡沫担忧冲击美股；台积电亚利桑那扩产与AI Agent安全并购显示产业仍在加码。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 117,
+    "afterDedup": 116,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 14590
+    "durationMs": 15163
   },
   "items": [
     {
       "rank": 1,
-      "topic": "科技产品与硬件",
-      "title": "MiniMax开源3T级M4，跑通国产芯片推理",
-      "summary": "MiniMax发布原生多模态旗舰模型M4，总参数2.74万亿、单Token激活660亿，支持百万Token上下文，编程与Computer Use能力对标国际一线。模型已在华为昇腾950DT与阿里平头哥真武M890超节点完成推理部署，国内API定价每百万Token输入5元、输出20元，安全评估后开放权重。",
-      "why": "这是国产大模型在算力受限下用MoE架构+国产芯片组合突围的标志性案例，直接验证了昇腾等国产算力承载前沿模型推理的可行性。对开发者而言，低价API与开源权重意味着可自建Agent底座；对行业而言，模型竞争正从参数转向'算力自主+生态适配'。",
-      "divergence": "部分报道强调M4'重回牌桌'、国产模型未掉队，也有分析指出其能力仍以对标国际旗舰为主、原创性突破有限，且开源权重需待安全评估后才落地。",
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI增长停滞，AI股集体承压",
+      "summary": "多家媒体报道OpenAI年化营收约500亿美元，季度增长停滞，GPT-6.2发布表现不及预期；公司内部改用“时间折现营收”指标，要求员工优先创收而非扩用户。叠加黄仁勋国会作证风波，纳指期货与AI芯片股明显下挫，英伟达跌8%-9%。",
+      "why": "这是本轮AI行情首次出现“龙头增长失速+资本市场同步定价”的组合信号。对读者而言，它直接关系到AI岗位扩张节奏、创业融资窗口和算力订单预期，值得重新评估对AI行业线性增长的假设。",
+      "divergence": "OpenAI对媒体称广告业务“快速扩张”，与“增长停滞”的报道口径存在张力；营收数字亦有500亿与百亿季度口径的差异。",
       "source": {
-        "name": "爱范儿",
-        "url": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E7%A1%AC%E4%BB%B6%E5%92%8C%E8%AE%BE%E5%A4%87/minimax%E5%8F%91%E5%B8%833t%E7%BA%A7%E5%BC%80%E6%BA%90%E6%97%97%E8%88%B0m4-%E5%B7%B2%E5%9C%A8%E5%9B%BD%E4%BA%A7%E8%8A%AF%E7%89%87%E8%B6%85%E8%8A%82%E7%82%B9%E4%B8%8A%E6%8E%A8%E7%90%86%E9%83%A8%E7%BD%B2/ar-AA2iPcAx"
+        "name": "TechCrunch AI",
+        "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署"
+        "url": "https://static001.infoq.cn/resource/image/b6/16/b6864ba3f31ca2e4aafc1acd7fb73816.png",
+        "alt": "OpenAI增长停滞，AI股集体承压"
       },
-      "matchedKeywords": [
-        "MiniMax",
-        "M4",
-        "国产芯片",
-        "开源"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 2,
       "topic": "科技产品与硬件",
-      "title": "AI密码破解风险发酵，比特币跌至两年低点",
-      "summary": "亚马逊、Anthropic、苹果、谷歌、OpenAI、微软、Cloudflare、甲骨文八家巨头联合呼吁加快向后量子密码（PQC）迁移，Cloudflare CEO警告'不要低估'。市场担忧AI加速破解现有加密体系，比特币价格跌至两年低点，纳斯达克亦宣布将启动通宵交易应对全球资本流动变化。",
-      "why": "AI与密码学的交叉风险首次被主流市场定价，说明'AI安全'已从模型对齐扩展到基础设施层。对企业和开发者而言，PQC迁移窗口正在收窄，加密资产、金融与云服务的合规改造将催生新一轮安全投入与就业需求。",
-      "divergence": "部分安全专家认为量子威胁时间表仍不确定、市场反应过度；Cloudflare等则强调风险迫近，警告不应低估。",
+      "title": "F5斥7亿美元收购AI Agent安全公司Zenity",
+      "summary": "西雅图网络厂商F5宣布以7亿美元收购AI Agent安全初创Zenity，后者用于盘点企业内部AI Agent、追踪其权限与预期行为，交易同时上调F5营收指引。此前DoorDash刚确认遭“自动化AI工具”攻击致用户数据泄露。",
+      "why": "Agent大规模落地后，“谁在用什么Agent、它能访问什么”成为企业安全的新空白，这笔并购说明Agent治理正从概念变成可付费的独立赛道。对从业者而言，Agent安全、权限审计可能成为下一个明确的就业与创业方向。",
+      "divergence": "",
       "source": {
-        "name": "The Verge AI",
-        "url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign"
+        "name": "Bing:AI Agent",
+        "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/yourprivacy.jpg",
-        "alt": "AI密码破解风险发酵，比特币跌至两年低点"
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796426387293-1.jpg",
+        "alt": "F5斥7亿美元收购AI Agent安全公司Zenity"
       },
-      "matchedKeywords": [
-        "PQC",
-        "后量子密码",
-        "比特币",
-        "AI安全"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 3,
-      "topic": "AI / Agent / 大模型",
-      "title": "谷歌发布Agent Compute Engine，安全运行智能体",
-      "summary": "谷歌推出Agent Compute Engine，为AI智能体提供隔离、可审计的安全运行环境，配套权限与访问控制。同期AWS Lambda支持GPU推理、单卡48并发共享模型，云厂商正围绕Agent基础设施展开新一轮平台竞争。",
-      "why": "Agent从演示走向生产，最大障碍是权限失控与审计缺失，谷歌此举把'Agent运行时'变成云平台新战场。对企业和开发者意味着Agent部署有了标准化底座，也预示云厂商下一轮收入增长点从模型API转向Agent托管与治理。",
-      "divergence": "暂无重大分歧。",
+      "topic": "大学 / 专业 / 就业",
+      "title": "2027届毕业生1299万，春招提前批抢跑",
+      "summary": "教育部预计2027届高校毕业生达1299万人，同比再增29万。京东12月1日开放春招提前批，小米、美团、字节、安永、宝洁等将在12月密集放岗；同时2026年考研报名343万，三年减少131万，但统考录取率仍约14%。",
+      "why": "毕业生总量继续创新高而考研分流减弱，意味着本科就业竞争进一步加剧，12月这波提前批是应届生少有的窗口期。对读者而言，招聘节奏整体前移、项目经历权重上升，是今年求职策略必须调整的信号。",
+      "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article"
+        "name": "Bing:校招 秋招",
+        "url": "https://news.qq.com/rain/a/20261204A0DQ1700"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/14/66/14369817a981962f22f750a4dfa7b966.jpeg",
-        "alt": "谷歌发布Agent Compute Engine，安全运行智能体"
+        "url": "https://inews.gtimg.com/om_ls/OZTsfWn5Q3kzR6NfFwOTMVa4-kz9eRUe-Ba_HKbkn4r9YAA_330330/0",
+        "alt": "2027届毕业生1299万，春招提前批抢跑"
       },
-      "matchedKeywords": [
-        "Agent",
-        "谷歌",
-        "云平台",
-        "安全"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 4,
-      "topic": "科技产品与硬件",
-      "title": "2026届1270万毕业生，考研三连降岗位分化",
-      "summary": "教育部数据显示2026届高校毕业生达1270万人，同比增48万再创新高；考研报名343万，较2023年峰值474万连续三年下降。多家调研显示应届生签约落实比例回落，校招岗位扩张跟不上供给，部分学科国家线不降反升，图书情报涨8分、教育学涨6分。",
-      "why": "供给创新高与考研降温同时发生，意味着更多年轻人直接涌入就业市场，学历信号进一步贬值、岗位分化加剧。对读者而言，专业选择与技能组合（尤其AI相关实操能力）比学历层级更能决定起薪与机会窗口。",
-      "divergence": "有观点认为考研人数下降会缓解竞争，但分数线与签约数据表明优质岗位竞争反而更激烈。",
-      "source": {
-        "name": "Bing:校招 秋招",
-        "url": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "image": {
-        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/b8a56cbc-bf6f-4d93-8b66-82c3e7196f6a-scaled.jpg",
-        "alt": "2026届1270万毕业生，考研三连降岗位分化"
-      },
-      "matchedKeywords": [
-        "毕业生",
-        "考研",
-        "校招",
-        "就业"
-      ]
-    },
-    {
-      "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/a8/8f/a874a19a2d39c1d4507531e85034cf8f.png",
-        "alt": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘"
+        "url": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png",
+        "alt": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/18/d1/1803a9532f3e3b5137d1df50624487d1.png",
+        "alt": "电商广告模型的生成式演进与后训练实践｜AICon北京"
       }
     }
   ]

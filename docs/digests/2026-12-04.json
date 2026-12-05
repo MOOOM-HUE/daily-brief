@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T04:36:42.403Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "OpenAI增长失速叠加英伟达风波，AI泡沫担忧冲击美股；台积电亚利桑那扩产与AI Agent安全并购显示产业仍在加码。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 116,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 15163
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI增长停滞，AI股集体承压",
+      "summary": "多家媒体报道OpenAI年化营收约500亿美元，季度增长停滞，GPT-6.2发布表现不及预期；公司内部改用“时间折现营收”指标，要求员工优先创收而非扩用户。叠加黄仁勋国会作证风波，纳指期货与AI芯片股明显下挫，英伟达跌8%-9%。",
+      "why": "这是本轮AI行情首次出现“龙头增长失速+资本市场同步定价”的组合信号。对读者而言，它直接关系到AI岗位扩张节奏、创业融资窗口和算力订单预期，值得重新评估对AI行业线性增长的假设。",
+      "divergence": "OpenAI对媒体称广告业务“快速扩张”，与“增长停滞”的报道口径存在张力；营收数字亦有500亿与百亿季度口径的差异。",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b6/16/b6864ba3f31ca2e4aafc1acd7fb73816.png",
+        "alt": "OpenAI增长停滞，AI股集体承压"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "F5斥7亿美元收购AI Agent安全公司Zenity",
+      "summary": "西雅图网络厂商F5宣布以7亿美元收购AI Agent安全初创Zenity，后者用于盘点企业内部AI Agent、追踪其权限与预期行为，交易同时上调F5营收指引。此前DoorDash刚确认遭“自动化AI工具”攻击致用户数据泄露。",
+      "why": "Agent大规模落地后，“谁在用什么Agent、它能访问什么”成为企业安全的新空白，这笔并购说明Agent治理正从概念变成可付费的独立赛道。对从业者而言，Agent安全、权限审计可能成为下一个明确的就业与创业方向。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:AI Agent",
+        "url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796426387293-1.jpg",
+        "alt": "F5斥7亿美元收购AI Agent安全公司Zenity"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "大学 / 专业 / 就业",
+      "title": "2027届毕业生1299万，春招提前批抢跑",
+      "summary": "教育部预计2027届高校毕业生达1299万人，同比再增29万。京东12月1日开放春招提前批，小米、美团、字节、安永、宝洁等将在12月密集放岗；同时2026年考研报名343万，三年减少131万，但统考录取率仍约14%。",
+      "why": "毕业生总量继续创新高而考研分流减弱，意味着本科就业竞争进一步加剧，12月这波提前批是应届生少有的窗口期。对读者而言，招聘节奏整体前移、项目经历权重上升，是今年求职策略必须调整的信号。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:校招 秋招",
+        "url": "https://news.qq.com/rain/a/20261204A0DQ1700"
+      },
+      "image": {
+        "url": "https://inews.gtimg.com/om_ls/OZTsfWn5Q3kzR6NfFwOTMVa4-kz9eRUe-Ba_HKbkn4r9YAA_330330/0",
+        "alt": "2027届毕业生1299万，春招提前批抢跑"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/68/af/6855765deabb64e0a9844d42d929f1af.png",
+        "alt": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/18/d1/1803a9532f3e3b5137d1df50624487d1.png",
+        "alt": "电商广告模型的生成式演进与后训练实践｜AICon北京"
+      }
+    }
+  ]
+}
