@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:ifanr.com/1698991",
+      "title": "OpenAI与Anthropic联手披露AI发现密码学弱点",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "u:finance.sina.com.cn/money/smjj/smdt/2026-12-06/doc-inkcefkr7734688.shtml",
+      "title": "F5斥9亿美元收购Zenity，押注AI Agent安全",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "u:sspai.com/post/120053",
+      "title": "2027届考研报名347万，三年来首次回升",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "u:infoq.cn/article/bddoiabrmvihsqqmrfyd",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "u:infoq.cn/article/xmvfsmnktp214ekmza4g",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-05"
+    },
+    {
       "key": "u:infoq.cn/article/hjavafamzohphfubc0sn",
       "title": "OpenAI增长停滞，AI股集体承压",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "早报｜触屏MacBook Pro开卖即缺货/仰望U9 Xtreme突破503kph/博世吴永桥：汽车不该拿来订咖啡机票",
       "topic": "科技产品与硬件",
       "date": "2026-11-06"
-    },
-    {
-      "key": "u:sohu.com/a/1097738789_121157270",
-      "title": "美股AI硬件链遭抛售，民主党推禁超级智能立法",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-05"
-    },
-    {
-      "key": "u:theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-      "title": "Claude接入银行账户，推个人财务功能",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-05"
-    },
-    {
-      "key": "u:infoq.cn/article/5s2oa0bllgr8fplkq2uk",
-      "title": "2026 年 PyTorch 大会：谷歌和 Meta 开源 TorchTPU，在 TPU 上原生支持 PyTorch",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-05"
-    },
-    {
-      "key": "u:infoq.cn/article/jbdvouxhewn0oe6nfklo",
-      "title": "从仓储到配送，全程由 AI“指挥”：京东物流“超脑”3.0 的工业级 AI 实践",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-05"
-    },
-    {
-      "key": "u:infoq.cn/article/4iusd2wp28ua4jd5fhg2",
-      "title": "AI Native 企业研发工具链：架构重构与持续演进｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-05"
     }
   ],
-  "updatedAt": "2026-12-05T04:36:42.404Z"
+  "updatedAt": "2026-12-06T04:09:39.608Z"
 }

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T04:09:39.607Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "OpenAI与Anthropic罕见联手披露AI发现互联网密码学弱点，成为昨日最大变量；国内大模型转向具身智能与国产算力，就业端结构性变化持续。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 115,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 14525
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "科技产品与硬件",
+      "title": "OpenAI与Anthropic联手披露AI发现密码学弱点",
+      "summary": "两家公司12月5日发布联合声明，称各自未公开的前沿模型独立发现了支撑互联网安全的密码学数学问题中的弱点，已向NSA等机构通报，并宣布把抗量子加密迁移计划从数年后提前至2027年，同时限制相关研究访问。",
+      "why": "这是首次由AI系统自主发现基础安全层缺陷并触发国家级预警，意味着模型能力已触及密码学这类高门槛领域。对从业者而言，安全合规、后量子迁移将从远期议题变成两年内的工程任务，相关岗位与预算会快速增加。",
+      "divergence": "两家公司强调“暂不构成直接威胁”，但部分安全媒体与评论认为声明措辞含糊、披露细节不足，质疑其同时限制研究访问是在以安全之名收紧信息。",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1698991?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796514113881-6.jpg",
+        "alt": "OpenAI与Anthropic联手披露AI发现密码学弱点"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "大学 / 专业 / 就业",
+      "title": "F5斥9亿美元收购Zenity，押注AI Agent安全",
+      "summary": "F5以约9亿美元收购AI Agent安全初创公司Zenity，创始人各获约1亿美元，交易被解读为“AI Agent需要保镖”。同期Shopify披露黑五网一期间AI渠道订单明显上升，沃尔玛则推出让AI Agent在限额内代付的机制。",
+      "why": "Agent从演示走向真实交易授权后，“谁在替员工或用户执行操作”成为企业安全的新缺口，F5的收购给出估值锚点。Agent身份、权限与审计可能成为明年企业软件采购的独立品类，也是创业与就业的新方向。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:AI Agent",
+        "url": "https://finance.sina.com.cn/money/smjj/smdt/2026-12-06/doc-inkcefkr7734688.shtml"
+      },
+      "image": {
+        "url": "",
+        "alt": "盈峰视点｜海外AI叙事降温、国内两融回升，A股或仍将延续结构性行情"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "科技产品与硬件",
+      "title": "2027届考研报名347万，三年来首次回升",
+      "summary": "2027届考研报名人数为347万，较上届增加4万，结束连续三年下降；往届生占比已超过55%。同期2026届全国高校毕业生达1270万人，同比增加48万，央企启动扩岗增招专项行动，计划招聘毕业生超70万。",
+      "why": "报名回升叠加往届生过半，说明就业压力正把更多人推回考场，竞争结构从“应届比拼”转向“有经验者复考”。对在校生而言，考研与春招的时间冲突更尖锐；对高校与培训机构，则意味着二战三战群体的服务需求持续扩大。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:考研 分数线",
+        "url": "https://sspai.com/post/120053"
+      },
+      "image": {
+        "url": "https://rssfile.sspai.com/2026/8/16/article/32a7bbb1-000e-d50f-a8f4-2c321e5c6f18.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1",
+        "alt": "2027届考研报名347万，三年来首次回升"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/99/d6/99e6819189cb1eec94467999602353d6.jpg",
+        "alt": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b0/3d/b03087b8156592c6bfb2b50e2cc5753d.jpg",
+        "alt": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度"
+      }
+    }
+  ]
+}
