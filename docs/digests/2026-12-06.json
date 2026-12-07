@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T04:25:09.446Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日焦点：苹果拟建AI Agent应用商店、MiniMax M4以国产算力突围、摩尔线程2万卡交付，AI Agent生态与国产算力成主线。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 118,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 12768
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "苹果拟建AI Agent应用商店，Siri转型入口",
+      "summary": "据The Verge等报道，苹果正讨论为AI Agent打造专属应用商店，让Siri接入第三方服务，并借此守住App Store收入。此前已有消息称苹果施压Siri团队，目标2027年做成自主智能体。",
+      "why": "若成真，苹果将把Agent分发的入口权握在手中，重演当年App Store的生态红利；对开发者而言，这意味着新的分发渠道与抽成规则，值得提前评估接入策略。",
+      "divergence": "报道称苹果仍在“讨论/探索”阶段，具体形态与时间表未定，部分媒体将其解读为已定战略，存在过度解读。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.infoq.cn/article/TZV3OCtBHI9eDjk65GY0?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/55/5a/55195907374b7f9814fc33f31cb7975a.jpg",
+        "alt": "苹果拟建AI Agent应用商店，Siri转型入口"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "MiniMax发布M4：国产算力上推理快2-3倍",
+      "summary": "MiniMax发布2.74万亿参数原生多模态MoE模型M4，并公开在华为昇腾950DT上的推理账本：单卡每秒1589 Token，折算每小时约114元，接近DeepSeek的118元。创始人闫俊杰自评M4“只有50分”，并透露将发网络安全专用模型。",
+      "why": "在美国新芯片管制背景下，M4把“国模+国芯”从能跑通推进到能算账，直接关系到国内大模型厂商的算力成本结构与商业化可行性，是观察国产替代真实进度的关键样本。",
+      "divergence": "官方自评仅50分，与“国内最好模型”的市场宣传存在落差；单卡性能数据为厂商自报，尚缺第三方复现。",
+      "source": {
+        "name": "Bing:芯片 发布",
+        "url": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E9%80%9A%E7%94%A8/%E6%9C%AC%E5%9C%B0%E9%83%A8%E7%BD%B2%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%98%BE%E5%AD%98%E6%80%8E%E4%B9%88%E7%AE%97-%E5%A5%97%E7%94%A8%E8%BF%993%E4%B8%AA%E5%85%AC%E5%BC%8F%E5%B0%91%E8%8A%B1%E5%86%A4%E6%9E%89%E9%92%B1/ar-AA2j0902"
+      },
+      "image": {
+        "url": "",
+        "alt": "本地部署大模型显存怎么算? 套用这3个公式少花冤枉钱"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/YEuOLUXkGDBjuqGyuhRE?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/ca/e1/ca0ca75469616d6a4e51b1373735c3e1.jpg",
+        "alt": "5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/geGEpCAjKxRhcAyANPhu?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/12/16/12d7c3a07e45dca94290b6e404956616.jpg",
+        "alt": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/JvTsTTauhx5oWuehW0fQ?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/2e/fe/2ed1f0a29fb833000de8da69acc67efe.jpg",
+        "alt": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱"
+      }
+    }
+  ]
+}

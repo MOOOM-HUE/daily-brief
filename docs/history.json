@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/tzv3octbhi9edjk65gy0",
+      "title": "苹果拟建AI Agent应用商店，Siri转型入口",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "u:msn.com/zh-cn/%e6%8a%80%e6%9c%af/%e9%80%9a%e7%94%a8/%e6%9c%ac%e5%9c%b0%e9%83%a8%e7%bd%b2%e5%a4%a7%e6%a8%a1%e5%9e%8b%e6%98%be%e5%ad%98%e6%80%8e%e4%b9%88%e7%ae%97-%e5%a5%97%e7%94%a8%e8%bf%993%e4%b8%aa%e5%85%ac%e5%bc%8f%e5%b0%91%e8%8a%b1%e5%86%a4%e6%9e%89%e9%92%b1/ar-aa2j0902",
+      "title": "MiniMax发布M4：国产算力上推理快2-3倍",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "u:infoq.cn/article/yeuoluxkgdbjuqgyuhre",
+      "title": "5100枚中本聪时代比特币连夜出逃、八大巨头紧急联署，全网99%加密锁面临大修",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "u:infoq.cn/article/gegepcajkxrhcayanphu",
+      "title": "快了 3 到 10 倍，但“Cursor”没了：马斯克把最受程序员欢迎的名字改成了 Grok Build",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "u:infoq.cn/article/jvtsttauhx5owuehw0fq",
+      "title": "AI 修 CI、AI 批 PR：开发者担心测试被悄悄削弱",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-06"
+    },
+    {
       "key": "u:ifanr.com/1698991",
       "title": "OpenAI与Anthropic联手披露AI发现密码学弱点",
       "topic": "科技产品与硬件",
@@ -869,37 +899,7 @@
       "title": "从约束到进化：Ontology 与 AI 自迭代的实践｜AICon北京",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-07"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/ai%e5%9f%ba%e7%a1%80%e8%ae%be%e6%96%bd%e4%ba%ae%e7%9b%b8-%e4%b8%ad%e5%9b%bd%e7%a7%bb%e5%8a%a8%e6%99%ba%e8%83%bd%e7%bd%91%e6%ad%a3%e5%bc%8f%e5%8f%91%e5%b8%83/ar-aa2gvfzm",
-      "title": "OpenAI再融110亿美元，估值1.25万亿",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-06"
-    },
-    {
-      "key": "u:infoq.cn/article/k1bcibhxeu3wlijdusgr",
-      "title": "CyberwIIOS：如何驾驭大模型在 OT 侧跨越“幻觉”与“失控”｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-06"
-    },
-    {
-      "key": "u:infoq.cn/article/pmngphellj8hkfikmjuu",
-      "title": "线上 Worker 变慢，本地却复现不了？Cloudflare 让开发者直接看生产环境火焰图",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-06"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-      "title": "Crusoe sells troubled Wyoming data center project to Google",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-06"
-    },
-    {
-      "key": "u:ifanr.com/1688251",
-      "title": "早报｜触屏MacBook Pro开卖即缺货/仰望U9 Xtreme突破503kph/博世吴永桥：汽车不该拿来订咖啡机票",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-06"
     }
   ],
-  "updatedAt": "2026-12-06T04:09:39.608Z"
+  "updatedAt": "2026-12-07T04:25:09.447Z"
 }
