@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:msn.cn/zh-cn/%e6%8a%80%e6%9c%af/%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/%e9%98%bf%e9%87%8c%e6%96%b0%e4%b8%80%e4%bb%a3%e8%a7%86%e9%a2%91%e5%a4%a7%e6%a8%a1%e5%9e%8bhappywan%e5%8f%91%e5%b8%83-%e5%8d%95%e6%ac%a1%e5%8f%af%e7%9b%b4%e5%87%ba45%e7%a7%92%e8%a7%86%e9%a2%91/ar-aa2j5jxx",
+      "title": "阿里发布HappyWan，45秒直出视频对标字节",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "u:top168.com/news/show-992072.html",
+      "title": "英伟达、微软、OpenAI联手打通AI智能体",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "u:wap.cj.sina.cn/pc/7x24/5265138",
+      "title": "16部门发文：扩大软件与信息服务就业容量",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "u:sohu.com/a/1111707176_114822",
+      "title": "教育部：2027届扩大硕士招生规模",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "u:infoq.cn/article/sk9dfncf6ph06yrsog2d",
+      "title": "Amodei怒怼“Anthropic两张皮” 质疑，Altman 奔走“传道”、疾呼“别发疯”",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-07"
+    },
+    {
       "key": "u:infoq.cn/article/tzv3octbhi9edjk65gy0",
       "title": "苹果拟建AI Agent应用商店，Siri转型入口",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "M6 MacBook Pro 体验：38 块的灵魂，一万五的身体",
       "topic": "科技产品与硬件",
       "date": "2026-11-08"
-    },
-    {
-      "key": "u:finance.sina.cn/2026-11-07/detail-inixxcvy8144569.d.html?vt=4",
-      "title": "OpenAI融资110亿美元，估值1.25万亿低于预期",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-07"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261107a07tmf00?adchannelid=news",
-      "title": "九大AI智能体挑战国家实验室开放课题全部未过关",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-07"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261107a07bhk00",
-      "title": "苹果首款触屏MacBook Pro开售，22999元起",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-07"
-    },
-    {
-      "key": "u:sohu.com/a/1098596504_122747234",
-      "title": "2026届1270万毕业生离校，考研三年减少131万人",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-07"
-    },
-    {
-      "key": "u:infoq.cn/article/sy9xmk3zj3jpwhbn5fqv",
-      "title": "从约束到进化：Ontology 与 AI 自迭代的实践｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-07"
     }
   ],
-  "updatedAt": "2026-12-07T04:25:09.447Z"
+  "updatedAt": "2026-12-08T08:26:13.472Z"
 }
