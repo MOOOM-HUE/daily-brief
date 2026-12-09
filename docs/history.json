@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/4f6lmwhr64pry1heo9fz",
+      "title": "微软警告AI Agent已失控，呼吁立法",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "u:ifanr.com/1699870",
+      "title": "3130万亿Token：Agent接管八成用量",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "u:worldjournal.com/wj/story/121339/9929342",
+      "title": "OpenAI与Anthropic遭廉价中国模型冲击",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "u:infoq.cn/article/21oodbfcfk9s5hm8grxk",
+      "title": "“Vibe Coding 坑死人”：明星平台突然停服，留给150万用户一堆跑不通的AI代码",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "u:infoq.cn/article/w5anetoymfj3vmkf2wgj",
+      "title": "从使用插件到创造插件，体验 JiuwenAgentOS 的自我扩展能力",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-08"
+    },
+    {
       "key": "u:msn.cn/zh-cn/%e6%8a%80%e6%9c%af/%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/%e9%98%bf%e9%87%8c%e6%96%b0%e4%b8%80%e4%bb%a3%e8%a7%86%e9%a2%91%e5%a4%a7%e6%a8%a1%e5%9e%8bhappywan%e5%8f%91%e5%b8%83-%e5%8d%95%e6%ac%a1%e5%8f%af%e7%9b%b4%e5%87%ba45%e7%a7%92%e8%a7%86%e9%a2%91/ar-aa2j5jxx",
       "title": "阿里发布HappyWan，45秒直出视频对标字节",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "触觉也能 Token 化！蚂蚁灵波发布通用触觉模型，把“具身原生”推进到机器人指尖",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-09"
-    },
-    {
-      "key": "u:jiemian.com/article/15307729.html",
-      "title": "苹果施压Siri转型，2027年做成自主智能体",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-08"
-    },
-    {
-      "key": "u:infoq.cn/article/xd9o6tyq8glon3dmiwpg",
-      "title": "Linux被AI挖出2.5小时一个零日漏洞",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-08"
-    },
-    {
-      "key": "u:infoq.cn/article/6kudzak0ifkkvigrgzir",
-      "title": "2.5小时一个零日，400多个root提权：Linux被AI挖成了筛子，人类逆向几周才看懂一个",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-08"
-    },
-    {
-      "key": "u:infoq.cn/article/wuarox9mhiaoywpgrxpp",
-      "title": "从“能写代码”到“能交付”：腾讯轻量云 LoopForge 多 Agent 编排实践｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-08"
-    },
-    {
-      "key": "u:ifanr.com/1688127",
-      "title": "M6 MacBook Pro 体验：38 块的灵魂，一万五的身体",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-08"
     }
   ],
-  "updatedAt": "2026-12-08T08:26:13.472Z"
+  "updatedAt": "2026-12-09T07:48:15.840Z"
 }
