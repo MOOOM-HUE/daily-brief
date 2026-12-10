@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/9difpfs5lkqh2oep6yjp",
+      "title": "英伟达微软OpenAI结盟打通Agent上下文，Anthropic缺席",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "u:msn.cn/zh-cn/%e6%8a%80%e6%9c%af/%e6%8a%80%e6%9c%af%e5%85%ac%e5%8f%b8/%e5%85%b1%e6%8e%a2ai%e8%9e%8d%e5%90%88%e6%96%b0%e8%b7%af%e5%be%84-%e5%a4%a7%e6%b9%be%e5%8c%ba%e6%99%ba%e8%83%bd%e7%bb%88%e7%ab%af%e5%88%9b%e6%96%b0%e7%94%9f%e6%80%81%e4%ba%a4%e6%b5%81%e6%b4%bb%e5%8a%a8%e4%b8%be%e8%a1%8c/ar-aa2jghrm",
+      "title": "Pew民调：美国人对AI的看法今年显著恶化",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "u:infoq.cn/article/0vomnfwx443xsh9bkoo9",
+      "title": "AI就业冲击显现：韩国“AI作弊”困局与国内专业扩张",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "u:infoq.cn/article/pzokzfrtertru2h4xtdh",
+      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "u:infoq.cn/article/z5w2ny3cguyqv0xbjkpv",
+      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-09"
+    },
+    {
       "key": "u:infoq.cn/article/4f6lmwhr64pry1heo9fz",
       "title": "微软警告AI Agent已失控，呼吁立法",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "纽约AI安全法生效，州政府将独立测评模型",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-10"
-    },
-    {
-      "key": "u:infoq.cn/article/guys6ys7fskug8dltmjx",
-      "title": "澳洲强制AI事故上报，设新监管机构",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-09"
-    },
-    {
-      "key": "u:infoq.cn/article/dlf01vxluzplx40wmlv7",
-      "title": "openJiuwen首发Agent Device Foundation，重新定义Agent与物理世界的交互方式",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-09"
-    },
-    {
-      "key": "u:infoq.cn/article/mzlisizl9c1eurrszrpo",
-      "title": "硅谷疯炒 AI 自我进化，李飞飞、Jeff Dean 齐泼冷水：无限加速不可信",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-09"
-    },
-    {
-      "key": "u:infoq.cn/article/sbjhhysfkzibzpxqzegy",
-      "title": "Anthropic 重做源代码管理系统：提交量增长 12 倍，传统架构开始失效",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-09"
-    },
-    {
-      "key": "u:infoq.cn/article/w7vpoenbpx4y2u72wagm",
-      "title": "触觉也能 Token 化！蚂蚁灵波发布通用触觉模型，把“具身原生”推进到机器人指尖",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-09"
     }
   ],
-  "updatedAt": "2026-12-09T07:48:15.840Z"
+  "updatedAt": "2026-12-10T11:24:36.620Z"
 }
