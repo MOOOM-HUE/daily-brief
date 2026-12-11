@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:ifanr.com/1700537",
+      "title": "英伟达改芯片合规：保留AI云系统所有权",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "u:news.jschina.com.cn/gn/202612/t20261211_s6b1b4035e4b0b1e04db746b7.shtml",
+      "title": "中央经济工作会议部署2027，就业形势定调",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "u:infoq.cn/article/fqxlc0c3mgvk2xqkqfvf",
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "u:infoq.cn/article/xpe4iampk3usmh5itu0b",
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "u:infoq.cn/article/lvsbyo4uey6mai0xfoof",
+      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-10"
+    },
+    {
       "key": "u:infoq.cn/article/9difpfs5lkqh2oep6yjp",
       "title": "英伟达微软OpenAI结盟打通Agent上下文，Anthropic缺席",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "谷歌发布首款决策模型 Gemini Decision 1：9 项测试拿下 7 项第一，准确率最高92.2%",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-11"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261110a0dzoh00",
-      "title": "Anthropic IPO定价70-78美元，隐含估值1.4万亿美元",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-10"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-      "title": "OpenAI三季度营收破百亿美元，亏损仍扩大",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-10"
-    },
-    {
-      "key": "u:ifanr.com/1688883",
-      "title": "谷歌Gemini 4 Carbon开放，主打智能体蜂群",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-10"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/%e6%8a%80%e6%9c%af/%e6%8a%80%e6%9c%af%e5%85%ac%e5%8f%b8/%e9%98%bf%e9%87%8c%e5%85%a8%e6%96%b0%e4%b8%80%e4%bb%a3%e5%8d%83%e9%97%ae%e5%a4%a7%e6%a8%a1%e5%9e%8b-qwen4-%e5%8d%b3%e5%b0%86%e5%8f%91%e5%b8%83-%e9%a2%84%e8%a7%88%e7%89%88%e5%b7%b2%e9%a6%96%e5%8f%91%e4%b8%8a%e7%ba%bf/ar-aa2haxmt",
-      "title": "阿里官宣Qwen4即将发布，Max预览版已上线",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-10"
-    },
-    {
-      "key": "u:sohu.com/a/1099756878_121613636",
-      "title": "纽约AI安全法生效，州政府将独立测评模型",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-10"
     }
   ],
-  "updatedAt": "2026-12-10T11:24:36.620Z"
+  "updatedAt": "2026-12-11T12:12:08.745Z"
 }

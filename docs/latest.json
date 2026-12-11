@@ -1,98 +1,97 @@
 {
-  "date": "2026-12-09",
-  "generatedAt": "2026-12-10T11:24:36.619Z",
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T12:12:08.743Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "中央经济工作会议定调“人工智能+”，英伟达微软OpenAI结盟打通Agent上下文，小米7000亿参数循环大模型亮相，AI就业与民意出现分化。",
+  "overview": "今日焦点：AI代理治理与安全成主线，英伟达芯片合规、企业代理失控、就业结构分化同台。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 120,
+    "afterDedup": 119,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 14961
+    "durationMs": 19698
   },
   "items": [
     {
       "rank": 1,
-      "topic": "AI / Agent / 大模型",
-      "title": "英伟达微软OpenAI结盟打通Agent上下文，Anthropic缺席",
-      "summary": "英伟达、微软与OpenAI宣布结盟，推动Agent之间上下文与工具调用的互通标准，Anthropic未参与。此举被视为围绕智能体生态接口的一次阵营划分，与谷歌此前放开企业级Agent、把OpenAI和Claude变为插件的动作形成对照。",
-      "why": "Agent互操作标准决定谁能掌握智能体的“入口层”，直接影响企业选型与开发者技术栈。Anthropic缺席意味着生态可能分裂为两大阵营，做Agent产品的团队需要提前判断兼容成本与迁移风险。",
-      "divergence": "",
+      "topic": "科技产品与硬件",
+      "title": "英伟达改芯片合规：保留AI云系统所有权",
+      "summary": "黄仁勋在国会作证时宣布，英伟达将对AI云系统“保留所有权”，并更严密追踪芯片去向，以回应芯片走私至中国的质疑。这是他本月第三次就芯片出口问题赴国会作证。",
+      "why": "这是美国芯片管制从“卖硬件”转向“控使用权”的标志性变化，直接决定英伟达在华收入路径与国产算力替代节奏。对关注AI基础设施与供应链的读者，需重新评估算力采购与合规成本。",
+      "divergence": "公司称此举为强化合规，但部分议员与媒体质疑“保留所有权”能否真正阻止转运，认为执行细节仍不透明。",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article"
+        "name": "The Verge AI",
+        "url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/0f/b6/0f38d5403aa84862b122a9c127c61ab6.png",
-        "alt": "英伟达微软OpenAI结盟打通Agent上下文，Anthropic缺席"
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796977104276-1.jpg",
+        "alt": "英伟达改芯片合规：保留AI云系统所有权"
       },
       "matchedKeywords": []
     },
     {
       "rank": 2,
-      "topic": "AI / Agent / 大模型",
-      "title": "Pew民调：美国人对AI的看法今年显著恶化",
-      "summary": "Pew最新民调显示，美国公众对AI的整体态度在2026年明显转负，尤其担忧其对新闻可信度和人际关系的冲击。这一变化与AI数据中心遭地方抵制、参议员提出数据中心建设暂停法案等动向相互呼应。",
-      "why": "公众情绪转向会传导为监管压力与招聘偏好变化，直接影响AI产品的市场推广与合规成本。对计划进入或已在该行业的读者，这是判断美国AI政策风险与岗位稳定性的先行指标。",
-      "divergence": "",
+      "topic": "大学 / 专业 / 就业",
+      "title": "中央经济工作会议部署2027，就业形势定调",
+      "summary": "12月9日至10日中央经济工作会议在北京举行，部署2027年经济工作，把培育和激发内需潜力放在首位，并提出应对经济环境新变化的六项重大问题。",
+      "why": "会议定调直接影响明年财政、产业与就业政策走向，是判断招聘需求与行业景气的宏观锚点。对关注就业与专业选择的读者，政策倾斜方向将影响未来一两年的岗位供给结构。",
+      "divergence": "官方解读强调稳中求进与内需优先，市场分析则更关注地方债务与就业压力，对政策力度的评估不一。",
       "source": {
-        "name": "Engadget",
-        "url": "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E6%8A%80%E6%9C%AF%E5%85%AC%E5%8F%B8/%E5%85%B1%E6%8E%A2ai%E8%9E%8D%E5%90%88%E6%96%B0%E8%B7%AF%E5%BE%84-%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%99%BA%E8%83%BD%E7%BB%88%E7%AB%AF%E5%88%9B%E6%96%B0%E7%94%9F%E6%80%81%E4%BA%A4%E6%B5%81%E6%B4%BB%E5%8A%A8%E4%B8%BE%E8%A1%8C/ar-AA2jghrm"
+        "name": "Bing:就业形势",
+        "url": "https://news.jschina.com.cn/gn/202612/t20261211_s6b1b4035e4b0b1e04db746b7.shtml"
       },
       "image": {
         "url": "",
-        "alt": "共探AI融合新路径，大湾区智能终端创新生态交流活动举行"
+        "alt": "中央经济工作会议，2027年怎么干？"
       },
       "matchedKeywords": []
     },
     {
       "rank": 3,
       "topic": "AI / Agent / 大模型",
-      "title": "AI就业冲击显现：韩国“AI作弊”困局与国内专业扩张",
-      "summary": "报道称韩国高考状元死亡事件背后折射出普遍化的AI作弊困境，学生感叹“努力失去意义”；国内则已有超600所本科高校开设人工智能专业，成为开设数量最大的专业之一，就业与培养质量的结构性矛盾加剧。",
-      "why": "一边是AI工具瓦解传统评价体系，一边是AI专业大规模扩招，供需错配可能在数年后集中爆发。对考生与家长，这是选择专业时不可忽视的信号；对高校与雇主，则意味着人才筛选标准需要重构。",
-      "divergence": "",
-      "source": {
-        "name": "Bing:高考 专业 就业",
-        "url": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article"
-      },
-      "image": {
-        "url": "https://static001.infoq.cn/resource/image/41/71/41735ae3a69143bf4d2e082b1a10bb71.jpg",
-        "alt": "AI就业冲击显现：韩国“AI作弊”困局与国内专业扩张"
-      },
-      "matchedKeywords": []
-    },
-    {
-      "rank": 4,
-      "topic": "AI / Agent / 大模型",
-      "title": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力",
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/14/b2/149b3407946ee0bbb78d72552ec772b2.png",
-        "alt": "跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力"
+        "url": "https://static001.infoq.cn/resource/image/7a/57/7a7e031f57f1bf25a08fba7c82e49557.jpg",
+        "alt": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b5/b4/b58636fb41f21a9a8d5b286b5d6918b4.jpg",
+        "alt": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验"
       }
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/98/06/9842bf34361ff907ac155b198262c806.jpg",
-        "alt": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京"
+        "url": "https://static001.infoq.cn/resource/image/4d/26/4d8b9e42332bb4202201db43a5196c26.jpg",
+        "alt": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京"
       }
     }
   ]
