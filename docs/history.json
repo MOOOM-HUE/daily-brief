@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:sohu.com/a/1113724609_122598898",
+      "title": "OpenAI发布GPT-6.3 Astra，原生理解音视频",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "u:infoq.cn/article/h5k2zsqzhiyt2mkm2e8c",
+      "title": "Meta封杀WhatsApp上的第三方AI Agent",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "u:infoq.cn/article/pdr8vdsy5y5cfo6zma53",
+      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "u:theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "u:infoq.cn/article/el2xlv18hfxzxo9wiqo2",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-11"
+    },
+    {
       "key": "u:ifanr.com/1700537",
       "title": "英伟达改芯片合规：保留AI云系统所有权",
       "topic": "科技产品与硬件",
@@ -869,37 +899,7 @@
       "title": "具身智能高薪神话破灭：50万年薪多数员工没拿到",
       "topic": "大学 / 专业 / 就业",
       "date": "2026-11-12"
-    },
-    {
-      "key": "u:infoq.cn/article/guxztttfvwwy7yx6wmys",
-      "title": "OpenAI季度营收首破100亿美元，亏损10.9亿",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-11"
-    },
-    {
-      "key": "u:theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-      "title": "美联航禁止AI Agent代客订票",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-11"
-    },
-    {
-      "key": "u:infoq.cn/article/iacubu8fwz6g6bdlq9bv",
-      "title": "字节据报自研AI Agent，对标Meta Muse",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-11"
-    },
-    {
-      "key": "u:sohu.com/a/1100154166_122991168",
-      "title": "英国Fractile融资7.2亿美元，估值70亿",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-11"
-    },
-    {
-      "key": "u:infoq.cn/article/e7qkimuz3h0g0ie5paii",
-      "title": "谷歌发布首款决策模型 Gemini Decision 1：9 项测试拿下 7 项第一，准确率最高92.2%",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-11"
     }
   ],
-  "updatedAt": "2026-12-11T12:12:08.745Z"
+  "updatedAt": "2026-12-12T12:24:29.082Z"
 }

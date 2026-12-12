@@ -1,97 +1,111 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-11T12:12:08.743Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T12:24:29.081Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "今日焦点：AI代理治理与安全成主线，英伟达芯片合规、企业代理失控、就业结构分化同台。",
+  "overview": "OpenAI发布GPT-6.3 Astra，原生支持音视频并大幅降低额度成本；英伟达转向算力租赁，Meta封杀WhatsApp上的AI Agent；AI人才市场K型分化，考公首超考研。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 119,
+    "afterDedup": 117,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 19698
+    "durationMs": 13365
   },
   "items": [
     {
       "rank": 1,
-      "topic": "科技产品与硬件",
-      "title": "英伟达改芯片合规：保留AI云系统所有权",
-      "summary": "黄仁勋在国会作证时宣布，英伟达将对AI云系统“保留所有权”，并更严密追踪芯片去向，以回应芯片走私至中国的质疑。这是他本月第三次就芯片出口问题赴国会作证。",
-      "why": "这是美国芯片管制从“卖硬件”转向“控使用权”的标志性变化，直接决定英伟达在华收入路径与国产算力替代节奏。对关注AI基础设施与供应链的读者，需重新评估算力采购与合规成本。",
-      "divergence": "公司称此举为强化合规，但部分议员与媒体质疑“保留所有权”能否真正阻止转运，认为执行细节仍不透明。",
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI发布GPT-6.3 Astra，原生理解音视频",
+      "summary": "OpenAI于12月11日推出新一代旗舰模型GPT-6.3 Astra，首次原生支持音频与视频感知，编程任务得分达67.3%，额度提升至三倍，成本显著下降。奥特曼为上一代GPT-6.2 Astra的糟糕口碑公开致歉，称\"我们真的回来了\"。公司同时披露季度营收首破100亿美元，但亏损仍在扩大。",
+      "why": "这是OpenAI在Anthropic IPO与Gemini 4夹击下的关键反击，原生多模态意味着Agent可直接处理视频流与语音输入，将重塑应用层竞争格局。对开发者而言，额度翻三倍与成本下降直接影响产品经济模型，值得重新评估技术选型。",
+      "divergence": "OpenAI官方强调性能与成本双突破，但部分媒体指出其发布节奏仓促、致歉措辞罕见，反映上一代模型口碑危机尚未完全消解。",
       "source": {
         "name": "The Verge AI",
-        "url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign"
-      },
-      "image": {
-        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796977104276-1.jpg",
-        "alt": "英伟达改芯片合规：保留AI云系统所有权"
-      },
-      "matchedKeywords": []
-    },
-    {
-      "rank": 2,
-      "topic": "大学 / 专业 / 就业",
-      "title": "中央经济工作会议部署2027，就业形势定调",
-      "summary": "12月9日至10日中央经济工作会议在北京举行，部署2027年经济工作，把培育和激发内需潜力放在首位，并提出应对经济环境新变化的六项重大问题。",
-      "why": "会议定调直接影响明年财政、产业与就业政策走向，是判断招聘需求与行业景气的宏观锚点。对关注就业与专业选择的读者，政策倾斜方向将影响未来一两年的岗位供给结构。",
-      "divergence": "官方解读强调稳中求进与内需优先，市场分析则更关注地方债务与就业压力，对政策力度的评估不一。",
-      "source": {
-        "name": "Bing:就业形势",
-        "url": "https://news.jschina.com.cn/gn/202612/t20261211_s6b1b4035e4b0b1e04db746b7.shtml"
+        "url": "https://www.sohu.com/a/1113724609_122598898"
       },
       "image": {
         "url": "",
-        "alt": "中央经济工作会议，2027年怎么干？"
+        "alt": "OpenAI发布GPT-6.3Astra：性能提升与成本降低的重大突破 ｜#游戏资讯# #人工智能# #产品发布#"
       },
-      "matchedKeywords": []
+      "matchedKeywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "多模态"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "Meta封杀WhatsApp上的第三方AI Agent",
+      "summary": "Meta宣布将阻止第三方AI Agent接入WhatsApp，Agent应用Instinct赶在12月14日封禁前上线独立Android应用并开放iOS早期访问。同时Meta将自家Muse AI Agent扩展至Messenger与Facebook聊天。",
+      "why": "这是平台方对Agent生态的\"圈地\"信号：超级App正把Agent入口收归自有，第三方Agent面临被切断分发渠道的风险。对做Agent分发的创业者，渠道依赖已成为生死变量，独立App与多平台策略的必要性陡增。",
+      "divergence": "Meta称此举出于安全与隐私考量，但Instinct等第三方认为实质是借封禁为自家Muse Agent清除竞争。",
+      "source": {
+        "name": "Bing:AI Agent",
+        "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/36/08/36933d1abf70b63534f43e6163d4f308.jpg",
+        "alt": "Meta封杀WhatsApp上的第三方AI Agent"
+      },
+      "matchedKeywords": [
+        "Meta",
+        "WhatsApp",
+        "Muse"
+      ]
     },
     {
       "rank": 3,
       "topic": "AI / Agent / 大模型",
-      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/7a/57/7a7e031f57f1bf25a08fba7c82e49557.jpg",
-        "alt": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？"
+        "url": "https://static001.infoq.cn/resource/image/77/c8/77e5042919cff36b00eae75fd088a9c8.jpg",
+        "alt": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京"
       }
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "summary": "点击查看原文>",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article"
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/b5/b4/b58636fb41f21a9a8d5b286b5d6918b4.jpg",
-        "alt": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验"
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&amp;w=1200",
+        "alt": "AI fan films have none of their low-budget predecessors’ human charm"
+      },
+      "translation": {
+        "title": "AI粉丝电影缺乏其低预算前辈的人文魅力",
+        "summary": "今年大多数规模较大的AI“电影”，如《奥德修斯：陨落》，不过是对制片厂大片的苍白模仿。它们制作粗糙，但你能看出创作者试图模仿专业制作的高水准剧情片的观感与质感。不过，最新一批AI作品中的一部……",
+        "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
       }
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/4d/26/4d8b9e42332bb4202201db43a5196c26.jpg",
-        "alt": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京"
+        "url": "https://static001.infoq.cn/resource/image/9d/d0/9db12b1124d920767559ccbe5b1fced0.jpg",
+        "alt": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京"
       }
     }
   ]
