@@ -1,111 +1,99 @@
 {
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-12T12:24:29.081Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T10:09:23.729Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "OpenAI发布GPT-6.3 Astra，原生支持音视频并大幅降低额度成本；英伟达转向算力租赁，Meta封杀WhatsApp上的AI Agent；AI人才市场K型分化，考公首超考研。",
+  "overview": "昨日焦点：DeepSeek拟2500亿美元估值赴沪上市、OpenAI增长失速与IPO计划，国产算力生态与人才结构剧变。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 117,
+    "afterDedup": 116,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 13365
+    "durationMs": 13373
   },
   "items": [
     {
       "rank": 1,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI发布GPT-6.3 Astra，原生理解音视频",
-      "summary": "OpenAI于12月11日推出新一代旗舰模型GPT-6.3 Astra，首次原生支持音频与视频感知，编程任务得分达67.3%，额度提升至三倍，成本显著下降。奥特曼为上一代GPT-6.2 Astra的糟糕口碑公开致歉，称\"我们真的回来了\"。公司同时披露季度营收首破100亿美元，但亏损仍在扩大。",
-      "why": "这是OpenAI在Anthropic IPO与Gemini 4夹击下的关键反击，原生多模态意味着Agent可直接处理视频流与语音输入，将重塑应用层竞争格局。对开发者而言，额度翻三倍与成本下降直接影响产品经济模型，值得重新评估技术选型。",
-      "divergence": "OpenAI官方强调性能与成本双突破，但部分媒体指出其发布节奏仓促、致歉措辞罕见，反映上一代模型口碑危机尚未完全消解。",
+      "title": "DeepSeek拟2500亿美元估值赴上海IPO",
+      "summary": "据媒体报道，DeepSeek正寻求以约2500亿美元估值在上海上市，计划2027年2月初前提交申请文件，估值较几个月前大幅提升。公司尚未回应。若成行，将是国产大模型最大规模资本化事件。",
+      "why": "这是国产大模型从技术竞赛转向资本定价的关键信号：估值锚定将直接影响国内AI创业公司融资预期与人才流向，也意味着国产模型商业化进入以算力成本为核心的竞争阶段。读者若关注AI就业与投资机会，需重新评估国产模型公司的估值逻辑。",
+      "divergence": "报道称估值较数月前大幅提升，但DeepSeek未官方确认，具体估值与上市时间仍存不确定性。",
       "source": {
-        "name": "The Verge AI",
-        "url": "https://www.sohu.com/a/1113724609_122598898"
+        "name": "Bing:大模型",
+        "url": "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/deepseek%E6%8B%9F%E4%BB%A52500%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%E8%B5%B4%E4%B8%8A%E6%B5%B7%E4%B8%8A%E5%B8%82-%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%95%86%E4%B8%9A%E5%8C%96%E8%BF%9B%E5%85%A5%E7%AE%97%E5%8A%9B%E5%AE%9A%E4%BB%B7%E6%97%B6%E4%BB%A3/ar-AA2jqLR1"
       },
       "image": {
         "url": "",
-        "alt": "OpenAI发布GPT-6.3Astra：性能提升与成本降低的重大突破 ｜#游戏资讯# #人工智能# #产品发布#"
+        "alt": "DeepSeek拟以2500亿美元估值赴上海上市：国产大模型商业化进入算力定价时代"
       },
-      "matchedKeywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "多模态"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 2,
-      "topic": "AI / Agent / 大模型",
-      "title": "Meta封杀WhatsApp上的第三方AI Agent",
-      "summary": "Meta宣布将阻止第三方AI Agent接入WhatsApp，Agent应用Instinct赶在12月14日封禁前上线独立Android应用并开放iOS早期访问。同时Meta将自家Muse AI Agent扩展至Messenger与Facebook聊天。",
-      "why": "这是平台方对Agent生态的\"圈地\"信号：超级App正把Agent入口收归自有，第三方Agent面临被切断分发渠道的风险。对做Agent分发的创业者，渠道依赖已成为生死变量，独立App与多平台策略的必要性陡增。",
-      "divergence": "Meta称此举出于安全与隐私考量，但Instinct等第三方认为实质是借封禁为自家Muse Agent清除竞争。",
+      "topic": "科技产品与硬件",
+      "title": "OpenAI增长失速，拟2027年初IPO",
+      "summary": "TechCrunch报道OpenAI 11月多数营收目标未达成，增长明显放缓；同时公司已向IPO业内人士透露计划2027年上半年上市，估值待定。此前GPT-6.3 Astra发布试图以同价三倍用量挽回增长。",
+      "why": "OpenAI是行业风向标，其增长失速与IPO计划并存，说明头部AI公司正从烧钱扩张转向资本市场兑现。对读者而言，这关系到AI行业融资环境、估值体系以及相关岗位的稳定性判断。",
+      "divergence": "有报道称增长停滞是公司自身问题，也有分析认为是行业整体放缓，两种解读并存。",
       "source": {
-        "name": "Bing:AI Agent",
-        "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article"
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/36/08/36933d1abf70b63534f43e6163d4f308.jpg",
-        "alt": "Meta封杀WhatsApp上的第三方AI Agent"
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/124.jpg",
+        "alt": "OpenAI增长失速，拟2027年初IPO"
       },
-      "matchedKeywords": [
-        "Meta",
-        "WhatsApp",
-        "Muse"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 3,
       "topic": "AI / Agent / 大模型",
-      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
+      "title": "华为：明年国内大模型参数迈向10T级",
+      "summary": "华为副总裁张熙伟在2026昇腾开源软件大会上表示，明年国内大模型参数规模将从T级加速迈向10T级，昇腾超节点已成训练与推理共同选择。多家头部大模型厂商正与昇腾合作，从被动适配走向共建，昇腾称功能已基本对标CUDA。",
+      "why": "参数规模跃升与国产算力生态共建同步推进，意味着国内AI基础设施正从单点突破转向体系化替代。对开发者和求职者而言，昇腾生态的成熟度直接决定国产芯片相关岗位的技能价值与迁移成本。",
+      "divergence": "华为称昇腾功能与CUDA基本相当，但业内普遍认为软件生态壁垒仍存，实际开发体验差距有待验证。",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article"
+        "name": "Bing:大模型",
+        "url": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E6%8A%80%E6%9C%AF%E5%85%AC%E5%8F%B8/%E5%8D%8E%E4%B8%BA%E5%BC%A0%E7%86%99%E4%BC%9F-%E6%98%8E%E5%B9%B4%E5%9B%BD%E5%86%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0%E8%A7%84%E6%A8%A1%E5%B0%86%E5%8A%A0%E9%80%9F%E8%BF%88%E5%90%9110t%E7%BA%A7/ar-AA2jrso8"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/77/c8/77e5042919cff36b00eae75fd088a9c8.jpg",
-        "alt": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京"
-      }
+        "url": "",
+        "alt": "华为张熙伟：明年国内大模型参数规模将加速迈向10T级"
+      },
+      "matchedKeywords": []
     },
     {
       "rank": 4,
-      "topic": "AI / Agent / 大模型",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI prod",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
+      "topic": "大学 / 专业 / 就业",
+      "title": "中国大模型人才圈层化：200人掌控核心",
+      "summary": "凤凰网科技报道，中国大模型产业进入缩圈阶段，核心研发权力被少数元老与嫡系垄断，竞争焦点转向算力与工程能力，人才需求从科研型转向实战型。顶尖高校毕业生招聘门槛极端提高，顶会论文价值缩水，人脉背书成为关键。",
+      "why": "这直接冲击AI相关专业学生的职业预期：学历与论文不再是通行证，工程实战与人脉网络权重上升。对关注大学专业选择与就业的读者，这是判断是否进入大模型赛道的重要参考。",
+      "divergence": "报道基于业内访谈，属媒体调查而非官方数据，圈层化程度与普遍性可能存在样本偏差。",
       "source": {
-        "name": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"
+        "name": "Bing:校招 秋招",
+        "url": "https://hao.cnyes.com/post/282894"
       },
       "image": {
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&amp;strip=all&amp;crop=0%2C9.1523755470503%2C92.466247558594%2C76.601304984074&amp;w=1200",
-        "alt": "AI fan films have none of their low-budget predecessors’ human charm"
+        "url": "https://hao.cnyes.com/download_image.ashx?file=%2FUpload%2F06211f9838bc4d769c574df5e2efd93c.webp",
+        "alt": "中国大模型人才圈层化：200人掌控核心"
       },
-      "translation": {
-        "title": "AI粉丝电影缺乏其低预算前辈的人文魅力",
-        "summary": "今年大多数规模较大的AI“电影”，如《奥德修斯：陨落》，不过是对制片厂大片的苍白模仿。它们制作粗糙，但你能看出创作者试图模仿专业制作的高水准剧情片的观感与质感。不过，最新一批AI作品中的一部……",
-        "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-        "divergence": ""
-      }
+      "matchedKeywords": []
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/9d/d0/9db12b1124d920767559ccbe5b1fced0.jpg",
-        "alt": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京"
+        "url": "https://static001.infoq.cn/resource/image/b8/10/b8466a9cd9942ede1910b9925f127610.jpg",
+        "alt": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京"
       }
     }
   ]

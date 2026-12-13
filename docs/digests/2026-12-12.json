@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-13T10:09:23.729Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "昨日焦点：DeepSeek拟2500亿美元估值赴沪上市、OpenAI增长失速与IPO计划，国产算力生态与人才结构剧变。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 116,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 13373
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "DeepSeek拟2500亿美元估值赴上海IPO",
+      "summary": "据媒体报道，DeepSeek正寻求以约2500亿美元估值在上海上市，计划2027年2月初前提交申请文件，估值较几个月前大幅提升。公司尚未回应。若成行，将是国产大模型最大规模资本化事件。",
+      "why": "这是国产大模型从技术竞赛转向资本定价的关键信号：估值锚定将直接影响国内AI创业公司融资预期与人才流向，也意味着国产模型商业化进入以算力成本为核心的竞争阶段。读者若关注AI就业与投资机会，需重新评估国产模型公司的估值逻辑。",
+      "divergence": "报道称估值较数月前大幅提升，但DeepSeek未官方确认，具体估值与上市时间仍存不确定性。",
+      "source": {
+        "name": "Bing:大模型",
+        "url": "https://www.msn.cn/zh-cn/money/%E9%80%9A%E7%94%A8/deepseek%E6%8B%9F%E4%BB%A52500%E4%BA%BF%E7%BE%8E%E5%85%83%E4%BC%B0%E5%80%BC%E8%B5%B4%E4%B8%8A%E6%B5%B7%E4%B8%8A%E5%B8%82-%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%95%86%E4%B8%9A%E5%8C%96%E8%BF%9B%E5%85%A5%E7%AE%97%E5%8A%9B%E5%AE%9A%E4%BB%B7%E6%97%B6%E4%BB%A3/ar-AA2jqLR1"
+      },
+      "image": {
+        "url": "",
+        "alt": "DeepSeek拟以2500亿美元估值赴上海上市：国产大模型商业化进入算力定价时代"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "OpenAI增长失速，拟2027年初IPO",
+      "summary": "TechCrunch报道OpenAI 11月多数营收目标未达成，增长明显放缓；同时公司已向IPO业内人士透露计划2027年上半年上市，估值待定。此前GPT-6.3 Astra发布试图以同价三倍用量挽回增长。",
+      "why": "OpenAI是行业风向标，其增长失速与IPO计划并存，说明头部AI公司正从烧钱扩张转向资本市场兑现。对读者而言，这关系到AI行业融资环境、估值体系以及相关岗位的稳定性判断。",
+      "divergence": "有报道称增长停滞是公司自身问题，也有分析认为是行业整体放缓，两种解读并存。",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1700755?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/124.jpg",
+        "alt": "OpenAI增长失速，拟2027年初IPO"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "华为：明年国内大模型参数迈向10T级",
+      "summary": "华为副总裁张熙伟在2026昇腾开源软件大会上表示，明年国内大模型参数规模将从T级加速迈向10T级，昇腾超节点已成训练与推理共同选择。多家头部大模型厂商正与昇腾合作，从被动适配走向共建，昇腾称功能已基本对标CUDA。",
+      "why": "参数规模跃升与国产算力生态共建同步推进，意味着国内AI基础设施正从单点突破转向体系化替代。对开发者和求职者而言，昇腾生态的成熟度直接决定国产芯片相关岗位的技能价值与迁移成本。",
+      "divergence": "华为称昇腾功能与CUDA基本相当，但业内普遍认为软件生态壁垒仍存，实际开发体验差距有待验证。",
+      "source": {
+        "name": "Bing:大模型",
+        "url": "https://www.msn.com/zh-cn/%E6%8A%80%E6%9C%AF/%E6%8A%80%E6%9C%AF%E5%85%AC%E5%8F%B8/%E5%8D%8E%E4%B8%BA%E5%BC%A0%E7%86%99%E4%BC%9F-%E6%98%8E%E5%B9%B4%E5%9B%BD%E5%86%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%82%E6%95%B0%E8%A7%84%E6%A8%A1%E5%B0%86%E5%8A%A0%E9%80%9F%E8%BF%88%E5%90%9110t%E7%BA%A7/ar-AA2jrso8"
+      },
+      "image": {
+        "url": "",
+        "alt": "华为张熙伟：明年国内大模型参数规模将加速迈向10T级"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "大学 / 专业 / 就业",
+      "title": "中国大模型人才圈层化：200人掌控核心",
+      "summary": "凤凰网科技报道，中国大模型产业进入缩圈阶段，核心研发权力被少数元老与嫡系垄断，竞争焦点转向算力与工程能力，人才需求从科研型转向实战型。顶尖高校毕业生招聘门槛极端提高，顶会论文价值缩水，人脉背书成为关键。",
+      "why": "这直接冲击AI相关专业学生的职业预期：学历与论文不再是通行证，工程实战与人脉网络权重上升。对关注大学专业选择与就业的读者，这是判断是否进入大模型赛道的重要参考。",
+      "divergence": "报道基于业内访谈，属媒体调查而非官方数据，圈层化程度与普遍性可能存在样本偏差。",
+      "source": {
+        "name": "Bing:校招 秋招",
+        "url": "https://hao.cnyes.com/post/282894"
+      },
+      "image": {
+        "url": "https://hao.cnyes.com/download_image.ashx?file=%2FUpload%2F06211f9838bc4d769c574df5e2efd93c.webp",
+        "alt": "中国大模型人才圈层化：200人掌控核心"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b8/10/b8466a9cd9942ede1910b9925f127610.jpg",
+        "alt": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京"
+      }
+    }
+  ]
+}

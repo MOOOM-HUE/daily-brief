@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:msn.cn/zh-cn/money/%e9%80%9a%e7%94%a8/deepseek%e6%8b%9f%e4%bb%a52500%e4%ba%bf%e7%be%8e%e5%85%83%e4%bc%b0%e5%80%bc%e8%b5%b4%e4%b8%8a%e6%b5%b7%e4%b8%8a%e5%b8%82-%e5%9b%bd%e4%ba%a7%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%95%86%e4%b8%9a%e5%8c%96%e8%bf%9b%e5%85%a5%e7%ae%97%e5%8a%9b%e5%ae%9a%e4%bb%b7%e6%97%b6%e4%bb%a3/ar-aa2jqlr1",
+      "title": "DeepSeek拟2500亿美元估值赴上海IPO",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "u:ifanr.com/1700755",
+      "title": "OpenAI增长失速，拟2027年初IPO",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "u:msn.com/zh-cn/%e6%8a%80%e6%9c%af/%e6%8a%80%e6%9c%af%e5%85%ac%e5%8f%b8/%e5%8d%8e%e4%b8%ba%e5%bc%a0%e7%86%99%e4%bc%9f-%e6%98%8e%e5%b9%b4%e5%9b%bd%e5%86%85%e5%a4%a7%e6%a8%a1%e5%9e%8b%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e5%b0%86%e5%8a%a0%e9%80%9f%e8%bf%88%e5%90%9110t%e7%ba%a7/ar-aa2jrso8",
+      "title": "华为：明年国内大模型参数迈向10T级",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "u:hao.cnyes.com/post/282894",
+      "title": "中国大模型人才圈层化：200人掌控核心",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "u:infoq.cn/article/k8pa7ix4g8fvdmiory9p",
+      "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-12"
+    },
+    {
       "key": "u:sohu.com/a/1113724609_122598898",
       "title": "OpenAI发布GPT-6.3 Astra，原生理解音视频",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "AI 自动写 PR，模型反而最简单：Inkitt 如何应对 Webhook 重复、CI 失败与合并冲突",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-13"
-    },
-    {
-      "key": "u:news.ifeng.com/c/8y0rkgykx8n",
-      "title": "黄仁勋辞任英伟达CEO，市值单日蒸发1.2万亿",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-12"
-    },
-    {
-      "key": "u:ifanr.com/1689267",
-      "title": "谷歌连发Gemini 4新模型，全面开放使用",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-12"
-    },
-    {
-      "key": "u:theverge.com/ai-artificial-intelligence/1032125/ai-agents-maya-site-archeology-discovery",
-      "title": "美联航禁止AI Agent代订机票",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-12"
-    },
-    {
-      "key": "u:infoq.cn/article/coupkpa6rtf05c6jm10y",
-      "title": "非营利组织起诉OpenAI等五家，要求叫停前沿AI",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-12"
-    },
-    {
-      "key": "u:eu.36kr.com/zh/p/4066763399190146",
-      "title": "具身智能高薪神话破灭：50万年薪多数员工没拿到",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-12"
     }
   ],
-  "updatedAt": "2026-12-12T12:24:29.082Z"
+  "updatedAt": "2026-12-13T10:09:23.730Z"
 }
