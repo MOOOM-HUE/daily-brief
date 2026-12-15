@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T16:55:20.483Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日聚焦AI入口之争与生态规则重塑：OpenAI发布Skydive挑战电脑操控，苹果国行接入千问，英国强令WhatsApp开放Agent，国产算力与就业数据同步更新。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 14303
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI发布Skydive，语音操控Mac",
+      "summary": "OpenAI推出Skydive，用户可通过语音直接操控Mac完成跨应用任务，Altman将其对标初代iPhone，称要改变人类使用电脑的方式。早期反馈既有“钢铁侠”式赞叹，也有对成本与误操作的担忧。",
+      "why": "这是AI从“对话”走向“代操作电脑”的标志性一步，直接冲击操作系统入口与桌面软件生态。对开发者和产品团队而言，Agent接管GUI的可行性被验证，应用交互与权限设计需要重新思考。",
+      "divergence": "部分评论认为Skydive是继图形界面后的交互革命，另一部分则质疑其成本高、误操作风险大，短期内更像演示而非可日常依赖的产品。",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
+        "alt": "OpenAI发布Skydive，语音操控Mac"
+      },
+      "matchedKeywords": [
+        "OpenAI",
+        "Skydive",
+        "Agent"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "英国CMA令WhatsApp开放第三方Agent",
+      "summary": "英国竞争与市场管理局（CMA）裁定Meta须允许竞争对手的AI Agent接入WhatsApp，此前Meta封堵了Instinct等第三方Agent。调查仍在进行，Meta需在监管压力下开放接口。",
+      "why": "这是监管首次明确要求即时通讯平台向第三方AI Agent开放，直接决定Agent能否触达数十亿用户的通信入口。对做Agent的团队是重大机会窗口，也预示平台“围墙花园”模式面临系统性挑战。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/46/c4/46708000abcd47cbdea12fb3bc2229c4.jpg",
+        "alt": "英国CMA令WhatsApp开放第三方Agent"
+      },
+      "matchedKeywords": [
+        "CMA",
+        "WhatsApp",
+        "AI Agent"
+      ]
+    },
+    {
+      "rank": 3,
+      "topic": "大学 / 专业 / 就业",
+      "title": "11月城镇调查失业率5.1%，就业承压",
+      "summary": "国家统计局数据显示，11月全国城镇调查失业率5.1%，与上月持平；1—11月平均5.2%。同期秋招市场结构分化明显，银行校招名额收缩、量化私募抢人，毕业生在就业与升学间摇摆。",
+      "why": "失业率数据与秋招结构性分化叠加，反映AI冲击下岗位供给的深层变化。对正在做专业与职业选择的读者，这是判断“哪些赛道在收缩、哪些在扩张”的一手信号。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:就业形势",
+        "url": "https://www.sohu.com/a/1115040219_116062"
+      },
+      "image": {
+        "url": "https://q8.itc.cn/q_70/images03/20261215/accaacae0b4a476285ffbb177844fe64.jpeg",
+        "alt": "11月城镇调查失业率5.1%，就业承压"
+      },
+      "matchedKeywords": [
+        "失业率",
+        "秋招",
+        "就业"
+      ]
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/52/69/52a7e0bf438e8e6b84f7b05fc1b18569.png",
+        "alt": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/ff/f7/ffa4600064b2327a43564bb45623d5f7.png",
+        "alt": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式"
+      }
+    }
+  ]
+}

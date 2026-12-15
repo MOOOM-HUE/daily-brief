@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/video/dbgs3j3xrvmaxu1wyujm",
+      "title": "OpenAI发布Skydive，语音操控Mac",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/snqiickgvyu7eyfzwcpx",
+      "title": "英国CMA令WhatsApp开放第三方Agent",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:sohu.com/a/1115040219_116062",
+      "title": "11月城镇调查失业率5.1%，就业承压",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/kavbb2tduuft7svdjckf",
+      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/nzbqcornht49swt6gh4s",
+      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
       "key": "u:msn.com/zh-cn/news/other/%e7%94%a8gpt-63%e5%a4%8d%e5%8e%9f%e5%9c%86%e6%98%8e%e5%9b%ad%e4%b8%8a%e7%83%ad%e6%90%9c-%e4%bd%9c%e8%80%85%e5%9b%9e%e5%ba%94-%e5%a4%a7%e6%a8%a1%e5%9e%8b%e4%b8%80%e5%ae%9a%e4%bc%9a%e5%90%9e%e5%99%ac%e4%b8%80%e5%88%87/ar-aa2jufva",
       "title": "OpenAI发布GPT-6.3 Astra，公开12篇数学证明",
       "topic": "AI / Agent / 大模型",
@@ -839,67 +869,7 @@
       "title": "Vitest 5 通过共享 Vite 服务器、跟踪视图和更严格的测试默认设置来优先保障性能",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-16"
-    },
-    {
-      "key": "u:wap.cj.sina.cn/pc/7x24/5216690",
-      "title": "一个被攻破的MCP服务器可劫持AI Agent",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-15"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/money/%e7%bb%8f%e6%b5%8e/10%e6%9c%88%e4%bb%bd%e5%9b%bd%e6%b0%91%e7%bb%8f%e6%b5%8e%e8%bf%90%e8%a1%8c%e6%80%bb%e4%bd%93%e5%b9%b3%e7%a8%b3-%e5%90%91%e6%96%b0%e5%90%91%e4%bc%98/ar-aa2hujvp",
-      "title": "10月城镇调查失业率降至5.1%，秋招结构分化",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-15"
-    },
-    {
-      "key": "u:infoq.cn/article/exwzoqvajy423ykaxcpw",
-      "title": "AI 硬件能玩出多少新花样？这场黑客松正在寻找 20 支开发者团队",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-15"
-    },
-    {
-      "key": "u:infoq.cn/article/myl5mcw3iycyv3zj3hwq",
-      "title": "Super Agent 进群：今年11.11，多了个会主动干活的“数字人队长”",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-15"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "title": "Apple launches new app to study how people use AI for health",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-15"
-    },
-    {
-      "key": "u:news.china.com/socialgd/10000169/20261114/49872227_all.html",
-      "title": "黄仁勋辞职，英伟达与AI资本链震荡",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-14"
-    },
-    {
-      "key": "u:infoq.cn/article/e0aglhw78pzuik3cwqdo",
-      "title": "ChatGPT钱包上线，Agent可代用户下单支付",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-14"
-    },
-    {
-      "key": "u:sohu.com/a/1101542488_120454746",
-      "title": "27考研报名347万，小幅回升但结构性竞争加剧",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-14"
-    },
-    {
-      "key": "u:infoq.cn/article/fzsekdatl9xajg8pvi7g",
-      "title": "闭环 AI 自我进化：从 Skill、Harness 到模型训练与评估｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-14"
-    },
-    {
-      "key": "u:infoq.cn/article/0ipe2eoypcqmftl7z4z1",
-      "title": "GitLab 19.5 发布，将智能体开发纳入可治理的 DevOps 平台能力",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-14"
     }
   ],
-  "updatedAt": "2026-12-14T10:55:08.418Z"
+  "updatedAt": "2026-12-15T16:55:20.484Z"
 }

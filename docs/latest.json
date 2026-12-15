@@ -1,121 +1,111 @@
 {
-  "date": "2026-12-13",
-  "generatedAt": "2026-12-14T10:55:08.416Z",
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T16:55:20.483Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "今日聚焦OpenAI发布GPT-6.3 Astra并公开12篇数学证明，苹果2027史上最大新品周期，以及AI就业政策与国产算力动向。",
+  "overview": "今日聚焦AI入口之争与生态规则重塑：OpenAI发布Skydive挑战电脑操控，苹果国行接入千问，英国强令WhatsApp开放Agent，国产算力与就业数据同步更新。",
   "stats": {
     "candidates": 120,
     "afterDedup": 120,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 8930
+    "durationMs": 14303
   },
   "items": [
     {
       "rank": 1,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI发布GPT-6.3 Astra，公开12篇数学证明",
-      "summary": "OpenAI在ChatGPT中上线GPT-6.3 Astra，原生支持视频与音频理解，编程与视觉设计能力提升，面向符合条件的用户开放。同时OpenAI公开12篇由未发布模型生成的数学手稿，涵盖abc猜想、扩展黎曼猜想等难题的证明。",
-      "why": "这是OpenAI在模型能力与科学叙事上的双重押注：多模态原生理解直接决定Agent能否处理真实世界任务，而数学证明的公开则把竞争拉向“AI做研究”的新战场。对开发者而言，模型能力边界与调用成本的变化会直接影响产品选型。",
-      "divergence": "有媒体称OpenAI“解决了”黎曼猜想等难题，但学界与评论指出这些是AI生成的候选证明，尚未经同行评审，是否成立仍有争议。",
+      "title": "OpenAI发布Skydive，语音操控Mac",
+      "summary": "OpenAI推出Skydive，用户可通过语音直接操控Mac完成跨应用任务，Altman将其对标初代iPhone，称要改变人类使用电脑的方式。早期反馈既有“钢铁侠”式赞叹，也有对成本与误操作的担忧。",
+      "why": "这是AI从“对话”走向“代操作电脑”的标志性一步，直接冲击操作系统入口与桌面软件生态。对开发者和产品团队而言，Agent接管GUI的可行性被验证，应用交互与权限设计需要重新思考。",
+      "divergence": "部分评论认为Skydive是继图形界面后的交互革命，另一部分则质疑其成本高、误操作风险大，短期内更像演示而非可日常依赖的产品。",
       "source": {
-        "name": "Bing:OpenAI",
-        "url": "https://www.msn.com/zh-cn/news/other/%E7%94%A8gpt-63%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%E4%B8%8A%E7%83%AD%E6%90%9C-%E4%BD%9C%E8%80%85%E5%9B%9E%E5%BA%94-%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%80%E5%AE%9A%E4%BC%9A%E5%90%9E%E5%99%AC%E4%B8%80%E5%88%87/ar-AA2juFVA"
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "用GPT-6.3复原圆明园上热搜 作者回应：大模型一定会吞噬一切"
+        "url": "https://static001.geekbang.org/static/infoq/img/infoq_icon.jpg",
+        "alt": "OpenAI发布Skydive，语音操控Mac"
       },
       "matchedKeywords": [
-        "GPT-6.3 Astra",
-        "数学证明",
-        "多模态"
+        "OpenAI",
+        "Skydive",
+        "Agent"
       ]
     },
     {
       "rank": 2,
-      "topic": "科技产品与硬件",
-      "title": "苹果2027年史上最大新品周期，Siri成核心",
-      "summary": "彭博社记者古尔曼披露，苹果计划在2027年iPhone问世20周年之际推出公司史上规模最大的新品发布周期，涉及六款新iPhone、多轮自研芯片升级、智能眼镜等全新品类，Siri将成为更新主线。",
-      "why": "这是苹果在AI落后压力下的一次全生态重构，Siri从助手升级为贯穿硬件的AI入口，意味着苹果的竞争逻辑从单品转向平台。对开发者与供应链而言，新品类与自研芯片节奏将决定未来两年的生态机会。",
+      "topic": "AI / Agent / 大模型",
+      "title": "英国CMA令WhatsApp开放第三方Agent",
+      "summary": "英国竞争与市场管理局（CMA）裁定Meta须允许竞争对手的AI Agent接入WhatsApp，此前Meta封堵了Instinct等第三方Agent。调查仍在进行，Meta需在监管压力下开放接口。",
+      "why": "这是监管首次明确要求即时通讯平台向第三方AI Agent开放，直接决定Agent能否触达数十亿用户的通信入口。对做Agent的团队是重大机会窗口，也预示平台“围墙花园”模式面临系统性挑战。",
       "divergence": "",
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://www.msn.cn/zh-cn/news/other/%E8%8B%B9%E6%9E%9C%E8%A7%84%E5%88%922027%E5%B9%B4%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E6%96%B0%E5%93%81%E5%91%A8%E6%9C%9F-siri%E5%B0%86%E6%88%90%E6%A0%B8%E5%BF%83/ar-AA2jvsXT"
+        "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "苹果规划2027年最大规模新品周期，Siri将成核心"
+        "url": "https://static001.infoq.cn/resource/image/46/c4/46708000abcd47cbdea12fb3bc2229c4.jpg",
+        "alt": "英国CMA令WhatsApp开放第三方Agent"
       },
       "matchedKeywords": [
-        "苹果",
-        "Siri",
-        "新品周期"
+        "CMA",
+        "WhatsApp",
+        "AI Agent"
       ]
     },
     {
       "rank": 3,
       "topic": "大学 / 专业 / 就业",
-      "title": "发改委将应对AI对就业影响列入2027年部署",
-      "summary": "国家发改委将应对人工智能对就业的影响列入2027年工作部署，中央经济工作会议亦强调就业优先战略。同期2027年考研报名347万，连降三年后首次回升，教育部提出稳定扩大升学招录规模。",
-      "why": "AI替代就业首次进入国家年度工作部署，意味着政策层面开始为结构性失业做准备，这会传导到高校专业设置、职业培训与招聘市场。对读者而言，升学与职业路径的选择将更多受政策与AI渗透速度双重影响。",
+      "title": "11月城镇调查失业率5.1%，就业承压",
+      "summary": "国家统计局数据显示，11月全国城镇调查失业率5.1%，与上月持平；1—11月平均5.2%。同期秋招市场结构分化明显，银行校招名额收缩、量化私募抢人，毕业生在就业与升学间摇摆。",
+      "why": "失业率数据与秋招结构性分化叠加，反映AI冲击下岗位供给的深层变化。对正在做专业与职业选择的读者，这是判断“哪些赛道在收缩、哪些在扩张”的一手信号。",
       "divergence": "",
       "source": {
-        "name": "爱范儿",
-        "url": "https://news.qq.com/rain/a/20261214A0BDAS00"
+        "name": "Bing:就业形势",
+        "url": "https://www.sohu.com/a/1115040219_116062"
       },
       "image": {
-        "url": "https://inews.gtimg.com/om_ls/Ox8-k5nQfv7A0H0l7vFdAkXpL8R0aqFhgZi9KYqW5GEGcAA_330330/0",
-        "alt": "发改委将应对AI对就业影响列入2027年部署"
+        "url": "https://q8.itc.cn/q_70/images03/20261215/accaacae0b4a476285ffbb177844fe64.jpeg",
+        "alt": "11月城镇调查失业率5.1%，就业承压"
       },
       "matchedKeywords": [
-        "AI就业",
-        "考研",
-        "政策"
+        "失业率",
+        "秋招",
+        "就业"
       ]
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "全球大模型周调用量：中国占三席，DeepSeek八周霸榜",
-      "summary": "据OpenRouter数据测算，上周全球大模型总调用量250万亿Token，环比增长6.38%。中国模型周调用量130.85万亿Token，美国模型34.5万亿Token、环比增长62.28%。TOP5中中国占三席，DeepSeek连续八周居首，Kimi K3.1 Pro环比增长76%。",
-      "why": "调用量是比榜单更真实的开发者用脚投票，中国模型在价格与可用性上的优势正在转化为实际份额。美国模型单周62%的增速也说明竞争远未定型，模型选型与成本结构仍是创业团队的核心变量。",
+      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
-        "name": "Bing:大模型",
-        "url": "https://www.msn.com/zh-cn/news/other/%E5%85%A8%E7%90%83ai%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%91%A8%E8%B0%83%E7%94%A8%E9%87%8F%E6%A6%9C%E5%8D%95%E5%87%BA%E7%82%89-top-5%E4%B8%AD%E5%9B%BD%E5%8D%A0%E4%B8%89%E5%B8%AD-deepseek%E8%BF%9E%E7%BB%AD%E5%85%AB%E5%91%A8%E9%9C%B8%E6%A6%9C-meta%E6%96%B0%E6%A8%A1%E5%9E%8B%E8%B7%BB%E8%BA%AB%E5%89%8D%E4%B8%89-kimi-k31-pro%E7%8E%AF%E6%AF%94%E5%A2%9E%E9%95%BF76/ar-AA2jucyQ"
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "全球AI大模型周调用量榜单出炉，TOP 5中国占三席! DeepSeek连续八周霸榜，Meta新模型跻身前三，Kimi K3.1 Pro环比增长76%"
-      },
-      "matchedKeywords": [
-        "OpenRouter",
-        "DeepSeek",
-        "Token"
-      ]
+        "url": "https://static001.infoq.cn/resource/image/52/69/52a7e0bf438e8e6b84f7b05fc1b18569.png",
+        "alt": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移"
+      }
     },
     {
       "rank": 5,
-      "topic": "科技产品与硬件",
-      "title": "海光信息预告HAIC 2026发布芯片新品，云知声签战略合作",
-      "summary": "海光信息宣布将在12月15日HAIC 2026大会上发布芯片新品，从设计图看更可能是深度计算处理器DCU。同日云知声与海光信息订立战略合作协议，打造“国产算力+国产大模型+行业应用”全栈方案。",
-      "why": "国产算力与大模型的绑定正在从单点采购走向全栈合作，这是在美国芯片出口管制持续收紧背景下的必然路径。对从业者而言，国产DCU的实际性能与生态成熟度，将决定国内AI应用的成本曲线与部署可行性。",
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
-        "name": "Bing:芯片 发布",
-        "url": "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E6%8A%80%E6%9C%AF%E5%85%AC%E5%8F%B8/%E6%B5%B7%E5%85%89%E4%BF%A1%E6%81%AF%E9%A2%84%E5%91%8A-%E6%98%8E%E6%97%A5-haic-2026-%E5%A4%A7%E4%BC%9A%E5%8F%91%E5%B8%83%E8%8A%AF%E7%89%87%E6%96%B0%E5%93%81/ar-AA2jv1bN"
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "海光信息预告：明日 HAIC 2026 大会发布芯片新品"
-      },
-      "matchedKeywords": [
-        "海光信息",
-        "DCU",
-        "国产算力"
-      ]
+        "url": "https://static001.infoq.cn/resource/image/ff/f7/ffa4600064b2327a43564bb45623d5f7.png",
+        "alt": "OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式"
+      }
     }
   ]
 }
