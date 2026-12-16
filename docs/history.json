@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:sspai.com/post/118379",
+      "title": "英伟达49天腰斩，AI泡沫论升温",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/1tifluuq7kwjxlm9weqs",
+      "title": "亚马逊开源1.1万亿参数智能体模型Ergo",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/vokncfg8lbkdhfploh26",
+      "title": "新型攻击瞄准编码Agent配置文件",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/imceztmy0k1yeomitwwi",
+      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "u:infoq.cn/article/5tafkk3nd09kmifjd7uf",
+      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-15"
+    },
+    {
       "key": "u:infoq.cn/video/dbgs3j3xrvmaxu1wyujm",
       "title": "OpenAI发布Skydive，语音操控Mac",
       "topic": "AI / Agent / 大模型",
@@ -871,5 +901,5 @@
       "date": "2026-11-16"
     }
   ],
-  "updatedAt": "2026-12-15T16:55:20.484Z"
+  "updatedAt": "2026-12-16T10:14:49.454Z"
 }
