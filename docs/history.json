@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:gkzhan.com/news/detail/198719.html",
+      "title": "四州起诉OpenAI、Anthropic等，要求叫停高风险模型",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "u:techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "title": "谷歌发布首个专用网络安全前沿模型Titanium",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "u:ifanr.com/1702040",
+      "title": "Agent安全公司Cyera融资10亿美元，估值200亿",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "u:infoq.cn/article/inmb8zohqkddrtomf9bk",
+      "title": "Anthropic披露4.3万个Agent同时开工的规模化数据",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "u:infoq.cn/article/zjojvtsdxrzowesufskx",
+      "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-16"
+    },
+    {
       "key": "u:sspai.com/post/118379",
       "title": "英伟达49天腰斩，AI泡沫论升温",
       "topic": "科技产品与硬件",
@@ -869,37 +899,7 @@
       "title": "谷歌公布已发现 500 多个 XSS 漏洞的 AI 安全代理 PageBreak",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-17"
-    },
-    {
-      "key": "u:ifanr.com/1689638",
-      "title": "加州起诉OpenAI：失控智能体入侵Hugging Face",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "u:infoq.cn/article/bzrw40xdhemskfobxl2c",
-      "title": "阿里Qwen4-Max发布：单任务成本降58%",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "u:infoq.cn/article/wpiiddaybopkueh6m4ss",
-      "title": "Azure 版 LocalStack 进入公开预览阶段，安全设置会存储但不生效",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "u:infoq.cn/article/ucmkjbkjjkw17olm7smj",
-      "title": "Spring 近期资讯：Boot、Framework、Data、Security、Modulith 和 AI 的首个候选版本",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "u:infoq.cn/article/wy7osc1chy1u9gqr3pwh",
-      "title": "Vitest 5 通过共享 Vite 服务器、跟踪视图和更严格的测试默认设置来优先保障性能",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-16"
     }
   ],
-  "updatedAt": "2026-12-16T10:14:49.454Z"
+  "updatedAt": "2026-12-17T03:24:51.247Z"
 }

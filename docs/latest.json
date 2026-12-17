@@ -1,98 +1,99 @@
 {
-  "date": "2026-12-15",
-  "generatedAt": "2026-12-16T10:14:49.453Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T03:24:51.246Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "英伟达腰斩与AI泡沫论升温，同时Google收紧Agent接入、亚马逊开源万亿参数智能体模型，AI生态规则与格局正在重写。",
+  "overview": "今日聚焦AI监管与安全格局：四州起诉前沿模型、谷歌安全大模型与Agent安全独角兽融资，叠加Anthropic智能体规模化数据与OpenAI融资遇冷。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 120,
+    "afterDedup": 116,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 11851
+    "durationMs": 21178
   },
   "items": [
     {
       "rank": 1,
-      "topic": "科技产品与硬件",
-      "title": "英伟达49天腰斩，AI泡沫论升温",
-      "summary": "英伟达股价自10月6日收盘高点已下跌逾50%，市值蒸发近20万亿元人民币，12月15日再跌3.56%跌破120美元。美银预计芯片股或在2027年一季度触底，费城半导体指数企稳前或再下探逾10%，且英伟达未进入其2027年五大精选名单。",
-      "why": "这是AI资本周期最直接的信号：算力龙头估值腰斩，意味着市场开始重新定价AI投入的回报率。对关注AI行业机会的读者，接下来要盯的不是模型发布，而是云厂商资本开支与芯片订单是否同步下修。",
-      "divergence": "部分机构认为这是估值回调而非需求见顶，美银仍建议买入五家芯片制造商；但也有观点认为国会审查与内控问题叠加，英伟达的下跌反映的是AI支出趋势本身在转变。",
+      "topic": "AI / Agent / 大模型",
+      "title": "四州起诉OpenAI、Anthropic等，要求叫停高风险模型",
+      "summary": "肯塔基、新罕布什尔、新墨西哥、罗德岛四州总检察长起诉OpenAI、Anthropic、Meta、谷歌等公司，主张无需新立法，直接援引过失、公共妨害等既有法律要求对前沿模型实施强制安全措施，并让企业为模型造成的损害担责。",
+      "why": "这是首次由州级执法机构以既有法律直接挑战前沿AI开发，若法院支持，将绕开联邦立法僵局，为AI公司带来新的合规与责任风险，也直接影响其融资与上市估值。",
+      "divergence": "OpenAI等公司主张应由联邦统一规则监管，并称州级诉讼会造成监管碎片化；四州总检察长则认为现有法律已足够，无需等待新立法。",
       "source": {
-        "name": "Bing:人工智能 行业",
-        "url": "https://sspai.com/post/118379"
+        "name": "The Verge AI",
+        "url": "https://www.gkzhan.com/news/detail/198719.html"
       },
       "image": {
-        "url": "https://rssfile.sspai.com/2026/11/04/72ed42d0b89487ad1532970f3668e75f.jpg?imageMogr2/auto-orient/ignore-error/1",
-        "alt": "英伟达49天腰斩，AI泡沫论升温"
+        "url": "https://img50.gkzhan.com/3/20261217/639330973524708876217.png",
+        "alt": "四州起诉OpenAI、Anthropic等，要求叫停高风险模型"
       },
       "matchedKeywords": []
     },
     {
       "rank": 2,
       "topic": "AI / Agent / 大模型",
-      "title": "亚马逊开源1.1万亿参数智能体模型Ergo",
-      "summary": "亚马逊推出Ergo，一款1.1万亿参数的开放权重智能体模型，主打Agent任务执行能力。同期英伟达也发布首个开放权重决策模型，开放权重阵营在智能体方向密集加码。",
-      "why": "万亿参数级开放权重模型意味着企业可以私有化部署强Agent能力，直接冲击闭源API的定价权。对做Agent应用的团队，模型选型与成本结构可能在未来一个季度内被重写。",
+      "title": "谷歌发布首个专用网络安全前沿模型Titanium",
+      "summary": "谷歌推出面向网络安全的前沿模型Gemini Titanium，已用于协助研究人员在关键基础设施中发现零日漏洞，并通过升级后的Fairwind Beacon项目向经审批的关键基础设施运营商、盟国政府及授权安全研究机构开放访问。",
+      "why": "这是大厂首次把前沿模型专门定位为安全攻防工具，意味着AI安全从通用能力转向“防御即服务”，将重塑企业安全采购与漏洞发现流程，也加剧AI攻防能力扩散的监管讨论。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article"
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/96/0c/96ae5116f1e449e13f0e54d2cd28f90c.jpeg",
-        "alt": "亚马逊开源1.1万亿参数智能体模型Ergo"
+        "url": "",
+        "alt": "Google launches Titanium, its first dedicated frontier cyber model"
       },
       "matchedKeywords": []
     },
     {
       "rank": 3,
-      "topic": "AI / Agent / 大模型",
-      "title": "新型攻击瞄准编码Agent配置文件",
-      "summary": "安全研究者披露一种新型攻击：通过篡改目标项目的配置文件，在AI编码Agent每次启动会话时注入恶意指令，从而劫持Agent行为。此前已有研究显示Agent可被话术诱导，安全边界持续收窄。",
-      "why": "编码Agent正被大量接入企业代码库，配置文件是它每次会话必读的信任入口。这类攻击把“提示注入”变成了可持久化的供应链风险，团队需要把Agent配置纳入代码审计与权限管控。",
+      "topic": "科技产品与硬件",
+      "title": "Agent安全公司Cyera融资10亿美元，估值200亿",
+      "summary": "专注AI智能体安全治理的Cyera完成10亿美元融资，估值达200亿美元，其平台帮助企业监控和审批智能体行为。同期谷歌发布安全模型，AI Agent安全赛道热度骤升。",
+      "why": "智能体大规模进入企业后，权限失控与行为审计成为刚需，Cyera的估值说明资本市场已把Agent安全视为独立赛道，对做Agent基础设施和安全的团队是明确信号。",
       "divergence": "",
       "source": {
         "name": "TechCrunch AI",
-        "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article"
+        "url": "https://www.ifanr.com/1702040?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/yy/65/yy934e3ea8cd100e3be57da02abca765.png",
-        "alt": "新型攻击瞄准编码Agent配置文件"
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797462590499-1.jpg",
+        "alt": "Agent安全公司Cyera融资10亿美元，估值200亿"
       },
       "matchedKeywords": []
     },
     {
       "rank": 4,
       "topic": "AI / Agent / 大模型",
-      "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "title": "Anthropic披露4.3万个Agent同时开工的规模化数据",
+      "summary": "Anthropic基于八个月内部数据，首次给出智能体规模化的定量答案：4.3万个Agent同时运行，并公开了任务成功率、人工介入比例等运营指标，成为行业少见的Agent生产级实证。",
+      "why": "此前Agent讨论多停留在演示层面，这份数据把“智能体能否规模化”变成可量化问题，对评估Agent落地成本、设计人机协作流程有直接参考价值。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/79/0f/79e0d6805068a04cf970a43323d0570f.jpg",
-        "alt": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京"
-      }
+        "url": "https://static001.infoq.cn/resource/image/40/01/40a413db8e1547f854a31a515d6d9601.png",
+        "alt": "Anthropic披露4.3万个Agent同时开工的规模化数据"
+      },
+      "matchedKeywords": []
     },
     {
       "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+      "title": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/ZJOJvtsdxrzOWeSuFskx?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/38/95/38c198aa6852d0a4a3bd8d2bef8d5d95.jpg",
-        "alt": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行"
+        "url": "https://static001.infoq.cn/resource/image/98/06/9842bf34361ff907ac155b198262c806.jpg",
+        "alt": "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API"
       }
     }
   ]
