@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:cnr.cn/mspd/yw/20261218/t20261218_527907769.shtml",
+      "title": "OpenAI发布Skydive：让ChatGPT操控电脑",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "u:techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "title": "Mistral发两款开源模型，对标中国开源",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "u:infoq.cn/article/5izkucnroi0psy4u0hxa",
+      "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "u:theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "u:techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-17"
+    },
+    {
       "key": "u:gkzhan.com/news/detail/198719.html",
       "title": "四州起诉OpenAI、Anthropic等，要求叫停高风险模型",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "银行划清界限：AI Agent被盗刷用户自担",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-18"
-    },
-    {
-      "key": "u:sohu.com/a/1103068776_313745",
-      "title": "Anthropic IPO获10至20倍超额认购，亚马逊谷歌将合计持股近30%",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "u:tech.ifeng.com/c/8y7d8gbwjv8",
-      "title": "AI可被\"游戏化\"话术诱导识别平民为军事目标",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261117a0bydp00",
-      "title": "雷军APEC泼冷水：AI投入巨大，真正挣钱的公司还不多",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "u:infoq.cn/article/4pebu8clhkgz0ouf3ete",
-      "title": "Kubernetes Confidential Containers 获 Fortanix 认证与密钥管理支持",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "u:infoq.cn/article/ugtol3tszov72nsrcbrb",
-      "title": "谷歌公布已发现 500 多个 XSS 漏洞的 AI 安全代理 PageBreak",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-17"
     }
   ],
-  "updatedAt": "2026-12-17T03:24:51.247Z"
+  "updatedAt": "2026-12-18T02:35:41.947Z"
 }

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-18T02:35:41.946Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "英伟达芯片走私听证会升级为出口管制新规，OpenAI推电脑操控工具，Mistral开源模型挑战中国，Anthropic押注AI科研。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 12755
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "OpenAI发布Skydive：让ChatGPT操控电脑",
+      "summary": "OpenAI推出名为Skydive的新工具，用户只需描述任务，ChatGPT即可直接操作电脑完成，官方称速度可快于人类。这是OpenAI在computer-use方向的最新落地，与苹果自研接管电脑的智能体形成正面竞争。",
+      "why": "电脑操控是Agent从“对话”走向“代劳”的关键门槛，OpenAI亲自下场意味着这一能力将快速进入主流产品。对桌面软件、RPA和企业自动化赛道是直接冲击，也再次把Agent权限与安全边界推到台前。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:OpenAI",
+        "url": "https://www.cnr.cn/mspd/yw/20261218/t20261218_527907769.shtml"
+      },
+      "image": {
+        "url": "",
+        "alt": "承诺不因AI减员，一个看得见的样本"
+      },
+      "matchedKeywords": [
+        "Agent",
+        "computer-use"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "Mistral发两款开源模型，对标中国开源",
+      "summary": "法国Mistral发布两款更小、能力更强的开放权重模型，官方称在性能与效率上可与中国开源竞品抗衡，意在夺回开源AI话语权。此举正值中国大模型周调用量连续居全球第一的背景下。",
+      "why": "开源权重已成为中美欧AI竞争的主战场，Mistral以“小而强”路线切入，可能改变企业选型的成本结构。对国内开源模型厂商而言，这是来自欧洲的直接对标压力，也提醒开源优势并非中国独有。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+      },
+      "image": {
+        "url": "",
+        "alt": "Mistral takes aim at China’s open AI dominance with two new models"
+      },
+      "matchedKeywords": [
+        "开源模型",
+        "Mistral"
+      ]
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/54/5a/546018bc8e8fa406a9a41c1287f8455a.jpg",
+        "alt": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "科技产品与硬件",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
+      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+        "alt": "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
+      },
+      "translation": {
+        "title": "Meta庞大的AI数据中心正在考验国会新出台的许可法",
+        "summary": "为给Meta计划在路易斯安那州农村地区建设的数据中心供电，当地公用事业公司Entergy希望新建七座燃气发电厂。这是一个极端的例子，说明当公用事业公司试图收回建设新基础设施的成本时，能耗巨大的AI可能会让附近居民承担更高的电费。",
+        "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      },
+      "image": {
+        "url": "",
+        "alt": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
+      },
+      "translation": {
+        "title": "Thinking Machines在首次展示约七个月后，以有限预览形式推出其实时AI模型",
+        "summary": "在经历了坎坷的一年之后，Murati的Thinking Machines取得了一个虽小但实实在在的成果——它此前预告的实时AI模型。",
+        "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
+      }
+    }
+  ]
+}
