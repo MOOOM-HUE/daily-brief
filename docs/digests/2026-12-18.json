@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T02:26:46.132Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "AI资本与监管同步升温：Anthropic上市前加码科研、四州起诉大模型、FTC盯上反向收购；同时OpenAI把实时视频接入ChatGPT，国产智驾芯片与AI面试成就业新变量。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 119,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 12019
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "Anthropic悬赏1亿美元验证AI科研发现",
+      "summary": "Anthropic称其Claude智能体已在生物学领域生成“数万项”潜在发现，现出资1亿美元邀请人类科学家验证，并计划登陆纳斯达克。公司同时公开表示希望为AI研发节奏设限。",
+      "why": "这是首次有头部实验室把“AI产出科学结论”交给外部人类验证并明码标价，若验证成立将改变科研分工与专利归属；若大量证伪，则是对“AI做科研”叙事的一次公开压力测试，直接影响相关岗位与投资判断。",
+      "divergence": "TechCrunch指出华尔街按万亿营收预期押注加速，而Anthropic与安全研究者、议员在推动限制研发节奏，资本预期与公司表态明显背离。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://news.ifeng.com/c/8yxlyT3qbVN"
+      },
+      "image": {
+        "url": "",
+        "alt": "点“经”之笔丨既要AI跑得快，又要饭碗端得稳，如何来平衡？"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "FTC与司法部：反向收购须过反垄断审查",
+      "summary": "美国FTC与司法部明确，科技巨头通过“反向收购”吸纳初创公司人才与技术的交易，同样需要接受反垄断审查。这类交易近年在大模型与AI初创领域被广泛用于规避并购审批。",
+      "why": "过去两年AI人才争夺大量依赖“许可+挖人”的准收购结构，新规直接堵住这条通道，将改变大厂获取模型团队与技术的成本与路径，也会影响AI初创的退出预期和估值逻辑。",
+      "divergence": "",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      },
+      "image": {
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+        "alt": "FTC与司法部：反向收购须过反垄断审查"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "科技产品与硬件",
+      "title": "ChatGPT上线实时视频对话，语音模式能“看见”",
+      "summary": "OpenAI为ChatGPT加入实时视频通话能力，用户可用手机摄像头让模型看到周围环境并即时回答，摄像头不会自动开启。该功能此前已在macOS上线语音控制，现扩展至Windows桌面端。",
+      "why": "多模态从“上传图片”变为“持续视觉输入”，意味着AI助手开始进入现场作业、维修、教学等真实场景，也把隐私与录制同意问题推到台前；对做Agent与硬件交互的团队，这是新的输入范式基准。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12.jpg.jpg",
+        "alt": "ChatGPT上线实时视频对话，语音模式能“看见”"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "科技产品与硬件",
+      "title": "地平线发布征程7P，小鹏图灵芯片拆分外供",
+      "summary": "地平线在技术生态大会上公布新一代旗舰智驾芯片征程7P，称下一代HSD方案冲击千公里一次接管，并公开批评行业“算力注水”。同日消息称小鹏已将自研图灵芯片拆分为独立公司极睿智芯，计划引入外部融资并拓展外供。",
+      "why": "智驾芯片从车企自用走向独立外供，意味着国产算力开始争夺第三方客户，与地平线形成正面竞争；对芯片、算法与整车供应链的从业者，这是判断未来两年岗位流向与议价权的关键信号。",
+      "divergence": "",
+      "source": {
+        "name": "爱范儿",
+        "url": "https://www.sohu.com/a/1116666692_122014422"
+      },
+      "image": {
+        "url": "",
+        "alt": "征程7P发布！余凯向“算力注水”开炮，地平线坚持不玩虚的"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/62/1f/6261c11538f147ed34282076b1573e1f.jpg",
+        "alt": "利用智能手机传感器构建可靠的远程信息处理管道"
+      }
+    }
+  ]
+}

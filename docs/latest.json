@@ -1,115 +1,99 @@
 {
-  "date": "2026-12-17",
-  "generatedAt": "2026-12-18T02:35:41.946Z",
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-19T02:26:46.132Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "英伟达芯片走私听证会升级为出口管制新规，OpenAI推电脑操控工具，Mistral开源模型挑战中国，Anthropic押注AI科研。",
+  "overview": "AI资本与监管同步升温：Anthropic上市前加码科研、四州起诉大模型、FTC盯上反向收购；同时OpenAI把实时视频接入ChatGPT，国产智驾芯片与AI面试成就业新变量。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 120,
+    "afterDedup": 119,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 12755
+    "durationMs": 12019
   },
   "items": [
     {
       "rank": 1,
       "topic": "AI / Agent / 大模型",
-      "title": "OpenAI发布Skydive：让ChatGPT操控电脑",
-      "summary": "OpenAI推出名为Skydive的新工具，用户只需描述任务，ChatGPT即可直接操作电脑完成，官方称速度可快于人类。这是OpenAI在computer-use方向的最新落地，与苹果自研接管电脑的智能体形成正面竞争。",
-      "why": "电脑操控是Agent从“对话”走向“代劳”的关键门槛，OpenAI亲自下场意味着这一能力将快速进入主流产品。对桌面软件、RPA和企业自动化赛道是直接冲击，也再次把Agent权限与安全边界推到台前。",
-      "divergence": "",
+      "title": "Anthropic悬赏1亿美元验证AI科研发现",
+      "summary": "Anthropic称其Claude智能体已在生物学领域生成“数万项”潜在发现，现出资1亿美元邀请人类科学家验证，并计划登陆纳斯达克。公司同时公开表示希望为AI研发节奏设限。",
+      "why": "这是首次有头部实验室把“AI产出科学结论”交给外部人类验证并明码标价，若验证成立将改变科研分工与专利归属；若大量证伪，则是对“AI做科研”叙事的一次公开压力测试，直接影响相关岗位与投资判断。",
+      "divergence": "TechCrunch指出华尔街按万亿营收预期押注加速，而Anthropic与安全研究者、议员在推动限制研发节奏，资本预期与公司表态明显背离。",
       "source": {
-        "name": "Bing:OpenAI",
-        "url": "https://www.cnr.cn/mspd/yw/20261218/t20261218_527907769.shtml"
+        "name": "The Verge AI",
+        "url": "https://news.ifeng.com/c/8yxlyT3qbVN"
       },
       "image": {
         "url": "",
-        "alt": "承诺不因AI减员，一个看得见的样本"
+        "alt": "点“经”之笔丨既要AI跑得快，又要饭碗端得稳，如何来平衡？"
       },
-      "matchedKeywords": [
-        "Agent",
-        "computer-use"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 2,
       "topic": "AI / Agent / 大模型",
-      "title": "Mistral发两款开源模型，对标中国开源",
-      "summary": "法国Mistral发布两款更小、能力更强的开放权重模型，官方称在性能与效率上可与中国开源竞品抗衡，意在夺回开源AI话语权。此举正值中国大模型周调用量连续居全球第一的背景下。",
-      "why": "开源权重已成为中美欧AI竞争的主战场，Mistral以“小而强”路线切入，可能改变企业选型的成本结构。对国内开源模型厂商而言，这是来自欧洲的直接对标压力，也提醒开源优势并非中国独有。",
+      "title": "FTC与司法部：反向收购须过反垄断审查",
+      "summary": "美国FTC与司法部明确，科技巨头通过“反向收购”吸纳初创公司人才与技术的交易，同样需要接受反垄断审查。这类交易近年在大模型与AI初创领域被广泛用于规避并购审批。",
+      "why": "过去两年AI人才争夺大量依赖“许可+挖人”的准收购结构，新规直接堵住这条通道，将改变大厂获取模型团队与技术的成本与路径，也会影响AI初创的退出预期和估值逻辑。",
       "divergence": "",
       "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
       },
       "image": {
-        "url": "",
-        "alt": "Mistral takes aim at China’s open AI dominance with two new models"
+        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+        "alt": "FTC与司法部：反向收购须过反垄断审查"
       },
-      "matchedKeywords": [
-        "开源模型",
-        "Mistral"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 3,
+      "topic": "科技产品与硬件",
+      "title": "ChatGPT上线实时视频对话，语音模式能“看见”",
+      "summary": "OpenAI为ChatGPT加入实时视频通话能力，用户可用手机摄像头让模型看到周围环境并即时回答，摄像头不会自动开启。该功能此前已在macOS上线语音控制，现扩展至Windows桌面端。",
+      "why": "多模态从“上传图片”变为“持续视觉输入”，意味着AI助手开始进入现场作业、维修、教学等真实场景，也把隐私与录制同意问题推到台前；对做Agent与硬件交互的团队，这是新的输入范式基准。",
+      "divergence": "",
+      "source": {
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12.jpg.jpg",
+        "alt": "ChatGPT上线实时视频对话，语音模式能“看见”"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "科技产品与硬件",
+      "title": "地平线发布征程7P，小鹏图灵芯片拆分外供",
+      "summary": "地平线在技术生态大会上公布新一代旗舰智驾芯片征程7P，称下一代HSD方案冲击千公里一次接管，并公开批评行业“算力注水”。同日消息称小鹏已将自研图灵芯片拆分为独立公司极睿智芯，计划引入外部融资并拓展外供。",
+      "why": "智驾芯片从车企自用走向独立外供，意味着国产算力开始争夺第三方客户，与地平线形成正面竞争；对芯片、算法与整车供应链的从业者，这是判断未来两年岗位流向与议价权的关键信号。",
+      "divergence": "",
+      "source": {
+        "name": "爱范儿",
+        "url": "https://www.sohu.com/a/1116666692_122014422"
+      },
+      "image": {
+        "url": "",
+        "alt": "征程7P发布！余凯向“算力注水”开炮，地平线坚持不玩虚的"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 5,
       "topic": "AI / Agent / 大模型",
-      "title": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
       "summary": "点击查看原文>",
       "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
       "divergence": "",
       "source": {
         "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/5iZKUCNroi0pSY4u0HXa?utm_source=rss&utm_medium=article"
+        "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/54/5a/546018bc8e8fa406a9a41c1287f8455a.jpg",
-        "alt": "Laravel for Rust 开放公测：引入异步运行时与编译期安全保障"
-      }
-    },
-    {
-      "rank": 4,
-      "topic": "科技产品与硬件",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
-      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
-      "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-      },
-      "image": {
-        "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
-        "alt": "Meta’s massive AI data center is putting Congress’ new permitting law to the test"
-      },
-      "translation": {
-        "title": "Meta庞大的AI数据中心正在考验国会新出台的许可法",
-        "summary": "为给Meta计划在路易斯安那州农村地区建设的数据中心供电，当地公用事业公司Entergy希望新建七座燃气发电厂。这是一个极端的例子，说明当公用事业公司试图收回建设新基础设施的成本时，能耗巨大的AI可能会让附近居民承担更高的电费。",
-        "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-        "divergence": ""
-      }
-    },
-    {
-      "rank": 5,
-      "topic": "AI / Agent / 大模型",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-      "divergence": "",
-      "source": {
-        "name": "TechCrunch AI",
-        "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-      },
-      "image": {
-        "url": "",
-        "alt": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
-      },
-      "translation": {
-        "title": "Thinking Machines在首次展示约七个月后，以有限预览形式推出其实时AI模型",
-        "summary": "在经历了坎坷的一年之后，Murati的Thinking Machines取得了一个虽小但实实在在的成果——它此前预告的实时AI模型。",
-        "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
-        "divergence": ""
+        "url": "https://static001.infoq.cn/resource/image/62/1f/6261c11538f147ed34282076b1573e1f.jpg",
+        "alt": "利用智能手机传感器构建可靠的远程信息处理管道"
       }
     }
   ]

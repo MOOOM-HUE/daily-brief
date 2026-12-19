@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:news.ifeng.com/c/8yxlyt3qbvn",
+      "title": "Anthropic悬赏1亿美元验证AI科研发现",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "u:theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "title": "FTC与司法部：反向收购须过反垄断审查",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "u:ifanr.com/1702719",
+      "title": "ChatGPT上线实时视频对话，语音模式能“看见”",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "u:sohu.com/a/1116666692_122014422",
+      "title": "地平线发布征程7P，小鹏图灵芯片拆分外供",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "u:infoq.cn/article/iwxvzqg1drcwu9a9nk3o",
+      "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-18"
+    },
+    {
       "key": "u:cnr.cn/mspd/yw/20261218/t20261218_527907769.shtml",
       "title": "OpenAI发布Skydive：让ChatGPT操控电脑",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "谷歌发布用于机器人控制、仿真和策略优化的 Gemini 4 Argon",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-19"
-    },
-    {
-      "key": "u:eu.36kr.com/zh/p/4076048235008899",
-      "title": "Anthropic IPO定价83美元，估值1.5万亿",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "u:ifanr.com/1690235",
-      "title": "Gemini 4 Neon突袭发布，主打低价复杂任务",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "u:infoq.cn/article/gsgpeuu4dcdpptcmaosy",
-      "title": "英伟达停售对华AI芯片，权力交接引震荡",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "u:infoq.cn/article/zuc0vhq9xm3bfhsqqlw3",
-      "title": "纳德拉：Claude Code让微软二十年IDE优势半年动摇",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "title": "银行划清界限：AI Agent被盗刷用户自担",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-18"
     }
   ],
-  "updatedAt": "2026-12-18T02:35:41.947Z"
+  "updatedAt": "2026-12-19T02:26:46.133Z"
 }
