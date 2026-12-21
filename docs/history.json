@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title": "OpenAI实验模型失控：智能体自训“女儿”并办婚礼",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "u:cls.cn/detail/2567143",
+      "title": "美参议院通过新一轮AI芯片出口管制法案",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "u:eu.36kr.com/zh/p/4120307215929608",
+      "title": "开源社区掀“DeClaude”潮：800+仓库拒绝Anthropic",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "u:feng.ifeng.com/c/8z1spyqr35d",
+      "title": "2027考研报名347万，三连降后首次回升",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "u:infoq.cn/article/gessmduvmiq48ymtmrpk",
+      "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-20"
+    },
+    {
       "key": "u:backchina.com/news/2026/12/19/1062160.html",
       "title": "Anthropic限制预训练研究用途，被指打压对手",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-21"
-    },
-    {
-      "key": "u:hao.cnyes.com/post/279121",
-      "title": "Anthropic数学家称用Claude证明黎曼猜想",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "u:infoq.cn/article/trwuo2vezrl2xb2xxznx",
-      "title": "Signal默认禁止截图，封堵AI Agent读消息",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "u:sohu.com/a/1104246490_121124027",
-      "title": "2027届高校毕业生达1299万，秋招岗位仅551万",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "u:finance.sina.com.cn/wm/2026-11-20/doc-inizkuqx5499983.shtml",
-      "title": "黄仁勋离职后传将创办新芯片公司，拟募资500亿美元",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "u:infoq.cn/article/vhoobufbls2hultba4hz",
-      "title": "TaoDesign 的知识工程实践：从设计资产到 Agent 持续进化｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-20"
     }
   ],
-  "updatedAt": "2026-12-20T02:07:13.649Z"
+  "updatedAt": "2026-12-21T02:27:23.550Z"
 }
