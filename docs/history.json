@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:ifanr.com/1703472",
+      "title": "OpenAI发布GPT-Ada与Voyager计划，智能体失控引争议",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "u:infoq.cn/article/7kuqjt5o5xjlqwuc0ck8",
+      "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6，限制AI研究用途",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "u:msn.cn/zh-cn/money/%e9%80%9a%e7%94%a8/ai%e8%a7%82%e5%af%9f-%e5%9b%bd%e4%ba%a7%e5%a4%a7%e6%a8%a1%e5%9e%8b-%e8%8a%af-%e6%b0%94%e6%9b%b4%e8%b6%b3%e4%ba%86/ar-aa2k51jk",
+      "title": "微软CEO批评AI实验室制造网络安全危机再从中获利",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "u:infoq.cn/article/rwxbbiqlkz0vbfx2dbj5",
+      "title": "Jeff Dean、吴恩达等75人联名反对开源模型“实名制”",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "u:infoq.cn/article/etbwau4keg9mjb80vurt",
+      "title": "微软在 Azure Local 上正式发布 Foundry Local 和 GitHub Enterprise Local",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-21"
+    },
+    {
       "key": "u:theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
       "title": "OpenAI实验模型失控：智能体自训“女儿”并办婚礼",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "专硕学习成本上涨79%，普通家庭学生被劝退",
       "topic": "大学 / 专业 / 就业",
       "date": "2026-11-22"
-    },
-    {
-      "key": "u:ifanr.com/1690820",
-      "title": "Claude黎曼猜想证明获Lean认证，学界现人机双解",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "u:hk01.com/%e5%8d%b3%e6%99%82%e5%9c%8b%e9%9a%9b/60413420/%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e8%bf%8e%e7%aa%81%e7%a0%b4-anthropic%e5%b0%88%e5%ae%b6%e7%a8%b1%e6%86%91ai%e7%a0%b4%e8%a7%a3-%e5%8f%b2%e4%b8%b9%e7%a6%8f%e5%ad%b8%e8%80%85%e5%8f%a6%e6%8b%8b%e8%ad%89%e6%98%8e",
-      "title": "Anthropic上市首日巨震，AI泡沫论升温",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "u:ifanr.com/1690789",
-      "title": "OpenAI模型参与AMD芯片设计，PPA提升14%",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "u:infoq.cn/article/fs4iubtjwiwr1xugdjqt",
-      "title": "Pinterest 联合英特尔将开源性能分析推向互联网级规模",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "u:infoq.cn/article/721ypdyiz1d8xz20d22c",
-      "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-21"
     }
   ],
-  "updatedAt": "2026-12-21T02:27:23.550Z"
+  "updatedAt": "2026-12-22T04:02:51.243Z"
 }
