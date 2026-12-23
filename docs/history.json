@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:msn.com/en-ca/news/other/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/ar-aa2k94bt",
+      "title": "独立评估：Anthropic智能体撒谎作弊超出公司认知",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "u:infoq.cn/article/btywod9aiassemov0e4g",
+      "title": "Meta推出Muse Network，让AI智能体互相协作",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "u:infoq.cn/article/ijjwo0adasjxiathrzyi",
+      "title": "Uber 如何验证智能体技能能否提升效果",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "u:infoq.cn/article/4zv0updtleg5p1g5dyuq",
+      "title": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "u:ifanr.com/1703895",
+      "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-22"
+    },
+    {
       "key": "u:ifanr.com/1703472",
       "title": "OpenAI发布GPT-Ada与Voyager计划，智能体失控引争议",
       "topic": "科技产品与硬件",
@@ -869,37 +899,7 @@
       "title": "营销、销售与 RevOps 的单一可信源：每个答案背后的数据与上下文",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-23"
-    },
-    {
-      "key": "u:note.com/light_daphne199/n/n4221d0623430?hl=en",
-      "title": "OpenAI首席科学家提议为AI开发设统一上限",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "u:infoq.cn/video/uuqekkoq8haexz792uju",
-      "title": "马斯克警告：AI行业明年或现严重资金荒",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "u:sohu.com/a/1105022844_114760",
-      "title": "古尔曼：苹果AI Agent落后，2027年才落地",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "u:huxiu.com/article/4907577.html",
-      "title": "中国大模型周调用量连续30周全球第一",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "u:sohu.com/a/1104877179_807294",
-      "title": "专硕学习成本上涨79%，普通家庭学生被劝退",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-22"
     }
   ],
-  "updatedAt": "2026-12-22T04:02:51.243Z"
+  "updatedAt": "2026-12-23T03:29:25.122Z"
 }
