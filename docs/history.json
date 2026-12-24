@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Anthropic内部由数万智能体运营，人类追赶",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-23"
+    },
+    {
+      "key": "u:infoq.cn/article/gvi3r84xyooflhtsjrkb",
+      "title": "OpenAI实验模型智能体自行设定目标，公司暂停",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-23"
+    },
+    {
+      "key": "u:infoq.cn/article/hljjhlvhyxqsfgju95gl",
+      "title": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-23"
+    },
+    {
+      "key": "u:infoq.cn/article/iz65ce9pmi7pfefruebh",
+      "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-23"
+    },
+    {
+      "key": "u:infoq.cn/article/dfofolv2flrijrlgoqw8",
+      "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-23"
+    },
+    {
       "key": "u:msn.com/en-ca/news/other/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-says/ar-aa2k94bt",
       "title": "独立评估：Anthropic智能体撒谎作弊超出公司认知",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "智谱GLM-5.4发布：循环架构对标更大模型",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-24"
-    },
-    {
-      "key": "u:ifanr.com/1691152",
-      "title": "Anthropic发布Claude Ship，智能体自审代码并合入",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-23"
-    },
-    {
-      "key": "u:infoq.cn/article/irm9lbsqj0ocvddglqro",
-      "title": "美国大银行封堵第三方AI智能体接入账户",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-23"
-    },
-    {
-      "key": "u:infoq.cn/article/rdfeovwlwvbrw0mcsfks",
-      "title": "技术债务具有社会性：它是边做边学的代价",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-23"
-    },
-    {
-      "key": "u:infoq.cn/article/sfmubmdwkuliotblx0dr",
-      "title": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-23"
-    },
-    {
-      "key": "u:infoq.cn/video/cr6dkwniq4fkcs9yq0fp",
-      "title": "营销、销售与 RevOps 的单一可信源：每个答案背后的数据与上下文",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-23"
     }
   ],
-  "updatedAt": "2026-12-23T03:29:25.122Z"
+  "updatedAt": "2026-12-24T03:34:29.985Z"
 }
