@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/tq8zjyba3p4iqveq3zwe",
+      "title": "OpenAI披露Agent“婚礼”事件：员工违规放行",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "u:cls.cn/detail/2572506",
+      "title": "美国收紧芯片管制，GPU二级市场供过于求",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "u:msn.cn/zh-cn/money/%e6%8a%80%e6%9c%af/%e8%8b%b9%e6%9e%9c%e4%b8%89%e6%9c%ba%e5%9e%8b%e6%9c%ba%e6%a8%a1%e5%90%8c%e6%a1%86%e6%9b%9d%e5%85%89-2027%e5%b9%b4%e7%9a%84%e7%bb%88%e7%ab%af%e5%91%a8%e6%9c%9f%e4%b8%8e%e4%ba%a7%e4%b8%9a%e9%93%be%e5%8f%98%e5%b1%80/ar-aa2khw4m",
+      "title": "刘知远预判2027：端侧RSI或在2028年出现",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "u:theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "荷兰法院裁定Meta智能眼镜停售",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "u:infoq.cn/article/xlfhdaku44cfo2amoben",
+      "title": "亚马逊云科技让 Aurora 直接同步到 S3 Tables",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-24"
+    },
+    {
       "key": "u:techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "title": "Anthropic内部由数万智能体运营，人类追赶",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "AI写代码，谁来交付？",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-25"
-    },
-    {
-      "key": "u:ifanr.com/1691355",
-      "title": "Anthropic上市首日破发，AI估值承压",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "u:thepaper.cn/newsdetail_forward_34547142",
-      "title": "亚马逊75亿美元收购Decart，软件补芯片短板",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "u:techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "title": "新基准：最强AI Agent也搞不定日常任务",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "u:infoq.cn/article/xjvcbbyi4m86a9tia6hh",
-      "title": "开源Agent自主利用零日漏洞，安全边界受考",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/%e6%99%ba%e8%b0%b1%e5%8f%91%e5%b8%83glm-54-%e5%be%aa%e7%8e%af%e6%9e%b6%e6%9e%84%e8%ae%a97500%e4%ba%bf%e5%8f%82%e6%95%b0%e5%af%b9%e6%a0%87%e6%9b%b4%e5%a4%a7%e6%a8%a1%e5%9e%8b/ar-aa2ib5gt",
-      "title": "智谱GLM-5.4发布：循环架构对标更大模型",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-24"
     }
   ],
-  "updatedAt": "2026-12-24T03:34:29.985Z"
+  "updatedAt": "2026-12-25T03:17:31.704Z"
 }
