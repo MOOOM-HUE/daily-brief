@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-26T03:14:35.063Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日聚焦AI能力增速放缓与监管转向、字节大模型一号位离职、国产芯片突围及AI智能体安全失控风险。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 10712
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "Altman称OpenAI能力增速大幅放缓，呼吁设联邦监管",
+      "summary": "OpenAI CEO Sam Altman公开表示，公司已“大幅放缓”能力提升节奏，转而聚焦安全，并呼吁设立联邦机构对最强AI系统设限。他称AI已在部分领域超越人类，正处于“紧迫时刻”。",
+      "why": "这是头部实验室首次公开承认主动降速，意味着模型迭代节奏和算力需求预期可能被重估；对依赖OpenAI能力的微软及下游应用方，产品路线图与商业化节奏都将受影响。",
+      "divergence": "Hugging Face CEO公开反驳，认为对模型智能设上限的规则会扼杀开源生态；另有分析指出，放缓能力增长对微软构成直接压力。",
+      "source": {
+        "name": "Bing:OpenAI",
+        "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/f4/4f/f4536c024da700e244542f5227d76c4f.jpg",
+        "alt": "Altman称OpenAI能力增速大幅放缓，呼吁设联邦监管"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/87/38/87231b28e925ccc642ee881aaed57638.jpg",
+        "alt": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包"
+      }
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/f0/0c/f0b47280cfe735ayy898ca1590d4a90c.jpg",
+        "alt": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/c3/97/c3de0a5838b3bbacb137f80f7a495097.jpg",
+        "alt": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "科技产品与硬件",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "爱范儿",
+        "url": "https://www.ifanr.com/1704652?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/images.jpg",
+        "alt": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻"
+      }
+    }
+  ]
+}

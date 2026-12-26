@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/bjiejvfxoyjwtnu7lu5q",
+      "title": "Altman称OpenAI能力增速大幅放缓，呼吁设联邦监管",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "u:infoq.cn/article/ulvwzzpfirdgxxhryaru",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "u:infoq.cn/article/3jbql9zjs9v4gvdafquk",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "u:infoq.cn/article/geehzoeaxcuvyulsa04k",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "u:ifanr.com/1704652",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-25"
+    },
+    {
       "key": "u:infoq.cn/article/tq8zjyba3p4iqveq3zwe",
       "title": "OpenAI披露Agent“婚礼”事件：员工违规放行",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "PingCAP数据泄露事件暴露客户记录与源代码",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-26"
-    },
-    {
-      "key": "u:fund.eastmoney.com/a/202611263940420240.html",
-      "title": "SemiAnalysis警告美国芯片或过剩，价格已现降温",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "u:m.163.com/news/article/lcjrr0cm05199npp.html",
-      "title": "AI热招岗位平均月薪3.4万，超四成要求硕士",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "u:infoq.cn/article/bzwohp0fgubstbup5xvj",
-      "title": "Cohere 的研究结果表明，自托管开放权重模型仍然需出站控制",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "u:infoq.cn/article/j1aqzs6orb9adlchcwiq",
-      "title": "Siri AI 开发者预览版让 iOS、iPadOS 和 macOS 应用能够与 Siri 集成",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "u:infoq.cn/video/zrq9nzi5ejveti8ka5kw",
-      "title": "AI写代码，谁来交付？",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-25"
     }
   ],
-  "updatedAt": "2026-12-25T03:17:31.704Z"
+  "updatedAt": "2026-12-26T03:14:35.064Z"
 }
