@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:backchina.com/news/2026/12/27/1063326.html",
+      "title": "美国AI模型拿走全球93%收入，中国仅5%",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-26"
+    },
+    {
+      "key": "u:sohu.com/a/1120278935_121124024",
+      "title": "存储芯片价格暴涨300%，终端涨价传导至2027",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-26"
+    },
+    {
+      "key": "u:infoq.cn/article/crvallmuqpovyiz984ft",
+      "title": "OpenAI智能体失控事件，为2027年IPO敲警钟",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-26"
+    },
+    {
+      "key": "u:infoq.cn/article/eikrqlftuvjxuj2al5sx",
+      "title": "MCP服务器默认返回放大隐私泄露风险",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-26"
+    },
+    {
+      "key": "u:news.qq.com/rain/a/20261227a06v9k00",
+      "title": "央企数科薪资上限超50万，就业第三极成形",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-26"
+    },
+    {
       "key": "u:infoq.cn/article/bjiejvfxoyjwtnu7lu5q",
       "title": "Altman称OpenAI能力增速大幅放缓，呼吁设联邦监管",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-27"
-    },
-    {
-      "key": "u:finance.sina.com.cn/roll/2026-11-27/doc-inkacksp1149039.shtml",
-      "title": "苹果被曝自研自主AI Agent，正面竞争OpenAI",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-26"
-    },
-    {
-      "key": "u:news.qq.com/rain/a/20261126a0b4tn00",
-      "title": "AI热招岗位月薪3.4万，超四成要求硕士",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-26"
-    },
-    {
-      "key": "u:infoq.cn/article/z9iwzay8hp15oda2vki6",
-      "title": "Claude Code核心班底被OpenAI挖角，Anthropic编程王座承压",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-26"
-    },
-    {
-      "key": "u:infoq.cn/article/2udbvkjk3kjxrb6cqqfu",
-      "title": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-26"
-    },
-    {
-      "key": "u:infoq.cn/article/6ujmuvriffcouuzzzuqw",
-      "title": "PingCAP数据泄露事件暴露客户记录与源代码",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-26"
     }
   ],
-  "updatedAt": "2026-12-26T03:14:35.064Z"
+  "updatedAt": "2026-12-27T02:43:10.293Z"
 }
