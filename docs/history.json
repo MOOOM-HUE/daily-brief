@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:ifanr.com/1704864",
+      "title": "特朗普拒签AI芯片管制法案，10天后自动成法",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "u:m.36kr.com/p/4132700588434945",
+      "title": "OpenAI计划对外销售自研推理芯片",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "u:infoq.cn/article/idxclf3xikjj5qm6yfvv",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "u:infoq.cn/article/2hp9k8zxrppupwutcoiz",
+      "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "u:infoq.cn/article/m4ltsrxlqkg5hqjqzmv3",
+      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-28"
+    },
+    {
       "key": "u:backchina.com/news/2026/12/27/1063326.html",
       "title": "美国AI模型拿走全球93%收入，中国仅5%",
       "topic": "AI / Agent / 大模型",
@@ -839,67 +869,7 @@
       "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
       "topic": "AI / Agent / 大模型",
       "date": "2026-11-29"
-    },
-    {
-      "key": "u:infoq.cn/article/sibrduhw0rwvonakdgba",
-      "title": "瑞士确认首例AI智能体攻击关键基础设施",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "u:infoq.cn/article/fdr8k5bnu9ewklhh9nmi",
-      "title": "Anthropic否认Claude被训练来破坏工作",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/%e5%bc%80%e6%ba%90%e9%b8%bf%e8%92%99%e5%8f%91%e5%b8%83%e5%85%b7%e8%ba%ab%e6%99%ba%e8%83%bd%e6%93%8d%e4%bd%9c%e7%b3%bb%e7%bb%9frobooh-20/ar-aa2iqhnh",
-      "title": "开源鸿蒙发布具身智能操作系统RoboOH 2.0",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "u:infoq.cn/article/vd2gdb9er7qgjd0w5wds",
-      "title": "谷歌更新SRE著作，拥抱AI时代",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "u:fund.eastmoney.com/a/202611283942372249.html",
-      "title": "游科冯骥8000字长文谈AI对文娱冲击",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "u:engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
-      "title": "OpenAI反诉苹果窃取商业机密并施压供应商",
-      "topic": "科技产品与硬件",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "u:udn.com/news/story/7333/9906768",
-      "title": "DeepSeek App上线资费明细，免费换流量时代收尾",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "u:infoq.cn/article/dekzotsuqby0t3vympte",
-      "title": "Anthropic用诱饵测试失控AI Agent",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "u:msn.cn/zh-cn/news/other/%e6%94%af%e6%92%91%e6%98%8e%e6%98%be-%e5%bc%95%e9%a2%86%e5%87%b8%e6%98%be-%e5%a2%9e%e9%95%bf16-%e6%95%b0-%e8%af%bb%e5%89%8d10%e6%9c%88%e8%a7%84%e4%b8%8a%e5%b7%a5%e4%b8%9a%e4%bc%81%e4%b8%9a%e5%88%a9%e6%b6%a6/ar-aa2imrke",
-      "title": "前10月工业企业利润增16%，电子行业拉动近10个百分点",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "u:infoq.cn/article/fbxhymfe2kqm7gtau4yk",
-      "title": "技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-27"
     }
   ],
-  "updatedAt": "2026-12-27T02:43:10.293Z"
+  "updatedAt": "2026-12-29T04:47:58.576Z"
 }

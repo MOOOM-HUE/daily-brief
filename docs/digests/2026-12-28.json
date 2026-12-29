@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-29T04:47:58.575Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日聚焦AI芯片出口管制落地、OpenAI自研芯片外售、国产GPU发布，以及AI安全与就业结构变化。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 120,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 15913
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "科技产品与硬件",
+      "title": "特朗普拒签AI芯片管制法案，10天后自动成法",
+      "summary": "特朗普12月27日宣布不签署《2026年出口管制现代化法案》，但也不否决；按美国宪法，国会会期内总统10天不签即自动成法。该法案此前在参议院一致通过、众议院以331票全票通过，旨在进一步限制中国获取先进AI芯片。",
+      "why": "这是对华AI算力管制的又一次制度性收紧，且以“不签字也成法”的方式落地，政策确定性反而更高。对国内大模型公司、云厂商和芯片供应链而言，2027年的算力采购与合规路径需要重新评估。",
+      "divergence": "部分报道强调特朗普“拒绝签署”释放缓和信号，另一些则指出法案将自动生效、实质约束不变，两种解读对市场情绪影响相反。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign"
+      },
+      "image": {
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1280X1280-2.jpg",
+        "alt": "特朗普拒签AI芯片管制法案，10天后自动成法"
+      },
+      "matchedKeywords": [
+        "芯片",
+        "出口管制",
+        "AI"
+      ]
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "OpenAI计划对外销售自研推理芯片",
+      "summary": "据多方报道，OpenAI正推进将自研定制推理芯片商业化，该芯片约9个月流片，底层算子由AI辅助编写，目标是为2027年万亿美元级上市冲刺。此举意味着OpenAI从纯算力买家转向芯片供给方。",
+      "why": "若成真，OpenAI将与英伟达在推理侧形成直接竞争，改变“模型公司只买卡”的产业分工。对国内芯片与云厂商来说，推理芯片的定制化、软件栈自研能力将成为下一轮竞争焦点。",
+      "divergence": "报道对芯片是否已进入量产、外售对象是外部客户还是生态伙伴说法不一，OpenAI官方尚未确认。",
+      "source": {
+        "name": "Bing:NVIDIA chip launch",
+        "url": "https://m.36kr.com/p/4132700588434945"
+      },
+      "image": {
+        "url": "",
+        "alt": "OpenAI要开始卖芯片了"
+      },
+      "matchedKeywords": [
+        "芯片",
+        "OpenAI",
+        "推理"
+      ]
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/1b/c7/1bae4c2313b1f23720d2a8167a9ca3c7.jpg",
+        "alt": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI"
+      }
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/ee/4a/ee79b264e7e9de8c6ba4522882993c4a.png",
+        "alt": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "AI / Agent / 大模型",
+      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b6/ba/b6517b564493c2540b5ef559c2f9e4ba.jpg",
+        "alt": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率"
+      }
+    }
+  ]
+}
