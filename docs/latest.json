@@ -1,106 +1,101 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-29T04:47:58.575Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T03:37:42.305Z",
   "model": "deepseek-chat",
   "degraded": false,
-  "overview": "今日聚焦AI芯片出口管制落地、OpenAI自研芯片外售、国产GPU发布，以及AI安全与就业结构变化。",
+  "overview": "今日聚焦AI巨头治理与信任危机、国产GPU突围、AI成本拐点与就业新信号，五条均关乎行业格局与个人选择。",
   "stats": {
     "candidates": 120,
-    "afterDedup": 120,
+    "afterDedup": 117,
     "feedErrors": 1,
     "selected": 5,
-    "durationMs": 15913
+    "durationMs": 10597
   },
   "items": [
     {
       "rank": 1,
-      "topic": "科技产品与硬件",
-      "title": "特朗普拒签AI芯片管制法案，10天后自动成法",
-      "summary": "特朗普12月27日宣布不签署《2026年出口管制现代化法案》，但也不否决；按美国宪法，国会会期内总统10天不签即自动成法。该法案此前在参议院一致通过、众议院以331票全票通过，旨在进一步限制中国获取先进AI芯片。",
-      "why": "这是对华AI算力管制的又一次制度性收紧，且以“不签字也成法”的方式落地，政策确定性反而更高。对国内大模型公司、云厂商和芯片供应链而言，2027年的算力采购与合规路径需要重新评估。",
-      "divergence": "部分报道强调特朗普“拒绝签署”释放缓和信号，另一些则指出法案将自动生效、实质约束不变，两种解读对市场情绪影响相反。",
+      "topic": "AI / Agent / 大模型",
+      "title": "五大AI掌门人将同台出席美国国会听证",
+      "summary": "据《纽约时报》12月29日报道，马斯克、奥特曼、扎克伯格、阿莫代伊与皮查伊将于2027年2月9日出席众议院能源和商业委员会听证会，就AI安全与行业监管接受质询。这是五家头部AI公司CEO首次共同面对国会。",
+      "why": "AI监管从行业自律转向立法质询的关键节点，听证会结论可能直接影响模型训练、Agent部署与数据使用的合规边界。对从业者而言，这是判断2027年监管风向和产品路线约束的最早信号。",
+      "divergence": "",
       "source": {
-        "name": "The Verge AI",
-        "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign"
+        "name": "Bing:人工智能 行业",
+        "url": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1280X1280-2.jpg",
-        "alt": "特朗普拒签AI芯片管制法案，10天后自动成法"
+        "url": "https://static001.infoq.cn/resource/image/00/01/0021ac53dc261a228c2f05e6386b1001.jpg",
+        "alt": "五大AI掌门人将同台出席美国国会听证"
       },
-      "matchedKeywords": [
-        "芯片",
-        "出口管制",
-        "AI"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 2,
-      "topic": "科技产品与硬件",
-      "title": "OpenAI计划对外销售自研推理芯片",
-      "summary": "据多方报道，OpenAI正推进将自研定制推理芯片商业化，该芯片约9个月流片，底层算子由AI辅助编写，目标是为2027年万亿美元级上市冲刺。此举意味着OpenAI从纯算力买家转向芯片供给方。",
-      "why": "若成真，OpenAI将与英伟达在推理侧形成直接竞争，改变“模型公司只买卡”的产业分工。对国内芯片与云厂商来说，推理芯片的定制化、软件栈自研能力将成为下一轮竞争焦点。",
-      "divergence": "报道对芯片是否已进入量产、外售对象是外部客户还是生态伙伴说法不一，OpenAI官方尚未确认。",
+      "topic": "AI / Agent / 大模型",
+      "title": "Anthropic撤下Claude设备指纹代码，开发者抵制升级",
+      "summary": "Anthropic在Claude桌面端内置设备检测模块以追踪账号倒卖，遭曝光后于12月29日移除，称个人套餐用户中不足10%参与测试。同期全球代码托管平台已有超1.7万个公开仓库改用MITNC许可协议，抵制Claude。",
+      "why": "这是AI公司为反滥用而侵入用户设备的标志性事件，暴露了模型厂商与开发者之间的信任裂痕。对依赖Claude的团队，需重新评估数据合规与供应商锁定风险，也可能加速开源模型替代。",
+      "divergence": "Anthropic称测试范围有限且已撤回，开发者社区则指其未经告知即扫描设备，双方对“是否构成间谍软件”定性分歧明显。",
       "source": {
-        "name": "Bing:NVIDIA chip launch",
-        "url": "https://m.36kr.com/p/4132700588434945"
+        "name": "The Verge AI",
+        "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article"
       },
       "image": {
-        "url": "",
-        "alt": "OpenAI要开始卖芯片了"
+        "url": "https://static001.infoq.cn/resource/image/0e/c8/0e2c64b50dbf5b279248b5560c01f8c8.png",
+        "alt": "Anthropic撤下Claude设备指纹代码，开发者抵制升级"
       },
-      "matchedKeywords": [
-        "芯片",
-        "OpenAI",
-        "推理"
-      ]
+      "matchedKeywords": []
     },
     {
       "rank": 3,
-      "topic": "AI / Agent / 大模型",
-      "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "topic": "科技产品与硬件",
+      "title": "摩尔线程发布S6000与十万卡集群方案",
+      "summary": "12月29日摩尔线程MUSA开发者大会发布旗舰GPU MTT S6000、智算服务器SGX6000H及支持256颗GPU互联的超节点C256，并推出十万卡级算力集群方案。同日还发布96GB显存的MTT S180桌面显卡，但价格、功耗与上市时间均未公布。",
+      "why": "在美国出口限制下，国产GPU正从单卡参数转向超节点与集群系统能力，这是能否承接大模型训练的关键。对国内AI团队，它决定了算力采购的备选路径与成本结构；参数缺失也提示生态成熟度仍需验证。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article"
+        "name": "Bing:芯片 发布",
+        "url": "https://www.caixin.com/2026-12-29/102520082.html"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/1b/c7/1bae4c2313b1f23720d2a8167a9ca3c7.jpg",
-        "alt": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI"
-      }
+        "url": "https://img.caixin.com/2026-12-29/179852867778554_560_373.jpg",
+        "alt": "摩尔线程发布S6000与十万卡集群方案"
+      },
+      "matchedKeywords": []
     },
     {
       "rank": 4,
-      "topic": "AI / Agent / 大模型",
-      "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "topic": "科技产品与硬件",
+      "title": "TechCrunch：2027年AI使用更便宜、建设更贵",
+      "summary": "TechCrunch 12月29日汇总投资人预测：2027年推理智能将更便宜，基础设施走向整合，前沿实验室定价权承压，而自建算力与训练成本继续上升。",
+      "why": "这直接关系到AI应用层的毛利空间与创业窗口：调用成本下降利好Agent与垂直应用，但自建模型的门槛更高。读者若在评估AI创业或职业方向，应关注“用得起、建不起”带来的分工格局。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article"
+        "name": "TechCrunch AI",
+        "url": "https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/ee/4a/ee79b264e7e9de8c6ba4522882993c4a.png",
-        "alt": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫"
-      }
+        "url": "https://s3.ifanr.com/wp-content/uploads/2026/12/30ae9624-3e73-4a75-9351-9dc1d1e6a58f.jpg",
+        "alt": "TechCrunch：2027年AI使用更便宜、建设更贵"
+      },
+      "matchedKeywords": []
     },
     {
       "rank": 5,
-      "topic": "AI / Agent / 大模型",
-      "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
-      "summary": "点击查看原文>",
-      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "topic": "科技产品与硬件",
+      "title": "小鹏CEO：人形机器人利润或超汽车",
+      "summary": "小鹏创始人何小鹏12月29日对TechCrunch表示，公司人形机器人业务未来利润有望超过汽车业务；同日小鹏发布自研芯片部门Xenith并转向无人驾驶卡车。",
+      "why": "车企把机器人当作第二增长曲线，意味着硬件、芯片与AI人才需求将从汽车向机器人迁移。对求职者和供应链企业，这是判断2027年岗位与订单流向的重要风向。",
       "divergence": "",
       "source": {
-        "name": "InfoQ 中文",
-        "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article"
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
       },
       "image": {
-        "url": "https://static001.infoq.cn/resource/image/b6/ba/b6517b564493c2540b5ef559c2f9e4ba.jpg",
-        "alt": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率"
-      }
+        "url": "",
+        "alt": "XPeng CEO says humanoid robots could become more profitable than its cars"
+      },
+      "matchedKeywords": []
     }
   ]
 }
