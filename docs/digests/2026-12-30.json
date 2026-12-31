@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T03:47:34.739Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "今日聚焦国产算力与AI资本格局：摩尔线程旗舰GPU落地、韩国押注前沿大模型、Anthropic智能体规模超人力，以及AI安全与就业新动向。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 119,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 11866
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "科技产品与硬件",
+      "title": "摩尔线程发布S6000：国产GPU跑通万亿模型",
+      "summary": "摩尔线程在MUSA开发者大会上发布旗舰GPU S6000，DeepSeek推理达480 Token/s，并宣布万亿参数科学模型已开训。公司同时提出\"纯国产晶圆\"与超100万开发者两大目标，展示十万卡集群规划。",
+      "why": "这是国产GPU从\"能跑\"走向\"能训万亿模型\"的标志性节点，直接关系到国内大模型训练对英伟达的替代进度。对关注算力供应链和国产芯片生态的读者，S6000的实际吞吐与晶圆来源将决定其商业化天花板。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://cj.sina.com.cn/articles/view/1686203097/64816ad902701fm3m"
+      },
+      "image": {
+        "url": "https://k.sinaimg.cn/n/sinakd20122/266/w1600h1066/20261230/f55f-b8fa7e4464af11354f0b2b4e21fdbf39.jpg/w700d1q75cms.jpg",
+        "alt": "摩尔线程发布S6000：国产GPU跑通万亿模型"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "AI / Agent / 大模型",
+      "title": "韩国砸9万亿韩元追赶前沿AI，瞄准10万亿参数模型",
+      "summary": "韩国科学技术信息通信部通过前沿AI推进计划，拟由政府与民间联合出资超9万亿韩元，2027年7月成立民间主导的AI合资企业，目标开发全球顶尖大模型，并计划部署1万块英伟达Rubin GPU。",
+      "why": "主权AI竞赛从口号进入真金白银阶段，韩国以国家资本集中算力追赶中美，可能改变东亚AI产业分工。对国内读者，这意味着国产大模型出海与算力采购将面对新的国家级竞争者。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:大模型",
+        "url": "https://news.qq.com/rain/a/20261231A024XA00"
+      },
+      "image": {
+        "url": "https://inews.gtimg.com/om_ls/O7W6v6DX--Y-l-JLo42N2kHx75YMEaXOCsfKNyudFqvUUAA_330330/0",
+        "alt": "韩国砸9万亿韩元追赶前沿AI，瞄准10万亿参数模型"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "Anthropic智能体数量达人类员工8倍",
+      "summary": "报道称Anthropic内部运行约4.3万个AI智能体，对应5300名人类员工，比例达8:1，可将一个月的工作压缩至3.8小时。该数据被视为前沿实验室\"用智能体替代人力\"的极端样本。",
+      "why": "这是Agent从工具走向\"组织成员\"的最激进案例，直接冲击白领岗位结构与项目管理方式。对关注职业选择的读者，它提示未来竞争力在于调度智能体而非与智能体竞争执行。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:AI Agent",
+        "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/4f/94/4f81aa9eaf902d627b4dbe7116d3d594.png",
+        "alt": "Anthropic智能体数量达人类员工8倍"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "谷歌Gemini 4模型代码被盗，FBI介入调查",
+      "summary": "谷歌两款近期发布的Gemini 4模型代码遭黑客窃取，FBI已介入调查。同期曝出Anthropic拦下多次入侵尝试、未发现模型权重被盗，AI公司核心资产安全成为焦点。",
+      "why": "模型代码与权重正成为国家级网络攻击目标，安全事件从\"数据泄露\"升级为\"AI资产失窃\"。对企业和开发者，这预示着模型知识产权保护、供应链审计将成合规刚需。",
+      "divergence": "",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/40/b8/408d0c16b22f702685b6643c24b2d5b8.png",
+        "alt": "谷歌Gemini 4模型代码被盗，FBI介入调查"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 5,
+      "topic": "大学 / 专业 / 就业",
+      "title": "2027考研成绩1月底前发布，春招节奏被迫前移",
+      "summary": "教育部文件明确2027考研初试成绩1月底前发布，较往年2月下旬大幅提前。这意味着考生需在春节前完成去留决策，1月要同时推进复试准备与春招投递两条线。",
+      "why": "出分提前直接压缩了\"考研—就业\"的决策窗口，影响数百万应届生的时间规划。对读者而言，这是今年求职节奏最实际的变化，等3月再动可能错过春招提前批。",
+      "divergence": "",
+      "source": {
+        "name": "Bing:校招 秋招",
+        "url": "https://www.sohu.com/a/1122244395_122741184"
+      },
+      "image": {
+        "url": "",
+        "alt": "2027考研初试成绩公布时间定了！考完之后这几件事提前安排"
+      },
+      "matchedKeywords": []
+    }
+  ]
+}

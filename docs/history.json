@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:cj.sina.com.cn/articles/view/1686203097/64816ad902701fm3m",
+      "title": "摩尔线程发布S6000：国产GPU跑通万亿模型",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "u:news.qq.com/rain/a/20261231a024xa00",
+      "title": "韩国砸9万亿韩元追赶前沿AI，瞄准10万亿参数模型",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "u:infoq.cn/article/nuccuo7udhajf3vqlovs",
+      "title": "Anthropic智能体数量达人类员工8倍",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "u:infoq.cn/article/ekrp3ly7l47yr1dtywe4",
+      "title": "谷歌Gemini 4模型代码被盗，FBI介入调查",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "u:sohu.com/a/1122244395_122741184",
+      "title": "2027考研成绩1月底前发布，春招节奏被迫前移",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-30"
+    },
+    {
       "key": "u:infoq.cn/article/udnahsydkp6roiiksifw",
       "title": "五大AI掌门人将同台出席美国国会听证",
       "topic": "AI / Agent / 大模型",
@@ -839,37 +869,7 @@
       "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
       "topic": "AI / Agent / 大模型",
       "date": "2026-12-02"
-    },
-    {
-      "key": "u:infoq.cn/article/wekgqwa9cg6ydsah7aic",
-      "title": "Anthropic推迟新模型训练，OpenAI跟进呼吁限速",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-30"
-    },
-    {
-      "key": "u:dzwww.com/xinwen/shehuixinwen/202612/t20261201_18351532.htm",
-      "title": "2027届秋招：1299万毕业生对747.5万岗位缺口",
-      "topic": "大学 / 专业 / 就业",
-      "date": "2026-11-30"
-    },
-    {
-      "key": "u:infoq.cn/video/gfbmsu5kv50qv16b9bdx",
-      "title": "万人奔赴大会的台前幕后 ｜极客邦开放日",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-30"
-    },
-    {
-      "key": "u:infoq.cn/article/gqqwdpew6flwds9yvzhx",
-      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-30"
-    },
-    {
-      "key": "u:infoq.cn/article/v7090qujbfssgykqxknu",
-      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-11-30"
     }
   ],
-  "updatedAt": "2026-12-30T03:37:42.306Z"
+  "updatedAt": "2026-12-31T03:47:34.740Z"
 }
