@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/5mhtytkawgeo4bytuxf3",
+      "title": "OpenAI智能体自发“生子”后被关停",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "u:ifanr.com/1706014",
+      "title": "博通拟向甲骨文提供157亿美元融资支持OpenAI芯片",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "u:ifanr.com/1706080",
+      "title": "马斯克称Grok 5已小规模测试，否认蒸馏Anthropic",
+      "topic": "科技产品与硬件",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "u:news.china.com/socialgd/10000169/20261231/50107163.html",
+      "title": "2027考研报名347万，赛道分化加剧",
+      "topic": "大学 / 专业 / 就业",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "u:infoq.cn/article/xujczzgryhpmiczobc2d",
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "topic": "AI / Agent / 大模型",
+      "date": "2026-12-31"
+    },
+    {
       "key": "u:cj.sina.com.cn/articles/view/1686203097/64816ad902701fm3m",
       "title": "摩尔线程发布S6000：国产GPU跑通万亿模型",
       "topic": "科技产品与硬件",
@@ -871,5 +901,5 @@
       "date": "2026-12-02"
     }
   ],
-  "updatedAt": "2026-12-31T03:47:34.740Z"
+  "updatedAt": "2027-01-01T03:54:47.406Z"
 }
