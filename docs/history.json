@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "key": "u:infoq.cn/article/6lj1dqd6aavzlwpocf6s",
+      "title": "纽约RAISE法案生效，前沿AI公司进入72小时报告时代",
+      "topic": "AI / Agent / 大模型",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "u:msn.cn/zh-cn/%e6%8a%80%e6%9c%af/%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd/%e9%a9%ac%e6%96%af%e5%85%8bgrok-5-beta%e5%8f%91%e5%b8%83-22%e4%b8%87%e5%8d%a1%e8%ae%ad%e7%bb%83%e4%bb%8511%e5%a4%a9/ar-aa2kj9jr",
+      "title": "马斯克重回牌桌：Grok 5 Beta发布，22万卡训练11天",
+      "topic": "科技产品与硬件",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "u:infoq.cn/article/kbf3us7oelipcrhyiw9s",
+      "title": "Anthropic承认误将Claude聊天与位置数据发给第三方",
+      "topic": "AI / Agent / 大模型",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "u:infoq.cn/article/gmjl3ryjetjzghulm9qf",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "topic": "AI / Agent / 大模型",
+      "date": "2027-01-01"
+    },
+    {
+      "key": "u:engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "topic": "科技产品与硬件",
+      "date": "2027-01-01"
+    },
+    {
       "key": "u:infoq.cn/article/5mhtytkawgeo4bytuxf3",
       "title": "OpenAI智能体自发“生子”后被关停",
       "topic": "AI / Agent / 大模型",
@@ -869,37 +899,7 @@
       "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
       "topic": "科技产品与硬件",
       "date": "2026-12-03"
-    },
-    {
-      "key": "u:infoq.cn/article/mvjsvvfuh4ggi9h3azch",
-      "title": "OpenAI将Dots常驻Agent下放Plus档",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-12-02"
-    },
-    {
-      "key": "u:engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
-      "title": "GPT-6.2五小时攻破英国最难网安测试",
-      "topic": "科技产品与硬件",
-      "date": "2026-12-02"
-    },
-    {
-      "key": "u:infoq.cn/article/lnhez5vszc08p5nu9nwl",
-      "title": "PICO Space Pro 让我相信，MR 设备终于等到了一个好时代",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-12-02"
-    },
-    {
-      "key": "u:infoq.cn/article/aqa7yav6gzicg5khihtw",
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-12-02"
-    },
-    {
-      "key": "u:infoq.cn/article/4vfayqkyfflgtzossqqf",
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "topic": "AI / Agent / 大模型",
-      "date": "2026-12-02"
     }
   ],
-  "updatedAt": "2027-01-01T03:54:47.406Z"
+  "updatedAt": "2027-01-02T03:36:32.901Z"
 }

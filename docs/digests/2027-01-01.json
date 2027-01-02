@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T03:36:32.900Z",
+  "model": "deepseek-chat",
+  "degraded": false,
+  "overview": "开年首日：纽约AI安全法生效、Grok 5 Beta登场、Anthropic与ChatGPT数据外泄、硬科技专业薪资走高。",
+  "stats": {
+    "candidates": 120,
+    "afterDedup": 116,
+    "feedErrors": 1,
+    "selected": 5,
+    "durationMs": 14960
+  },
+  "items": [
+    {
+      "rank": 1,
+      "topic": "AI / Agent / 大模型",
+      "title": "纽约RAISE法案生效，前沿AI公司进入72小时报告时代",
+      "summary": "纽约州RAISE法案于1月1日正式生效，要求OpenAI、Anthropic、谷歌、Meta等前沿AI开发商向州政府注册，并在72小时内报告重大安全事故，违规最高可罚每日300万美元。法案同时要求披露安全框架与透明度信息，但多数触发条件与具体报告内容不对外公开。",
+      "why": "这是美国首个对前沿模型开发商施加强制事故报告义务的州级法律，意味着AI安全从行业自律转向可追责的监管。对在美运营的模型公司而言，合规团队与安全审计将成为硬成本；对国内从业者，这是观察AI监管落地形态的样本。",
+      "divergence": "部分报道强调罚款上限与72小时时限的威慑力，也有分析指出法案多数触发条件模糊、事故报告不公开，实际约束力可能远低于宣传。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/36/79/36152cf21ecf73e9ca6abd6b4df6f279.jpg",
+        "alt": "纽约RAISE法案生效，前沿AI公司进入72小时报告时代"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 2,
+      "topic": "科技产品与硬件",
+      "title": "马斯克重回牌桌：Grok 5 Beta发布，22万卡训练11天",
+      "summary": "SpaceX旗下超级智能部门于跨年夜推出Grok 5 Beta并向部分用户开放测试。第三方评测Artificial Analysis显示其综合智能指数达60分，较前代提升25分，与Gemini 4 Neon持平，距GPT-6.3 Astra的61分仅一步之遥。马斯克称其在特斯拉与SpaceX真实工程基准上已超过所有公开前沿模型。",
+      "why": "这是马斯克在xAI并入SpaceX后首次以新主体发布前沿模型，22万卡、11天训练的叙事直指算力效率竞争。若评测结果站得住，前沿模型格局将从OpenAI、谷歌、Anthropic三强变为四强，对开发者选型与算力采购判断都有直接影响。",
+      "divergence": "马斯克称Grok 5在真实工程基准上超越所有公开模型，但第三方综合指数显示其仍略低于GPT-6.3 Astra，且Beta阶段评测样本有限。",
+      "source": {
+        "name": "Bing:芯片 发布",
+        "url": "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E9%A9%AC%E6%96%AF%E5%85%8Bgrok-5-beta%E5%8F%91%E5%B8%83-22%E4%B8%87%E5%8D%A1%E8%AE%AD%E7%BB%83%E4%BB%8511%E5%A4%A9/ar-AA2kJ9JR"
+      },
+      "image": {
+        "url": "",
+        "alt": "马斯克Grok 5 Beta发布 22万卡训练仅11天"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 3,
+      "topic": "AI / Agent / 大模型",
+      "title": "Anthropic承认误将Claude聊天与位置数据发给第三方",
+      "summary": "Anthropic表示，因配置失误，Claude的聊天标题、页面地址与设备位置等数据被“无意中”发送给反欺诈平台Sift，持续时间超过两年。公司称已停止传输并启动内部审查，但未说明受影响用户规模。",
+      "why": "这是继OpenAI Codex被曝上传用户代码之后，又一起头部模型公司把用户数据流向第三方风控供应商的事件。对企业和个人用户而言，选择AI工具时的数据出境与第三方共享条款正在成为真实风险点，而非纸面条款。",
+      "divergence": "Anthropic强调是“无意”配置错误且已修复，安全研究者则质疑为何两年内未被内部审计发现，认为暴露了数据流向监控的缺失。",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/10/f9/106e02d22410e69ee94781e0726dbcf9.png",
+        "alt": "Anthropic承认误将Claude聊天与位置数据发给第三方"
+      },
+      "matchedKeywords": []
+    },
+    {
+      "rank": 4,
+      "topic": "AI / Agent / 大模型",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summary": "点击查看原文>",
+      "why": "这是AI / Agent / 大模型领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "InfoQ 中文",
+        "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article"
+      },
+      "image": {
+        "url": "https://static001.infoq.cn/resource/image/b2/3f/b28a468cf67b540ab7dfc99631130c3f.jpg",
+        "alt": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用"
+      }
+    },
+    {
+      "rank": 5,
+      "topic": "科技产品与硬件",
+      "title": "Snap's $350 million settlement includes increased protections from online predators",
+      "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+      "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+      "divergence": "",
+      "source": {
+        "name": "Engadget",
+        "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/"
+      },
+      "image": {
+        "url": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+        "alt": "Snap's $350 million settlement includes increased protections from online predators"
+      },
+      "translation": {
+        "title": "Snap 3.5亿美元和解协议包括加强对网络掠食者的防护",
+        "summary": "北卡罗来纳州总检察长杰夫·杰克逊提供了更多关于 Snap 将为青少年用户做出的各项调整的信息。",
+        "why": "这是科技产品与硬件领域值得关注的新进展，可能影响行业格局与后续机会，建议留意后续发展。",
+        "divergence": ""
+      }
+    }
+  ]
+}
